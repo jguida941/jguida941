@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:03:17.217568Z",
+  "generated_at": "2026-11-28T18:03:18.705459Z",
   "username": "jguida941",
   "dashboard_url": "https://jguida941.github.io/jguida941/",
   "theme": {
@@ -18,7 +18,7 @@
     "accent_blue": "#7aa2f7"
   },
   "snapshot": {
-    "last_year_contributions": 14070,
+    "last_year_contributions": 14078,
     "public_scope_commits": 8782,
     "total_repos": 56,
     "public_repos_total": 57,
@@ -29,16 +29,16 @@
     "prs_merged": 300,
     "releases": 3,
     "ci_repos": 57,
-    "streak_days": 0,
-    "github_profile_contributions": 14070
+    "streak_days": 58,
+    "github_profile_contributions": 14078
   },
   "snapshot_rows": [
     {
       "key": "last_year_contributions",
       "label": "Last 12 Months Contributions",
       "dashboard_label": "12mo Contributions",
-      "value": 14070,
-      "display_value": "14,070"
+      "value": 14078,
+      "display_value": "14,078"
     },
     {
       "key": "public_scope_commits",
@@ -114,16 +114,16 @@
       "key": "streak_days",
       "label": "Current Streak Days",
       "dashboard_label": "Current Streak Days",
-      "value": 0,
-      "display_value": "0"
+      "value": 58,
+      "display_value": "58"
     }
   ],
   "snapshot_cards": [
     {
       "key": "last_year_contributions",
       "label": "12mo Contributions",
-      "value": 14070,
-      "display_value": "14,070"
+      "value": 14078,
+      "display_value": "14,078"
     },
     {
       "key": "public_scope_commits",
@@ -188,8 +188,8 @@
     {
       "key": "streak_days",
       "label": "Current Streak Days",
-      "value": 0,
-      "display_value": "0"
+      "value": 58,
+      "display_value": "58"
     }
   ],
   "data_quality": {
@@ -229,7 +229,7 @@
         "population_signature": "9641fe1ba0bc4c3c1ed5",
         "window_start": null,
         "window_end": null,
-        "observed_at": "2026-11-28T17:00:33Z",
+        "observed_at": "2026-11-28T18:00:33Z",
         "source_id": "github_rest_repo_commits",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -240,12 +240,12 @@
         "source_metric_id": "github_default_profile_contribution_total_and_days",
         "status": "ok",
         "complete": true,
-        "source_content_digest": "sha256:0c6bf530f7ec20948e3f1664f4d6192c25e1c4c3834fc8f73ab9b137b765946a",
+        "source_content_digest": "sha256:ed691a4138bbe8085f8299d2494250a7d046b8415ef6c6913c4df6121fc1188c",
         "population_id": "github-contribution-calendar-visible-to-provider",
         "population_signature": null,
         "window_start": "2025-11-23T05:00:00Z",
         "window_end": "2026-11-29T04:59:59Z",
-        "observed_at": "2026-11-28T17:00:39Z",
+        "observed_at": "2026-11-28T18:00:40Z",
         "source_id": "github_graphql_default_contributions_collection",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -254,14 +254,14 @@
         "schema": "profile-provider-observation/v1",
         "metric_id": "github_profile_contributions",
         "source_metric_id": "github_default_profile_contribution_total",
-        "source_content_digest": "sha256:0c6bf530f7ec20948e3f1664f4d6192c25e1c4c3834fc8f73ab9b137b765946a",
+        "source_content_digest": "sha256:ed691a4138bbe8085f8299d2494250a7d046b8415ef6c6913c4df6121fc1188c",
         "status": "ok",
         "complete": true,
         "population_id": "github-user-contributions-visible-to-provider",
         "population_signature": null,
         "window_start": "2025-11-23T05:00:00Z",
         "window_end": "2026-11-29T04:59:59Z",
-        "observed_at": "2026-11-28T17:00:39Z",
+        "observed_at": "2026-11-28T18:00:40Z",
         "source_id": "github_graphql_default_contributions_collection",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -275,8 +275,8 @@
         "population_id": "owned-public-nonfork-repositories",
         "population_signature": "9641fe1ba0bc4c3c1ed5",
         "window_start": "2026-10-30T04:00:00Z",
-        "window_end": "2026-11-28T17:00:37Z",
-        "observed_at": "2026-11-28T17:00:38Z",
+        "window_end": "2026-11-28T18:00:37Z",
+        "observed_at": "2026-11-28T18:00:39Z",
         "source_id": "github_rest_repo_releases",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -290,8 +290,8 @@
         "population_id": "authored-pull-requests-visible-to-primary-pr-search",
         "population_signature": null,
         "window_start": "2025-11-29T05:00:00Z",
-        "window_end": "2026-11-28T17:00:38Z",
-        "observed_at": "2026-11-28T17:00:39Z",
+        "window_end": "2026-11-28T18:00:39Z",
+        "observed_at": "2026-11-28T18:00:39Z",
         "source_id": "github_rest_merged_pr_search_primary",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -306,7 +306,7 @@
         "population_signature": "jguida941:100:3:300",
         "window_start": null,
         "window_end": null,
-        "observed_at": "2026-11-28T17:00:32Z",
+        "observed_at": "2026-11-28T18:00:31Z",
         "source_id": "github_rest_public_events",
         "source_mode": "live",
         "completion_reason": "terminal_page"
@@ -321,8 +321,8 @@
     "avg_release_gap_days": 0.04677083333333333,
     "stars_per_public_repo": 1.0535714285714286,
     "ci_coverage_pct": 22.17898832684825,
-    "last_year_contributions": 14070,
-    "active_days_last_year": 338,
+    "last_year_contributions": 14078,
+    "active_days_last_year": 339,
     "automation_workflows": 183,
     "primary_lang_share_pct": 69.1,
     "median_days_since_push": 398.0,
@@ -333,16 +333,16 @@
       "key": "last_year_contributions",
       "label": "12mo Contributions",
       "detail": "contribution calendar",
-      "value": 14070,
-      "display_value": "14,070",
+      "value": 14078,
+      "display_value": "14,078",
       "accent": "#7dcfff"
     },
     {
       "key": "active_days_last_year",
       "label": "Active Days",
       "detail": "days shipped in last 12mo",
-      "value": 338,
-      "display_value": "338",
+      "value": 339,
+      "display_value": "339",
       "accent": "#9ece6a"
     },
     {
@@ -585,7 +585,7 @@
       "forks": 0,
       "ci": "yes",
       "pushed_at": "2026-11-28",
-      "pushed_at_raw": "2026-11-28T16:35:27Z",
+      "pushed_at_raw": "2026-11-28T17:53:01Z",
       "pushed_ago": "today",
       "created_at": "2026-10-11",
       "last_commit_msg": "Record bounded profile receiving and restore the parent continuation",
@@ -601,11 +601,27 @@
       "forks": 0,
       "ci": "yes",
       "pushed_at": "2026-11-28",
-      "pushed_at_raw": "2026-11-28T16:24:08Z",
+      "pushed_at_raw": "2026-11-28T17:19:10Z",
       "pushed_ago": "today",
       "created_at": "2026-02-20",
       "last_commit_msg": "recent push detected",
       "is_private": false,
+      "featured": false
+    },
+    {
+      "name": "cs320-orig-contact-service",
+      "full_name": "jguida941/cs320-orig-contact-service",
+      "url": "https://github.com/jguida941/cs320-orig-contact-service",
+      "language": "Java",
+      "stars": 1,
+      "forks": 0,
+      "ci": "yes",
+      "pushed_at": "2026-11-28",
+      "pushed_at_raw": "2026-11-28T17:16:12Z",
+      "pushed_ago": "today",
+      "created_at": "2025-12-07",
+      "last_commit_msg": "Merge pull request #19 from jguida941/cs499/issue-8-contact-ownership",
+      "is_private": true,
       "featured": false
     },
     {
@@ -653,22 +669,6 @@
       "pushed_ago": "5 days ago",
       "created_at": "2026-11-13",
       "last_commit_msg": "Merge pull request #32 from jguida941/cs499/issue-30-evidence-runs-la\u2026",
-      "is_private": true,
-      "featured": false
-    },
-    {
-      "name": "cs320-orig-contact-service",
-      "full_name": "jguida941/cs320-orig-contact-service",
-      "url": "https://github.com/jguida941/cs320-orig-contact-service",
-      "language": "Java",
-      "stars": 1,
-      "forks": 0,
-      "ci": "yes",
-      "pushed_at": "2026-11-22",
-      "pushed_at_raw": "2026-11-22T21:41:53Z",
-      "pushed_ago": "5 days ago",
-      "created_at": "2025-12-07",
-      "last_commit_msg": "Merge pull request #19 from jguida941/cs499/issue-8-contact-ownership",
       "is_private": true,
       "featured": false
     },
@@ -927,7 +927,7 @@
       "visibility": "private",
       "description": "Private backup and continuation map for profile fixes and features; archived research is not an implementation queue.",
       "html_url": "https://github.com/jguida941/profile-private-continuation",
-      "pushed_at": "2026-11-28T16:35:27Z",
+      "pushed_at": "2026-11-28T17:53:01Z",
       "created_at": "2026-10-11T19:31:51Z",
       "stargazers_count": 0,
       "stargazers_count_observed": true,
@@ -1099,9 +1099,9 @@
         "is_private": false
       },
       {
-        "title": "repo-views",
-        "detail": "Python \u00b7 pushed 1 day ago",
-        "url": "https://github.com/jguida941/repo-views",
+        "title": "cs320-orig-contact-service",
+        "detail": "Java \u00b7 pushed today",
+        "url": "https://github.com/jguida941/cs320-orig-contact-service",
         "is_private": true
       }
     ],
@@ -1133,7 +1133,7 @@
       "repo_url": "https://github.com/jguida941/profile-private-continuation",
       "state": "PUSH",
       "time_ago": "today",
-      "created_at": "2026-11-28T16:35:27Z",
+      "created_at": "2026-11-28T17:53:01Z",
       "is_private": true,
       "observation_source": "repository push metadata"
     },
@@ -1145,8 +1145,20 @@
       "repo_url": "https://github.com/jguida941/jguida941",
       "state": "PUSH",
       "time_ago": "today",
-      "created_at": "2026-11-28T16:24:08Z",
+      "created_at": "2026-11-28T17:19:10Z",
       "is_private": false,
+      "observation_source": "repository push metadata"
+    },
+    {
+      "kind": "activity",
+      "title": "Merge pull request #19 from jguida941/cs499/issue-8-contact-ownership",
+      "url": "https://github.com/jguida941/cs320-orig-contact-service",
+      "repo": "jguida941/cs320-orig-contact-service",
+      "repo_url": "https://github.com/jguida941/cs320-orig-contact-service",
+      "state": "PUSH",
+      "time_ago": "today",
+      "created_at": "2026-11-28T17:16:12Z",
+      "is_private": true,
       "observation_source": "repository push metadata"
     },
     {
@@ -1240,7 +1252,7 @@
       "repo": "jguida941/repo-views",
       "repo_url": "https://github.com/jguida941/repo-views",
       "state": "CREATED",
-      "time_ago": "4 days ago",
+      "time_ago": "5 days ago",
       "created_at": "2026-11-23T17:32:03Z",
       "is_private": true,
       "observation_source": "repository creation metadata"
@@ -1254,18 +1266,6 @@
       "state": "PUSH",
       "time_ago": "5 days ago",
       "created_at": "2026-11-22T21:42:58Z",
-      "is_private": true,
-      "observation_source": "repository push metadata"
-    },
-    {
-      "kind": "activity",
-      "title": "Merge pull request #19 from jguida941/cs499/issue-8-contact-ownership",
-      "url": "https://github.com/jguida941/cs320-orig-contact-service",
-      "repo": "jguida941/cs320-orig-contact-service",
-      "repo_url": "https://github.com/jguida941/cs320-orig-contact-service",
-      "state": "PUSH",
-      "time_ago": "5 days ago",
-      "created_at": "2026-11-22T21:41:53Z",
       "is_private": true,
       "observation_source": "repository push metadata"
     },
@@ -1364,7 +1364,7 @@
   ],
   "recent_pull_requests": [],
   "engineering": {
-    "active_days_last_year": 338,
+    "active_days_last_year": 339,
     "weekly_cadence": [
       125,
       41,
@@ -1377,7 +1377,7 @@
       351,
       520,
       484,
-      388
+      396
     ],
     "contribution_trend": {
       "status": "available",
@@ -1494,7 +1494,7 @@
           "observed_start": "2026-11-23",
           "observed_end": "2026-11-28",
           "days_observed": 6,
-          "contributions": 388,
+          "contributions": 396,
           "partial": true
         }
       ],
@@ -1517,15 +1517,15 @@
     "schema": "profile-provider-observation/v1",
     "metric_id": "github_profile_contributions",
     "source_metric_id": "github_default_profile_contribution_total",
-    "source_content_digest": "sha256:0c6bf530f7ec20948e3f1664f4d6192c25e1c4c3834fc8f73ab9b137b765946a",
-    "value": 14070,
+    "source_content_digest": "sha256:ed691a4138bbe8085f8299d2494250a7d046b8415ef6c6913c4df6121fc1188c",
+    "value": 14078,
     "status": "ok",
     "complete": true,
     "population_id": "github-user-contributions-visible-to-provider",
     "population_signature": null,
     "window_start": "2025-11-23T05:00:00Z",
     "window_end": "2026-11-29T04:59:59Z",
-    "observed_at": "2026-11-28T17:00:39Z",
+    "observed_at": "2026-11-28T18:00:40Z",
     "source_id": "github_graphql_default_contributions_collection",
     "source_mode": "live",
     "completion_reason": "all_components_observed"
@@ -1535,7 +1535,7 @@
     "source_id": "github_personal_owned_repository_census",
     "population_id": "personal-owned-repositories",
     "source_mode": "live",
-    "observed_at": "2026-11-28T17:01:25.774541Z",
+    "observed_at": "2026-11-28T18:01:27.409199Z",
     "metrics": {
       "public_repos_total": {
         "value": 57,
@@ -1558,9 +1558,9 @@
         "complete": true
       }
     },
-    "snapshot_generated_at": "2026-11-28T17:03:17.217568Z"
+    "snapshot_generated_at": "2026-11-28T18:03:18.705459Z"
   },
-  "collection_started_at": "2026-11-28T17:00:22.497527+00:00",
+  "collection_started_at": "2026-11-28T18:00:18.619563+00:00",
   "automation": {
     "public": {
       "observed_eligible_repos": 56,
@@ -1636,16 +1636,32 @@
   "ci_execution": {
     "schema": "profile-ci-execution/v1",
     "repository": "jguida941/jguida941",
-    "observed_at": "2026-11-28T17:02:04Z",
+    "observed_at": "2026-11-28T18:02:00Z",
     "sample_limit": 12,
     "scope": "Latest observed GitHub Actions runs in the public profile repository, across branches; not account-wide.",
     "status": "available",
     "observed_runs": 12,
     "runs": [
       {
-        "run_id": 46168102466,
+        "run_id": 46173430308,
         "workflow": "Generate Metrics",
         "outcome": "in_progress",
+        "created_at": "2026-11-28T18:00:02Z",
+        "event": "workflow_dispatch",
+        "head_branch": "main"
+      },
+      {
+        "run_id": 46169835555,
+        "workflow": "Deploy Profile Site",
+        "outcome": "success",
+        "created_at": "2026-11-28T17:19:15Z",
+        "event": "workflow_run",
+        "head_branch": "main"
+      },
+      {
+        "run_id": 46168102466,
+        "workflow": "Generate Metrics",
+        "outcome": "success",
         "created_at": "2026-11-28T17:00:06Z",
         "event": "workflow_dispatch",
         "head_branch": "main"
@@ -1721,31 +1737,15 @@
         "created_at": "2026-11-28T13:28:30Z",
         "event": "workflow_run",
         "head_branch": "main"
-      },
-      {
-        "run_id": 46147392955,
-        "workflow": "Generate Metrics",
-        "outcome": "success",
-        "created_at": "2026-11-28T13:00:06Z",
-        "event": "workflow_dispatch",
-        "head_branch": "main"
-      },
-      {
-        "run_id": 46144059885,
-        "workflow": "Deploy Profile Site",
-        "outcome": "success",
-        "created_at": "2026-11-28T12:19:14Z",
-        "event": "workflow_run",
-        "head_branch": "main"
       }
     ]
   },
   "ci_timeline": {
     "schema": "profile-ci-timeline/v1",
     "owner": "jguida941",
-    "observed_at": "2026-11-28T17:03:13Z",
-    "window_start": "2026-09-05T17:03:13Z",
-    "window_end": "2026-11-28T17:03:13Z",
+    "observed_at": "2026-11-28T18:03:14Z",
+    "window_start": "2026-09-05T18:03:14Z",
+    "window_end": "2026-11-28T18:03:14Z",
     "window_days": 84,
     "sample_limit_per_repo": 20,
     "scope": "Profile plus up to five most recently pushed nonfork repositories from the admitted personal and semverity-labs inventory, public and private; up to 20 most recent runs per repository within 84 days. Repository executions across actors, not personal contributions or complete history. Private repository workflow names, run identifiers, dates and outcomes are included.",
@@ -1766,9 +1766,21 @@
         "observed_runs": 20,
         "runs": [
           {
-            "run_id": 46168102466,
+            "run_id": 46173430308,
             "workflow": "Generate Metrics",
             "outcome": "in_progress",
+            "created_at": "2026-11-28T18:00:02Z"
+          },
+          {
+            "run_id": 46169835555,
+            "workflow": "Deploy Profile Site",
+            "outcome": "success",
+            "created_at": "2026-11-28T17:19:15Z"
+          },
+          {
+            "run_id": 46168102466,
+            "workflow": "Generate Metrics",
+            "outcome": "success",
             "created_at": "2026-11-28T17:00:06Z"
           },
           {
@@ -1872,18 +1884,280 @@
             "workflow": "Deploy Profile Site",
             "outcome": "success",
             "created_at": "2026-11-28T09:19:56Z"
+          }
+        ]
+      },
+      {
+        "repository_id": 1456914962,
+        "repository_key": "github:1456914962",
+        "full_name": "jguida941/cs499-review",
+        "owner_login": "jguida941",
+        "aliases": [
+          "jguida941/cs499-review"
+        ],
+        "is_private": true,
+        "repository": "jguida941/cs499-review",
+        "status": "partial",
+        "truncated": true,
+        "outside_window": false,
+        "observed_runs": 20,
+        "runs": [
+          {
+            "run_id": 46173622295,
+            "workflow": "Review workspace",
+            "outcome": "failure",
+            "created_at": "2026-11-28T18:01:55Z"
           },
           {
-            "run_id": 46128372760,
-            "workflow": "Generate Metrics",
-            "outcome": "success",
-            "created_at": "2026-11-28T09:00:03Z"
+            "run_id": 46173589670,
+            "workflow": "Review workspace",
+            "outcome": "failure",
+            "created_at": "2026-11-28T18:01:34Z"
           },
           {
-            "run_id": 46126395257,
-            "workflow": "Deploy Profile Site",
+            "run_id": 46173550242,
+            "workflow": "Review workspace",
+            "outcome": "failure",
+            "created_at": "2026-11-28T18:01:09Z"
+          },
+          {
+            "run_id": 45073649104,
+            "workflow": "Review workspace",
             "outcome": "success",
-            "created_at": "2026-11-28T08:33:42Z"
+            "created_at": "2026-11-22T21:43:03Z"
+          },
+          {
+            "run_id": 45073459017,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T21:41:00Z"
+          },
+          {
+            "run_id": 45064756703,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T20:08:50Z"
+          },
+          {
+            "run_id": 45064753706,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T20:08:49Z"
+          },
+          {
+            "run_id": 44981597992,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T03:39:03Z"
+          },
+          {
+            "run_id": 44981353348,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T03:35:44Z"
+          },
+          {
+            "run_id": 44981148931,
+            "workflow": "Review workspace",
+            "outcome": "failure",
+            "created_at": "2026-11-22T03:33:02Z"
+          },
+          {
+            "run_id": 44981104207,
+            "workflow": "Review workspace",
+            "outcome": "failure",
+            "created_at": "2026-11-22T03:32:28Z"
+          },
+          {
+            "run_id": 44980872142,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T03:29:33Z"
+          },
+          {
+            "run_id": 44980637952,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T03:26:26Z"
+          },
+          {
+            "run_id": 44980130307,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T03:19:57Z"
+          },
+          {
+            "run_id": 44979285838,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T03:08:55Z"
+          },
+          {
+            "run_id": 44977773400,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T02:48:33Z"
+          },
+          {
+            "run_id": 44977079838,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T02:39:09Z"
+          },
+          {
+            "run_id": 44976477600,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T02:31:14Z"
+          },
+          {
+            "run_id": 44976078397,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T02:26:12Z"
+          },
+          {
+            "run_id": 44975312762,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-22T02:16:24Z"
+          }
+        ]
+      },
+      {
+        "repository_id": 1111882613,
+        "repository_key": "github:1111882613",
+        "full_name": "jguida941/cs320-orig-contact-service",
+        "owner_login": "jguida941",
+        "aliases": [
+          "jguida941/cs320-orig-contact-service"
+        ],
+        "is_private": true,
+        "repository": "jguida941/cs320-orig-contact-service",
+        "status": "partial",
+        "truncated": true,
+        "outside_window": false,
+        "observed_runs": 20,
+        "runs": [
+          {
+            "run_id": 46173522828,
+            "workflow": "CodeQL",
+            "outcome": "failure",
+            "created_at": "2026-11-28T18:00:54Z"
+          },
+          {
+            "run_id": 46173522476,
+            "workflow": "Java CI",
+            "outcome": "failure",
+            "created_at": "2026-11-28T18:00:54Z"
+          },
+          {
+            "run_id": 45073548553,
+            "workflow": "Java CI",
+            "outcome": "success",
+            "created_at": "2026-11-22T21:41:57Z"
+          },
+          {
+            "run_id": 45073548552,
+            "workflow": "CodeQL",
+            "outcome": "failure",
+            "created_at": "2026-11-22T21:41:57Z"
+          },
+          {
+            "run_id": 45062607739,
+            "workflow": "CodeQL",
+            "outcome": "failure",
+            "created_at": "2026-11-22T19:46:03Z"
+          },
+          {
+            "run_id": 45062607714,
+            "workflow": "Java CI",
+            "outcome": "success",
+            "created_at": "2026-11-22T19:46:03Z"
+          },
+          {
+            "run_id": 45062467656,
+            "workflow": "CodeQL",
+            "outcome": "failure",
+            "created_at": "2026-11-22T19:44:36Z"
+          },
+          {
+            "run_id": 45062467647,
+            "workflow": "Java CI",
+            "outcome": "success",
+            "created_at": "2026-11-22T19:44:36Z"
+          },
+          {
+            "run_id": 45056331475,
+            "workflow": "Java CI",
+            "outcome": "success",
+            "created_at": "2026-11-22T18:39:31Z"
+          },
+          {
+            "run_id": 45056331152,
+            "workflow": "CodeQL",
+            "outcome": "failure",
+            "created_at": "2026-11-22T18:39:31Z"
+          },
+          {
+            "run_id": 45052852515,
+            "workflow": "Java CI",
+            "outcome": "success",
+            "created_at": "2026-11-22T18:03:12Z"
+          },
+          {
+            "run_id": 45052852514,
+            "workflow": "CodeQL",
+            "outcome": "failure",
+            "created_at": "2026-11-22T18:03:12Z"
+          },
+          {
+            "run_id": 45050260435,
+            "workflow": "CodeQL",
+            "outcome": "failure",
+            "created_at": "2026-11-22T17:35:01Z"
+          },
+          {
+            "run_id": 45050260358,
+            "workflow": "Java CI",
+            "outcome": "success",
+            "created_at": "2026-11-22T17:35:01Z"
+          },
+          {
+            "run_id": 45043331342,
+            "workflow": "CodeQL",
+            "outcome": "failure",
+            "created_at": "2026-11-22T16:20:59Z"
+          },
+          {
+            "run_id": 45043331245,
+            "workflow": "Java CI",
+            "outcome": "success",
+            "created_at": "2026-11-22T16:20:59Z"
+          },
+          {
+            "run_id": 45039931268,
+            "workflow": "Java CI",
+            "outcome": "success",
+            "created_at": "2026-11-22T15:44:05Z"
+          },
+          {
+            "run_id": 45039931243,
+            "workflow": "CodeQL",
+            "outcome": "failure",
+            "created_at": "2026-11-22T15:44:05Z"
+          },
+          {
+            "run_id": 45035297996,
+            "workflow": "Java CI",
+            "outcome": "success",
+            "created_at": "2026-11-22T14:53:53Z"
+          },
+          {
+            "run_id": 45035297986,
+            "workflow": "CodeQL",
+            "outcome": "failure",
+            "created_at": "2026-11-22T14:53:53Z"
           }
         ]
       },
@@ -1902,6 +2176,18 @@
         "outside_window": false,
         "observed_runs": 20,
         "runs": [
+          {
+            "run_id": 46172847761,
+            "workflow": "Private profile source checks",
+            "outcome": "in_progress",
+            "created_at": "2026-11-28T17:53:07Z"
+          },
+          {
+            "run_id": 46168690065,
+            "workflow": "Private profile source checks",
+            "outcome": "failure",
+            "created_at": "2026-11-28T17:06:24Z"
+          },
           {
             "run_id": 46165979224,
             "workflow": "Private profile source checks",
@@ -2009,18 +2295,6 @@
             "workflow": "Private profile development CI",
             "outcome": "success",
             "created_at": "2026-11-27T17:38:12Z"
-          },
-          {
-            "run_id": 46043380662,
-            "workflow": "Request a private Mac CI run",
-            "outcome": "success",
-            "created_at": "2026-11-27T17:38:07Z"
-          },
-          {
-            "run_id": 46042319624,
-            "workflow": "Request a private Mac CI run",
-            "outcome": "failure",
-            "created_at": "2026-11-27T17:30:07Z"
           }
         ]
       },
@@ -2297,287 +2571,13 @@
             "created_at": "2026-11-22T02:17:51Z"
           }
         ]
-      },
-      {
-        "repository_id": 1324050290,
-        "repository_key": "github:1324050290",
-        "full_name": "semverity-labs/semvariants",
-        "owner_login": "semverity-labs",
-        "aliases": [
-          "semverity-labs/semvariants"
-        ],
-        "is_private": true,
-        "repository": "semverity-labs/semvariants",
-        "status": "partial",
-        "truncated": true,
-        "outside_window": false,
-        "observed_runs": 20,
-        "runs": [
-          {
-            "run_id": 46064657304,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-11-27T20:35:21Z"
-          },
-          {
-            "run_id": 40794214412,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-29T00:27:48Z"
-          },
-          {
-            "run_id": 40793522989,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-29T00:21:29Z"
-          },
-          {
-            "run_id": 40633106906,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-28T04:34:40Z"
-          },
-          {
-            "run_id": 40631284016,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-28T04:15:21Z"
-          },
-          {
-            "run_id": 40616711097,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-28T01:43:13Z"
-          },
-          {
-            "run_id": 40602254297,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-27T23:27:26Z"
-          },
-          {
-            "run_id": 40600419896,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-27T23:11:47Z"
-          },
-          {
-            "run_id": 40596988181,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-27T22:43:37Z"
-          },
-          {
-            "run_id": 40593534170,
-            "workflow": "SemVariants CI",
-            "outcome": "failure",
-            "created_at": "2026-10-27T22:16:27Z"
-          },
-          {
-            "run_id": 40589037406,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-27T21:42:39Z"
-          },
-          {
-            "run_id": 40584936828,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-27T21:13:27Z"
-          },
-          {
-            "run_id": 39908383518,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-23T05:54:41Z"
-          },
-          {
-            "run_id": 39899066225,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-23T04:12:17Z"
-          },
-          {
-            "run_id": 39891792240,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-23T02:50:50Z"
-          },
-          {
-            "run_id": 39889157152,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-23T02:21:51Z"
-          },
-          {
-            "run_id": 39874407030,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-22T23:50:39Z"
-          },
-          {
-            "run_id": 39872833198,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-22T23:35:50Z"
-          },
-          {
-            "run_id": 39866844306,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-22T22:42:09Z"
-          },
-          {
-            "run_id": 39859519205,
-            "workflow": "SemVariants CI",
-            "outcome": "success",
-            "created_at": "2026-10-22T21:43:18Z"
-          }
-        ]
-      },
-      {
-        "repository_id": 1469089751,
-        "repository_key": "github:1469089751",
-        "full_name": "jguida941/repo-views",
-        "owner_login": "jguida941",
-        "aliases": [
-          "jguida941/repo-views"
-        ],
-        "is_private": true,
-        "repository": "jguida941/repo-views",
-        "status": "partial",
-        "truncated": true,
-        "outside_window": false,
-        "observed_runs": 20,
-        "runs": [
-          {
-            "run_id": 45947048929,
-            "workflow": "Verification",
-            "outcome": "cancelled",
-            "created_at": "2026-11-27T05:38:53Z"
-          },
-          {
-            "run_id": 45940960918,
-            "workflow": "Verification",
-            "outcome": "cancelled",
-            "created_at": "2026-11-27T04:36:44Z"
-          },
-          {
-            "run_id": 45939402274,
-            "workflow": "Verification",
-            "outcome": "cancelled",
-            "created_at": "2026-11-27T04:20:52Z"
-          },
-          {
-            "run_id": 45939362215,
-            "workflow": "Verification",
-            "outcome": "cancelled",
-            "created_at": "2026-11-27T04:20:28Z"
-          },
-          {
-            "run_id": 45924041185,
-            "workflow": "Verification",
-            "outcome": "cancelled",
-            "created_at": "2026-11-27T01:41:51Z"
-          },
-          {
-            "run_id": 45920965039,
-            "workflow": "Verification",
-            "outcome": "cancelled",
-            "created_at": "2026-11-27T01:09:45Z"
-          },
-          {
-            "run_id": 45910160903,
-            "workflow": "Verification",
-            "outcome": "cancelled",
-            "created_at": "2026-11-26T23:18:34Z"
-          },
-          {
-            "run_id": 45907544646,
-            "workflow": "Verification",
-            "outcome": "success",
-            "created_at": "2026-11-26T22:52:58Z"
-          },
-          {
-            "run_id": 45899017032,
-            "workflow": "Verification",
-            "outcome": "failure",
-            "created_at": "2026-11-26T21:34:03Z"
-          },
-          {
-            "run_id": 45898867324,
-            "workflow": "Verification",
-            "outcome": "cancelled",
-            "created_at": "2026-11-26T21:32:44Z"
-          },
-          {
-            "run_id": 45897542457,
-            "workflow": "Verification",
-            "outcome": "success",
-            "created_at": "2026-11-26T21:21:13Z"
-          },
-          {
-            "run_id": 45893489317,
-            "workflow": "Verification",
-            "outcome": "cancelled",
-            "created_at": "2026-11-26T20:46:45Z"
-          },
-          {
-            "run_id": 45886204083,
-            "workflow": "Verification",
-            "outcome": "success",
-            "created_at": "2026-11-26T19:47:07Z"
-          },
-          {
-            "run_id": 45885164442,
-            "workflow": "Verification",
-            "outcome": "cancelled",
-            "created_at": "2026-11-26T19:38:38Z"
-          },
-          {
-            "run_id": 45883376658,
-            "workflow": "Verification",
-            "outcome": "success",
-            "created_at": "2026-11-26T19:24:08Z"
-          },
-          {
-            "run_id": 45883370552,
-            "workflow": "Verification",
-            "outcome": "success",
-            "created_at": "2026-11-26T19:24:05Z"
-          },
-          {
-            "run_id": 45880771918,
-            "workflow": "Verification",
-            "outcome": "success",
-            "created_at": "2026-11-26T19:03:50Z"
-          },
-          {
-            "run_id": 45880762934,
-            "workflow": "Verification",
-            "outcome": "cancelled",
-            "created_at": "2026-11-26T19:03:46Z"
-          },
-          {
-            "run_id": 45880181678,
-            "workflow": "Verification",
-            "outcome": "cancelled",
-            "created_at": "2026-11-26T18:59:22Z"
-          },
-          {
-            "run_id": 45880103640,
-            "workflow": "Verification",
-            "outcome": "cancelled",
-            "created_at": "2026-11-26T18:58:42Z"
-          }
-        ]
       }
     ],
     "observed_runs": 120,
     "status": "partial"
   },
   "contribution_calendar": {
-    "total": 14070,
+    "total": 14078,
     "weeks": [
       [
         {
@@ -4168,7 +4168,7 @@
         },
         {
           "date": "2026-11-28",
-          "count": 0
+          "count": 8
         }
       ]
     ],
@@ -4185,7 +4185,7 @@
     "window_start": "2025-11-23",
     "window_end": "2026-11-28",
     "days_observed": 371,
-    "total": 14070,
+    "total": 14078,
     "weekdays": [
       {
         "weekday": "Mon",
@@ -4214,7 +4214,7 @@
       },
       {
         "weekday": "Sat",
-        "contributions": 2262,
+        "contributions": 2270,
         "days_observed": 53
       },
       {
@@ -4269,9 +4269,9 @@
       },
       {
         "weekday": "Sat",
-        "contributions": 2262,
+        "contributions": 2270,
         "days_observed": 53,
-        "count_text": "2,262"
+        "count_text": "2,270"
       },
       {
         "weekday": "Sun",
@@ -4284,7 +4284,7 @@
   "activity_analytics": {
     "schema": "profile-activity-analytics/v1",
     "window_start": "2026-10-30T00:00:00Z",
-    "window_end": "2026-11-28T17:01:00.584309Z",
+    "window_end": "2026-11-28T18:00:57.943746Z",
     "current_day_partial": true,
     "cohort": {
       "inventory": 257,
@@ -4312,23 +4312,23 @@
         "status": "partial",
         "complete": false,
         "reason": "activity_incomplete",
-        "occurred_at": "2026-11-28T16:35:27Z"
+        "occurred_at": "2026-11-28T18:00:51Z"
       },
       "history": {
         "status": "ok",
         "complete": true,
         "reason": "end_of_connection"
       },
-      "repository": "jguida941/profile-private-continuation",
-      "ref": "refs/heads/feat/profile-m0-presentation-20261125",
-      "head_sha": "22a4c587503f3ec68d69b6222afcf417d04866c7",
-      "commit_url": "https://github.com/jguida941/profile-private-continuation/commit/22a4c587503f3ec68d69b6222afcf417d04866c7",
-      "additions": 774595,
-      "deletions": 20309,
-      "commit_count": 329,
-      "observed_commits": 351,
-      "stats_observed": 329,
-      "excluded_merges": 22,
+      "repository": "jguida941/cs320-orig-contact-service",
+      "ref": "refs/heads/master",
+      "head_sha": "06c8868417b162899d3c70b07c0aecbed3df9043",
+      "commit_url": "https://github.com/jguida941/cs320-orig-contact-service/commit/06c8868417b162899d3c70b07c0aecbed3df9043",
+      "additions": 1288,
+      "deletions": 186,
+      "commit_count": 21,
+      "observed_commits": 26,
+      "stats_observed": 21,
+      "excluded_merges": 5,
       "daily": [
         {
           "date": "2026-10-30",
@@ -4344,32 +4344,32 @@
         },
         {
           "date": "2026-11-01",
-          "additions": 43969,
-          "deletions": 623,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
           "date": "2026-11-02",
-          "additions": 9125,
-          "deletions": 127,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
           "date": "2026-11-03",
-          "additions": 137788,
-          "deletions": 160,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
           "date": "2026-11-04",
-          "additions": 45561,
-          "deletions": 2177,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
           "date": "2026-11-05",
-          "additions": 6610,
-          "deletions": 891,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
@@ -4416,8 +4416,8 @@
         },
         {
           "date": "2026-11-13",
-          "additions": null,
-          "deletions": null,
+          "additions": 865,
+          "deletions": 15,
           "complete": false
         },
         {
@@ -4428,14 +4428,14 @@
         },
         {
           "date": "2026-11-15",
-          "additions": 80677,
-          "deletions": 1280,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
           "date": "2026-11-16",
-          "additions": 29313,
-          "deletions": 627,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
@@ -4452,62 +4452,62 @@
         },
         {
           "date": "2026-11-19",
-          "additions": 31409,
-          "deletions": 2186,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
           "date": "2026-11-20",
-          "additions": 199709,
-          "deletions": 1936,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
           "date": "2026-11-21",
-          "additions": 36561,
-          "deletions": 701,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
           "date": "2026-11-22",
-          "additions": 5714,
-          "deletions": 318,
+          "additions": 423,
+          "deletions": 171,
           "complete": false
         },
         {
           "date": "2026-11-23",
-          "additions": 7508,
-          "deletions": 1120,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
           "date": "2026-11-24",
-          "additions": 8452,
-          "deletions": 727,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
           "date": "2026-11-25",
-          "additions": 25726,
-          "deletions": 1036,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
           "date": "2026-11-26",
-          "additions": 18851,
-          "deletions": 1873,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
           "date": "2026-11-27",
-          "additions": 56065,
-          "deletions": 3880,
+          "additions": null,
+          "deletions": null,
           "complete": false
         },
         {
           "date": "2026-11-28",
-          "additions": 31557,
-          "deletions": 647,
+          "additions": null,
+          "deletions": null,
           "complete": false
         }
       ],
@@ -4519,37 +4519,37 @@
       "complete": false,
       "rows": [
         {
-          "id": "52258984865",
+          "id": "52265630362",
           "repository": "jguida941/profile-private-continuation",
-          "timestamp": "2026-11-28T16:35:27Z",
+          "timestamp": "2026-11-28T17:53:01Z",
           "activity_type": "push",
           "ref": "refs/heads/feat/profile-m0-presentation-20261125",
-          "after": "22a4c587503f3ec68d69b6222afcf417d04866c7",
+          "after": "148bdc3981aefe7ff2db9882708cf67a6ffb040f",
           "diff_status": "ok",
-          "additions": 1041,
-          "deletions": 36,
+          "additions": 511,
+          "deletions": 32,
           "commits": [
-            "22a4c587503f3ec68d69b6222afcf417d04866c7"
+            "148bdc3981aefe7ff2db9882708cf67a6ffb040f"
           ],
-          "compare_url": "https://github.com/jguida941/profile-private-continuation/compare/d62888792987eaa01b7a046dd53b3ff8b0f638d2...22a4c587503f3ec68d69b6222afcf417d04866c7",
-          "head_url": "https://github.com/jguida941/profile-private-continuation/commit/22a4c587503f3ec68d69b6222afcf417d04866c7",
+          "compare_url": "https://github.com/jguida941/profile-private-continuation/compare/f389f77767ce428a127b778598d2750e3f837c51...148bdc3981aefe7ff2db9882708cf67a6ffb040f",
+          "head_url": "https://github.com/jguida941/profile-private-continuation/commit/148bdc3981aefe7ff2db9882708cf67a6ffb040f",
           "is_private": true
         },
         {
-          "id": "52258014237",
+          "id": "52262755617",
           "repository": "jguida941/jguida941",
-          "timestamp": "2026-11-28T16:24:08Z",
+          "timestamp": "2026-11-28T17:19:10Z",
           "activity_type": "push",
           "ref": "refs/heads/main",
-          "after": "ec75b46f844a4961e1e8f645c320358f9253d37b",
+          "after": "58b24c02a848c66034a0cb2cc0b906305ab53c70",
           "diff_status": "ok",
-          "additions": 2293,
-          "deletions": 547,
+          "additions": 271,
+          "deletions": 271,
           "commits": [
-            "ec75b46f844a4961e1e8f645c320358f9253d37b"
+            "58b24c02a848c66034a0cb2cc0b906305ab53c70"
           ],
-          "compare_url": "https://github.com/jguida941/jguida941/compare/804a25f0f7caebee7c5305938dc2a83cba3eb19e...ec75b46f844a4961e1e8f645c320358f9253d37b",
-          "head_url": "https://github.com/jguida941/jguida941/commit/ec75b46f844a4961e1e8f645c320358f9253d37b",
+          "compare_url": "https://github.com/jguida941/jguida941/compare/ec75b46f844a4961e1e8f645c320358f9253d37b...58b24c02a848c66034a0cb2cc0b906305ab53c70",
+          "head_url": "https://github.com/jguida941/jguida941/commit/58b24c02a848c66034a0cb2cc0b906305ab53c70",
           "is_private": false
         },
         {
@@ -4577,8 +4577,8 @@
       "status": "partial",
       "complete": false,
       "window_start": "2026-10-30T00:00:00Z",
-      "window_end": "2026-11-28T17:01:00.584309Z",
-      "observed_at": "2026-11-28T17:01:00.584309Z",
+      "window_end": "2026-11-28T18:00:57.943746Z",
+      "observed_at": "2026-11-28T18:00:57.943746Z",
       "timezone": "UTC",
       "current_day_partial": true,
       "default_days": 14,
@@ -4629,7 +4629,7 @@
           "reasons": [
             "incomplete_activity_coverage"
           ],
-          "latest_push": "2026-11-28T16:35:27Z",
+          "latest_push": "2026-11-28T17:53:01Z",
           "observed_pushes": 93,
           "daily": [
             {
@@ -4796,7 +4796,7 @@
             },
             {
               "date": "2026-11-26",
-              "count": 22,
+              "count": 20,
               "complete": false,
               "level": 3
             },
@@ -4808,7 +4808,7 @@
             },
             {
               "date": "2026-11-28",
-              "count": 26,
+              "count": 28,
               "complete": false,
               "level": 4
             }
@@ -5013,7 +5013,7 @@
               "daily": [
                 {
                   "date": "2026-11-26",
-                  "count": 22,
+                  "count": 20,
                   "complete": false,
                   "level": 3
                 },
@@ -5025,7 +5025,7 @@
                 },
                 {
                   "date": "2026-11-28",
-                  "count": 7,
+                  "count": 9,
                   "complete": false,
                   "level": 2
                 }
@@ -5090,7 +5090,7 @@
           "reasons": [
             "incomplete_activity_coverage"
           ],
-          "latest_push": "2026-11-28T16:24:08Z",
+          "latest_push": "2026-11-28T17:19:10Z",
           "observed_pushes": 94,
           "daily": [
             {
@@ -5245,7 +5245,7 @@
             },
             {
               "date": "2026-11-24",
-              "count": 8,
+              "count": 7,
               "complete": false,
               "level": 2
             },
@@ -5269,7 +5269,7 @@
             },
             {
               "date": "2026-11-28",
-              "count": 18,
+              "count": 19,
               "complete": false,
               "level": 3
             }
@@ -5486,7 +5486,7 @@
               "daily": [
                 {
                   "date": "2026-11-24",
-                  "count": 6,
+                  "count": 5,
                   "complete": false,
                   "level": 1
                 },
@@ -5510,7 +5510,7 @@
                 },
                 {
                   "date": "2026-11-28",
-                  "count": 18,
+                  "count": 19,
                   "complete": false,
                   "level": 3
                 }
@@ -9335,12 +9335,12 @@
   "dashboard_summary": {
     "schema": "profile-dashboard-summary/v1",
     "username": "jguida941",
-    "generated_at": "2026-11-28T17:03:17.217568Z",
+    "generated_at": "2026-11-28T18:03:18.705459Z",
     "facts": [
       {
         "metric_id": "profile.contributions",
-        "value": 14070,
-        "display_value": "14,070",
+        "value": 14078,
+        "display_value": "14,078",
         "label": "Contributions",
         "unit": "count",
         "population_id": "github-user-contributions-visible-to-provider",
@@ -9352,14 +9352,14 @@
         },
         "window_start": "2025-11-23T05:00:00Z",
         "window_end": "2026-11-29T04:59:59Z",
-        "observed_at": "2026-11-28T17:00:39Z",
+        "observed_at": "2026-11-28T18:00:40Z",
         "source_id": "github_graphql_default_contributions_collection",
-        "source_content_digest": "sha256:0c6bf530f7ec20948e3f1664f4d6192c25e1c4c3834fc8f73ab9b137b765946a"
+        "source_content_digest": "sha256:ed691a4138bbe8085f8299d2494250a7d046b8415ef6c6913c4df6121fc1188c"
       },
       {
         "metric_id": "calendar.total",
-        "value": 14070,
-        "display_value": "14,070",
+        "value": 14078,
+        "display_value": "14,078",
         "label": "contributions",
         "unit": "count",
         "population_id": "github-contribution-calendar-visible-to-provider",
@@ -9377,7 +9377,7 @@
         "label": "public repos",
         "unit": "count",
         "population_id": "public-owned-including-forks",
-        "window": "Observed 2026-11-28T17:01:25.774541Z",
+        "window": "Observed 2026-11-28T18:01:27.409199Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -9391,7 +9391,7 @@
         "label": "public non-fork repos",
         "unit": "count",
         "population_id": "public-owned-nonfork-profile-included",
-        "window": "Observed 2026-11-28T17:01:25.774541Z",
+        "window": "Observed 2026-11-28T18:01:27.409199Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -9405,7 +9405,7 @@
         "label": "private owned repos",
         "unit": "count",
         "population_id": "private-owned-including-forks",
-        "window": "Observed 2026-11-28T17:01:25.774541Z",
+        "window": "Observed 2026-11-28T18:01:27.409199Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -9419,7 +9419,7 @@
         "label": "stargazers",
         "unit": "count",
         "population_id": "public-owned-nonfork",
-        "window": "Observed 2026-11-28T17:01:25.774541Z",
+        "window": "Observed 2026-11-28T18:01:27.409199Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -9433,7 +9433,7 @@
         "label": "public forks",
         "unit": "count",
         "population_id": "public-owned-forks",
-        "window": "Observed 2026-11-28T17:01:25.774541Z",
+        "window": "Observed 2026-11-28T18:01:27.409199Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -9461,7 +9461,7 @@
         "label": "Merged PRs",
         "unit": "count",
         "population_id": "authored-pull-requests-visible-to-primary-pr-search",
-        "window": "2025-11-29T05:00:00Z \u2013 2026-11-28T17:00:38Z",
+        "window": "2025-11-29T05:00:00Z \u2013 2026-11-28T18:00:39Z",
         "quality": {
           "status": "exact",
           "reason": "provider_observation",
@@ -9475,7 +9475,7 @@
         "label": "Releases \u00b7 30 days",
         "unit": "count",
         "population_id": "owned-public-nonfork-repositories",
-        "window": "2026-10-30T04:00:00Z \u2013 2026-11-28T17:00:37Z",
+        "window": "2026-10-30T04:00:00Z \u2013 2026-11-28T18:00:37Z",
         "quality": {
           "status": "exact",
           "reason": "provider_observation",
@@ -9526,8 +9526,8 @@
       },
       {
         "metric_id": "calendar.active_days",
-        "value": 338,
-        "display_value": "338",
+        "value": 339,
+        "display_value": "339",
         "label": "active days",
         "unit": "count",
         "population_id": "github-contribution-calendar-visible-to-provider",
@@ -9545,8 +9545,8 @@
       },
       {
         "metric_id": "calendar.current_streak",
-        "value": 0,
-        "display_value": "0",
+        "value": 58,
+        "display_value": "58",
         "label": "current observed streak",
         "unit": "count",
         "population_id": "github-contribution-calendar-visible-to-provider",
@@ -9559,8 +9559,8 @@
         "profile_date_cutoff": "2026-11-28",
         "completeness": "known",
         "last_day_in_progress": true,
-        "range_start": null,
-        "range_end": null
+        "range_start": "2026-10-02",
+        "range_end": "2026-11-28"
       },
       {
         "metric_id": "calendar.longest_streak",
@@ -9698,7 +9698,7 @@
             "observed_start": "2026-11-23",
             "observed_end": "2026-11-28",
             "days_observed": 6,
-            "contributions": 388,
+            "contributions": 396,
             "partial": true
           }
         ],
@@ -9719,12 +9719,12 @@
           351,
           520,
           484,
-          388
+          396
         ],
         "peak": "Peak 627 contributions/week",
         "window": "Sep 7 \u2013 Nov 28, 2026 \u00b7 12 weeks",
         "qualification": "Mon\u2013Sun \u00b7 GitHub \u00b7 partial weeks included",
-        "description": "GitHub contribution calendar. 2026-09-07 to 2026-09-13: 125 contributions (complete); 2026-09-14 to 2026-09-20: 41 contributions (complete); 2026-09-21 to 2026-09-27: 25 contributions (complete); 2026-09-28 to 2026-10-04: 121 contributions (complete); 2026-10-05 to 2026-10-11: 333 contributions (complete); 2026-10-12 to 2026-10-18: 627 contributions (complete); 2026-10-19 to 2026-10-25: 237 contributions (complete); 2026-10-26 to 2026-11-01: 229 contributions (complete); 2026-11-02 to 2026-11-08: 351 contributions (complete); 2026-11-09 to 2026-11-15: 520 contributions (complete); 2026-11-16 to 2026-11-22: 484 contributions (complete); 2026-11-23 to 2026-11-28: 388 contributions (partial)"
+        "description": "GitHub contribution calendar. 2026-09-07 to 2026-09-13: 125 contributions (complete); 2026-09-14 to 2026-09-20: 41 contributions (complete); 2026-09-21 to 2026-09-27: 25 contributions (complete); 2026-09-28 to 2026-10-04: 121 contributions (complete); 2026-10-05 to 2026-10-11: 333 contributions (complete); 2026-10-12 to 2026-10-18: 627 contributions (complete); 2026-10-19 to 2026-10-25: 237 contributions (complete); 2026-10-26 to 2026-11-01: 229 contributions (complete); 2026-11-02 to 2026-11-08: 351 contributions (complete); 2026-11-09 to 2026-11-15: 520 contributions (complete); 2026-11-16 to 2026-11-22: 484 contributions (complete); 2026-11-23 to 2026-11-28: 396 contributions (partial)"
       }
     },
     "rhythm": {
@@ -9738,7 +9738,7 @@
         "window_start": "2025-11-23",
         "window_end": "2026-11-28",
         "days_observed": 371,
-        "total": 14070,
+        "total": 14078,
         "weekdays": [
           {
             "weekday": "Mon",
@@ -9767,7 +9767,7 @@
           },
           {
             "weekday": "Sat",
-            "contributions": 2262,
+            "contributions": 2270,
             "days_observed": 53
           },
           {
@@ -9821,9 +9821,9 @@
           },
           {
             "weekday": "Sat",
-            "contributions": 2262,
+            "contributions": 2270,
             "days_observed": 53,
-            "count_text": "2,262"
+            "count_text": "2,270"
           },
           {
             "weekday": "Sun",
@@ -11653,7 +11653,7 @@
         },
         {
           "date": "2026-11-28",
-          "count": 0
+          "count": 8
         }
       ],
       "window": "2025-11-23 \u2013 2026-11-28 \u00b7 GitHub",
@@ -11663,10 +11663,19 @@
       {
         "name": "profile-private-continuation",
         "language": "Python",
-        "pushed_at": "2026-11-28T16:35:27Z",
+        "pushed_at": "2026-11-28T17:53:01Z",
         "last_commit_msg": "Record bounded profile receiving and restore the parent continuation",
         "is_private": true,
         "url": "https://github.com/jguida941/profile-private-continuation",
+        "push_age": "pushed <1h ago"
+      },
+      {
+        "name": "cs320-orig-contact-service",
+        "language": "Java",
+        "pushed_at": "2026-11-28T17:16:12Z",
+        "last_commit_msg": "Merge pull request #19 from jguida941/cs499/issue-8-contact-ownership",
+        "is_private": true,
+        "url": "https://github.com/jguida941/cs320-orig-contact-service",
         "push_age": "pushed <1h ago"
       },
       {
@@ -11705,15 +11714,6 @@
         "is_private": true,
         "url": "https://github.com/jguida941/cs499-review",
         "push_age": "pushed 5d ago"
-      },
-      {
-        "name": "cs320-orig-contact-service",
-        "language": "Java",
-        "pushed_at": "2026-11-22T21:41:53Z",
-        "last_commit_msg": "Merge pull request #19 from jguida941/cs499/issue-8-contact-ownership",
-        "is_private": true,
-        "url": "https://github.com/jguida941/cs320-orig-contact-service",
-        "push_age": "pushed 5d ago"
       }
     ],
     "focus": {
@@ -11731,9 +11731,9 @@
           "is_private": false
         },
         {
-          "title": "repo-views",
-          "detail": "Python \u00b7 pushed 1 day ago",
-          "url": "https://github.com/jguida941/repo-views",
+          "title": "cs320-orig-contact-service",
+          "detail": "Java \u00b7 pushed today",
+          "url": "https://github.com/jguida941/cs320-orig-contact-service",
           "is_private": true
         }
       ],
@@ -11883,9 +11883,9 @@
     "ci_timeline": {
       "schema": "profile-ci-timeline/v1",
       "owner": "jguida941",
-      "observed_at": "2026-11-28T17:03:13Z",
-      "window_start": "2026-09-05T17:03:13Z",
-      "window_end": "2026-11-28T17:03:13Z",
+      "observed_at": "2026-11-28T18:03:14Z",
+      "window_start": "2026-09-05T18:03:14Z",
+      "window_end": "2026-11-28T18:03:14Z",
       "window_days": 84,
       "sample_limit_per_repo": 20,
       "scope": "Profile plus up to five most recently pushed nonfork repositories from the admitted personal and semverity-labs inventory, public and private; up to 20 most recent runs per repository within 84 days. Repository executions across actors, not personal contributions or complete history. Private repository workflow names, run identifiers, dates and outcomes are included.",
@@ -11906,9 +11906,21 @@
           "observed_runs": 20,
           "runs": [
             {
-              "run_id": 46168102466,
+              "run_id": 46173430308,
               "workflow": "Generate Metrics",
               "outcome": "in_progress",
+              "created_at": "2026-11-28T18:00:02Z"
+            },
+            {
+              "run_id": 46169835555,
+              "workflow": "Deploy Profile Site",
+              "outcome": "success",
+              "created_at": "2026-11-28T17:19:15Z"
+            },
+            {
+              "run_id": 46168102466,
+              "workflow": "Generate Metrics",
+              "outcome": "success",
               "created_at": "2026-11-28T17:00:06Z"
             },
             {
@@ -12012,18 +12024,280 @@
               "workflow": "Deploy Profile Site",
               "outcome": "success",
               "created_at": "2026-11-28T09:19:56Z"
+            }
+          ]
+        },
+        {
+          "repository_id": 1456914962,
+          "repository_key": "github:1456914962",
+          "full_name": "jguida941/cs499-review",
+          "owner_login": "jguida941",
+          "aliases": [
+            "jguida941/cs499-review"
+          ],
+          "is_private": true,
+          "repository": "jguida941/cs499-review",
+          "status": "partial",
+          "truncated": true,
+          "outside_window": false,
+          "observed_runs": 20,
+          "runs": [
+            {
+              "run_id": 46173622295,
+              "workflow": "Review workspace",
+              "outcome": "failure",
+              "created_at": "2026-11-28T18:01:55Z"
             },
             {
-              "run_id": 46128372760,
-              "workflow": "Generate Metrics",
-              "outcome": "success",
-              "created_at": "2026-11-28T09:00:03Z"
+              "run_id": 46173589670,
+              "workflow": "Review workspace",
+              "outcome": "failure",
+              "created_at": "2026-11-28T18:01:34Z"
             },
             {
-              "run_id": 46126395257,
-              "workflow": "Deploy Profile Site",
+              "run_id": 46173550242,
+              "workflow": "Review workspace",
+              "outcome": "failure",
+              "created_at": "2026-11-28T18:01:09Z"
+            },
+            {
+              "run_id": 45073649104,
+              "workflow": "Review workspace",
               "outcome": "success",
-              "created_at": "2026-11-28T08:33:42Z"
+              "created_at": "2026-11-22T21:43:03Z"
+            },
+            {
+              "run_id": 45073459017,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T21:41:00Z"
+            },
+            {
+              "run_id": 45064756703,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T20:08:50Z"
+            },
+            {
+              "run_id": 45064753706,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T20:08:49Z"
+            },
+            {
+              "run_id": 44981597992,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T03:39:03Z"
+            },
+            {
+              "run_id": 44981353348,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T03:35:44Z"
+            },
+            {
+              "run_id": 44981148931,
+              "workflow": "Review workspace",
+              "outcome": "failure",
+              "created_at": "2026-11-22T03:33:02Z"
+            },
+            {
+              "run_id": 44981104207,
+              "workflow": "Review workspace",
+              "outcome": "failure",
+              "created_at": "2026-11-22T03:32:28Z"
+            },
+            {
+              "run_id": 44980872142,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T03:29:33Z"
+            },
+            {
+              "run_id": 44980637952,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T03:26:26Z"
+            },
+            {
+              "run_id": 44980130307,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T03:19:57Z"
+            },
+            {
+              "run_id": 44979285838,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T03:08:55Z"
+            },
+            {
+              "run_id": 44977773400,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T02:48:33Z"
+            },
+            {
+              "run_id": 44977079838,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T02:39:09Z"
+            },
+            {
+              "run_id": 44976477600,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T02:31:14Z"
+            },
+            {
+              "run_id": 44976078397,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T02:26:12Z"
+            },
+            {
+              "run_id": 44975312762,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-22T02:16:24Z"
+            }
+          ]
+        },
+        {
+          "repository_id": 1111882613,
+          "repository_key": "github:1111882613",
+          "full_name": "jguida941/cs320-orig-contact-service",
+          "owner_login": "jguida941",
+          "aliases": [
+            "jguida941/cs320-orig-contact-service"
+          ],
+          "is_private": true,
+          "repository": "jguida941/cs320-orig-contact-service",
+          "status": "partial",
+          "truncated": true,
+          "outside_window": false,
+          "observed_runs": 20,
+          "runs": [
+            {
+              "run_id": 46173522828,
+              "workflow": "CodeQL",
+              "outcome": "failure",
+              "created_at": "2026-11-28T18:00:54Z"
+            },
+            {
+              "run_id": 46173522476,
+              "workflow": "Java CI",
+              "outcome": "failure",
+              "created_at": "2026-11-28T18:00:54Z"
+            },
+            {
+              "run_id": 45073548553,
+              "workflow": "Java CI",
+              "outcome": "success",
+              "created_at": "2026-11-22T21:41:57Z"
+            },
+            {
+              "run_id": 45073548552,
+              "workflow": "CodeQL",
+              "outcome": "failure",
+              "created_at": "2026-11-22T21:41:57Z"
+            },
+            {
+              "run_id": 45062607739,
+              "workflow": "CodeQL",
+              "outcome": "failure",
+              "created_at": "2026-11-22T19:46:03Z"
+            },
+            {
+              "run_id": 45062607714,
+              "workflow": "Java CI",
+              "outcome": "success",
+              "created_at": "2026-11-22T19:46:03Z"
+            },
+            {
+              "run_id": 45062467656,
+              "workflow": "CodeQL",
+              "outcome": "failure",
+              "created_at": "2026-11-22T19:44:36Z"
+            },
+            {
+              "run_id": 45062467647,
+              "workflow": "Java CI",
+              "outcome": "success",
+              "created_at": "2026-11-22T19:44:36Z"
+            },
+            {
+              "run_id": 45056331475,
+              "workflow": "Java CI",
+              "outcome": "success",
+              "created_at": "2026-11-22T18:39:31Z"
+            },
+            {
+              "run_id": 45056331152,
+              "workflow": "CodeQL",
+              "outcome": "failure",
+              "created_at": "2026-11-22T18:39:31Z"
+            },
+            {
+              "run_id": 45052852515,
+              "workflow": "Java CI",
+              "outcome": "success",
+              "created_at": "2026-11-22T18:03:12Z"
+            },
+            {
+              "run_id": 45052852514,
+              "workflow": "CodeQL",
+              "outcome": "failure",
+              "created_at": "2026-11-22T18:03:12Z"
+            },
+            {
+              "run_id": 45050260435,
+              "workflow": "CodeQL",
+              "outcome": "failure",
+              "created_at": "2026-11-22T17:35:01Z"
+            },
+            {
+              "run_id": 45050260358,
+              "workflow": "Java CI",
+              "outcome": "success",
+              "created_at": "2026-11-22T17:35:01Z"
+            },
+            {
+              "run_id": 45043331342,
+              "workflow": "CodeQL",
+              "outcome": "failure",
+              "created_at": "2026-11-22T16:20:59Z"
+            },
+            {
+              "run_id": 45043331245,
+              "workflow": "Java CI",
+              "outcome": "success",
+              "created_at": "2026-11-22T16:20:59Z"
+            },
+            {
+              "run_id": 45039931268,
+              "workflow": "Java CI",
+              "outcome": "success",
+              "created_at": "2026-11-22T15:44:05Z"
+            },
+            {
+              "run_id": 45039931243,
+              "workflow": "CodeQL",
+              "outcome": "failure",
+              "created_at": "2026-11-22T15:44:05Z"
+            },
+            {
+              "run_id": 45035297996,
+              "workflow": "Java CI",
+              "outcome": "success",
+              "created_at": "2026-11-22T14:53:53Z"
+            },
+            {
+              "run_id": 45035297986,
+              "workflow": "CodeQL",
+              "outcome": "failure",
+              "created_at": "2026-11-22T14:53:53Z"
             }
           ]
         },
@@ -12042,6 +12316,18 @@
           "outside_window": false,
           "observed_runs": 20,
           "runs": [
+            {
+              "run_id": 46172847761,
+              "workflow": "Private profile source checks",
+              "outcome": "in_progress",
+              "created_at": "2026-11-28T17:53:07Z"
+            },
+            {
+              "run_id": 46168690065,
+              "workflow": "Private profile source checks",
+              "outcome": "failure",
+              "created_at": "2026-11-28T17:06:24Z"
+            },
             {
               "run_id": 46165979224,
               "workflow": "Private profile source checks",
@@ -12149,18 +12435,6 @@
               "workflow": "Private profile development CI",
               "outcome": "success",
               "created_at": "2026-11-27T17:38:12Z"
-            },
-            {
-              "run_id": 46043380662,
-              "workflow": "Request a private Mac CI run",
-              "outcome": "success",
-              "created_at": "2026-11-27T17:38:07Z"
-            },
-            {
-              "run_id": 46042319624,
-              "workflow": "Request a private Mac CI run",
-              "outcome": "failure",
-              "created_at": "2026-11-27T17:30:07Z"
             }
           ]
         },
@@ -12437,280 +12711,6 @@
               "created_at": "2026-11-22T02:17:51Z"
             }
           ]
-        },
-        {
-          "repository_id": 1324050290,
-          "repository_key": "github:1324050290",
-          "full_name": "semverity-labs/semvariants",
-          "owner_login": "semverity-labs",
-          "aliases": [
-            "semverity-labs/semvariants"
-          ],
-          "is_private": true,
-          "repository": "semverity-labs/semvariants",
-          "status": "partial",
-          "truncated": true,
-          "outside_window": false,
-          "observed_runs": 20,
-          "runs": [
-            {
-              "run_id": 46064657304,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-11-27T20:35:21Z"
-            },
-            {
-              "run_id": 40794214412,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-29T00:27:48Z"
-            },
-            {
-              "run_id": 40793522989,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-29T00:21:29Z"
-            },
-            {
-              "run_id": 40633106906,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-28T04:34:40Z"
-            },
-            {
-              "run_id": 40631284016,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-28T04:15:21Z"
-            },
-            {
-              "run_id": 40616711097,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-28T01:43:13Z"
-            },
-            {
-              "run_id": 40602254297,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-27T23:27:26Z"
-            },
-            {
-              "run_id": 40600419896,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-27T23:11:47Z"
-            },
-            {
-              "run_id": 40596988181,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-27T22:43:37Z"
-            },
-            {
-              "run_id": 40593534170,
-              "workflow": "SemVariants CI",
-              "outcome": "failure",
-              "created_at": "2026-10-27T22:16:27Z"
-            },
-            {
-              "run_id": 40589037406,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-27T21:42:39Z"
-            },
-            {
-              "run_id": 40584936828,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-27T21:13:27Z"
-            },
-            {
-              "run_id": 39908383518,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-23T05:54:41Z"
-            },
-            {
-              "run_id": 39899066225,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-23T04:12:17Z"
-            },
-            {
-              "run_id": 39891792240,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-23T02:50:50Z"
-            },
-            {
-              "run_id": 39889157152,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-23T02:21:51Z"
-            },
-            {
-              "run_id": 39874407030,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-22T23:50:39Z"
-            },
-            {
-              "run_id": 39872833198,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-22T23:35:50Z"
-            },
-            {
-              "run_id": 39866844306,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-22T22:42:09Z"
-            },
-            {
-              "run_id": 39859519205,
-              "workflow": "SemVariants CI",
-              "outcome": "success",
-              "created_at": "2026-10-22T21:43:18Z"
-            }
-          ]
-        },
-        {
-          "repository_id": 1469089751,
-          "repository_key": "github:1469089751",
-          "full_name": "jguida941/repo-views",
-          "owner_login": "jguida941",
-          "aliases": [
-            "jguida941/repo-views"
-          ],
-          "is_private": true,
-          "repository": "jguida941/repo-views",
-          "status": "partial",
-          "truncated": true,
-          "outside_window": false,
-          "observed_runs": 20,
-          "runs": [
-            {
-              "run_id": 45947048929,
-              "workflow": "Verification",
-              "outcome": "cancelled",
-              "created_at": "2026-11-27T05:38:53Z"
-            },
-            {
-              "run_id": 45940960918,
-              "workflow": "Verification",
-              "outcome": "cancelled",
-              "created_at": "2026-11-27T04:36:44Z"
-            },
-            {
-              "run_id": 45939402274,
-              "workflow": "Verification",
-              "outcome": "cancelled",
-              "created_at": "2026-11-27T04:20:52Z"
-            },
-            {
-              "run_id": 45939362215,
-              "workflow": "Verification",
-              "outcome": "cancelled",
-              "created_at": "2026-11-27T04:20:28Z"
-            },
-            {
-              "run_id": 45924041185,
-              "workflow": "Verification",
-              "outcome": "cancelled",
-              "created_at": "2026-11-27T01:41:51Z"
-            },
-            {
-              "run_id": 45920965039,
-              "workflow": "Verification",
-              "outcome": "cancelled",
-              "created_at": "2026-11-27T01:09:45Z"
-            },
-            {
-              "run_id": 45910160903,
-              "workflow": "Verification",
-              "outcome": "cancelled",
-              "created_at": "2026-11-26T23:18:34Z"
-            },
-            {
-              "run_id": 45907544646,
-              "workflow": "Verification",
-              "outcome": "success",
-              "created_at": "2026-11-26T22:52:58Z"
-            },
-            {
-              "run_id": 45899017032,
-              "workflow": "Verification",
-              "outcome": "failure",
-              "created_at": "2026-11-26T21:34:03Z"
-            },
-            {
-              "run_id": 45898867324,
-              "workflow": "Verification",
-              "outcome": "cancelled",
-              "created_at": "2026-11-26T21:32:44Z"
-            },
-            {
-              "run_id": 45897542457,
-              "workflow": "Verification",
-              "outcome": "success",
-              "created_at": "2026-11-26T21:21:13Z"
-            },
-            {
-              "run_id": 45893489317,
-              "workflow": "Verification",
-              "outcome": "cancelled",
-              "created_at": "2026-11-26T20:46:45Z"
-            },
-            {
-              "run_id": 45886204083,
-              "workflow": "Verification",
-              "outcome": "success",
-              "created_at": "2026-11-26T19:47:07Z"
-            },
-            {
-              "run_id": 45885164442,
-              "workflow": "Verification",
-              "outcome": "cancelled",
-              "created_at": "2026-11-26T19:38:38Z"
-            },
-            {
-              "run_id": 45883376658,
-              "workflow": "Verification",
-              "outcome": "success",
-              "created_at": "2026-11-26T19:24:08Z"
-            },
-            {
-              "run_id": 45883370552,
-              "workflow": "Verification",
-              "outcome": "success",
-              "created_at": "2026-11-26T19:24:05Z"
-            },
-            {
-              "run_id": 45880771918,
-              "workflow": "Verification",
-              "outcome": "success",
-              "created_at": "2026-11-26T19:03:50Z"
-            },
-            {
-              "run_id": 45880762934,
-              "workflow": "Verification",
-              "outcome": "cancelled",
-              "created_at": "2026-11-26T19:03:46Z"
-            },
-            {
-              "run_id": 45880181678,
-              "workflow": "Verification",
-              "outcome": "cancelled",
-              "created_at": "2026-11-26T18:59:22Z"
-            },
-            {
-              "run_id": 45880103640,
-              "workflow": "Verification",
-              "outcome": "cancelled",
-              "created_at": "2026-11-26T18:58:42Z"
-            }
-          ]
         }
       ],
       "observed_runs": 120,
@@ -12719,7 +12719,7 @@
     "activity_analytics": {
       "schema": "profile-activity-analytics/v1",
       "window_start": "2026-10-30T00:00:00Z",
-      "window_end": "2026-11-28T17:01:00.584309Z",
+      "window_end": "2026-11-28T18:00:57.943746Z",
       "current_day_partial": true,
       "cohort": {
         "inventory": 257,
@@ -12747,23 +12747,23 @@
           "status": "partial",
           "complete": false,
           "reason": "activity_incomplete",
-          "occurred_at": "2026-11-28T16:35:27Z"
+          "occurred_at": "2026-11-28T18:00:51Z"
         },
         "history": {
           "status": "ok",
           "complete": true,
           "reason": "end_of_connection"
         },
-        "repository": "jguida941/profile-private-continuation",
-        "ref": "refs/heads/feat/profile-m0-presentation-20261125",
-        "head_sha": "22a4c587503f3ec68d69b6222afcf417d04866c7",
-        "commit_url": "https://github.com/jguida941/profile-private-continuation/commit/22a4c587503f3ec68d69b6222afcf417d04866c7",
-        "additions": 774595,
-        "deletions": 20309,
-        "commit_count": 329,
-        "observed_commits": 351,
-        "stats_observed": 329,
-        "excluded_merges": 22,
+        "repository": "jguida941/cs320-orig-contact-service",
+        "ref": "refs/heads/master",
+        "head_sha": "06c8868417b162899d3c70b07c0aecbed3df9043",
+        "commit_url": "https://github.com/jguida941/cs320-orig-contact-service/commit/06c8868417b162899d3c70b07c0aecbed3df9043",
+        "additions": 1288,
+        "deletions": 186,
+        "commit_count": 21,
+        "observed_commits": 26,
+        "stats_observed": 21,
+        "excluded_merges": 5,
         "daily": [
           {
             "date": "2026-10-30",
@@ -12779,32 +12779,32 @@
           },
           {
             "date": "2026-11-01",
-            "additions": 43969,
-            "deletions": 623,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
             "date": "2026-11-02",
-            "additions": 9125,
-            "deletions": 127,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
             "date": "2026-11-03",
-            "additions": 137788,
-            "deletions": 160,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
             "date": "2026-11-04",
-            "additions": 45561,
-            "deletions": 2177,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
             "date": "2026-11-05",
-            "additions": 6610,
-            "deletions": 891,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
@@ -12851,8 +12851,8 @@
           },
           {
             "date": "2026-11-13",
-            "additions": null,
-            "deletions": null,
+            "additions": 865,
+            "deletions": 15,
             "complete": false
           },
           {
@@ -12863,14 +12863,14 @@
           },
           {
             "date": "2026-11-15",
-            "additions": 80677,
-            "deletions": 1280,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
             "date": "2026-11-16",
-            "additions": 29313,
-            "deletions": 627,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
@@ -12887,62 +12887,62 @@
           },
           {
             "date": "2026-11-19",
-            "additions": 31409,
-            "deletions": 2186,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
             "date": "2026-11-20",
-            "additions": 199709,
-            "deletions": 1936,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
             "date": "2026-11-21",
-            "additions": 36561,
-            "deletions": 701,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
             "date": "2026-11-22",
-            "additions": 5714,
-            "deletions": 318,
+            "additions": 423,
+            "deletions": 171,
             "complete": false
           },
           {
             "date": "2026-11-23",
-            "additions": 7508,
-            "deletions": 1120,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
             "date": "2026-11-24",
-            "additions": 8452,
-            "deletions": 727,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
             "date": "2026-11-25",
-            "additions": 25726,
-            "deletions": 1036,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
             "date": "2026-11-26",
-            "additions": 18851,
-            "deletions": 1873,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
             "date": "2026-11-27",
-            "additions": 56065,
-            "deletions": 3880,
+            "additions": null,
+            "deletions": null,
             "complete": false
           },
           {
             "date": "2026-11-28",
-            "additions": 31557,
-            "deletions": 647,
+            "additions": null,
+            "deletions": null,
             "complete": false
           }
         ],
@@ -12954,37 +12954,37 @@
         "complete": false,
         "rows": [
           {
-            "id": "52258984865",
+            "id": "52265630362",
             "repository": "jguida941/profile-private-continuation",
-            "timestamp": "2026-11-28T16:35:27Z",
+            "timestamp": "2026-11-28T17:53:01Z",
             "activity_type": "push",
             "ref": "refs/heads/feat/profile-m0-presentation-20261125",
-            "after": "22a4c587503f3ec68d69b6222afcf417d04866c7",
+            "after": "148bdc3981aefe7ff2db9882708cf67a6ffb040f",
             "diff_status": "ok",
-            "additions": 1041,
-            "deletions": 36,
+            "additions": 511,
+            "deletions": 32,
             "commits": [
-              "22a4c587503f3ec68d69b6222afcf417d04866c7"
+              "148bdc3981aefe7ff2db9882708cf67a6ffb040f"
             ],
-            "compare_url": "https://github.com/jguida941/profile-private-continuation/compare/d62888792987eaa01b7a046dd53b3ff8b0f638d2...22a4c587503f3ec68d69b6222afcf417d04866c7",
-            "head_url": "https://github.com/jguida941/profile-private-continuation/commit/22a4c587503f3ec68d69b6222afcf417d04866c7",
+            "compare_url": "https://github.com/jguida941/profile-private-continuation/compare/f389f77767ce428a127b778598d2750e3f837c51...148bdc3981aefe7ff2db9882708cf67a6ffb040f",
+            "head_url": "https://github.com/jguida941/profile-private-continuation/commit/148bdc3981aefe7ff2db9882708cf67a6ffb040f",
             "is_private": true
           },
           {
-            "id": "52258014237",
+            "id": "52262755617",
             "repository": "jguida941/jguida941",
-            "timestamp": "2026-11-28T16:24:08Z",
+            "timestamp": "2026-11-28T17:19:10Z",
             "activity_type": "push",
             "ref": "refs/heads/main",
-            "after": "ec75b46f844a4961e1e8f645c320358f9253d37b",
+            "after": "58b24c02a848c66034a0cb2cc0b906305ab53c70",
             "diff_status": "ok",
-            "additions": 2293,
-            "deletions": 547,
+            "additions": 271,
+            "deletions": 271,
             "commits": [
-              "ec75b46f844a4961e1e8f645c320358f9253d37b"
+              "58b24c02a848c66034a0cb2cc0b906305ab53c70"
             ],
-            "compare_url": "https://github.com/jguida941/jguida941/compare/804a25f0f7caebee7c5305938dc2a83cba3eb19e...ec75b46f844a4961e1e8f645c320358f9253d37b",
-            "head_url": "https://github.com/jguida941/jguida941/commit/ec75b46f844a4961e1e8f645c320358f9253d37b",
+            "compare_url": "https://github.com/jguida941/jguida941/compare/ec75b46f844a4961e1e8f645c320358f9253d37b...58b24c02a848c66034a0cb2cc0b906305ab53c70",
+            "head_url": "https://github.com/jguida941/jguida941/commit/58b24c02a848c66034a0cb2cc0b906305ab53c70",
             "is_private": false
           },
           {
@@ -13012,8 +13012,8 @@
         "status": "partial",
         "complete": false,
         "window_start": "2026-10-30T00:00:00Z",
-        "window_end": "2026-11-28T17:01:00.584309Z",
-        "observed_at": "2026-11-28T17:01:00.584309Z",
+        "window_end": "2026-11-28T18:00:57.943746Z",
+        "observed_at": "2026-11-28T18:00:57.943746Z",
         "timezone": "UTC",
         "current_day_partial": true,
         "default_days": 14,
@@ -13064,7 +13064,7 @@
             "reasons": [
               "incomplete_activity_coverage"
             ],
-            "latest_push": "2026-11-28T16:35:27Z",
+            "latest_push": "2026-11-28T17:53:01Z",
             "observed_pushes": 93,
             "daily": [
               {
@@ -13231,7 +13231,7 @@
               },
               {
                 "date": "2026-11-26",
-                "count": 22,
+                "count": 20,
                 "complete": false,
                 "level": 3
               },
@@ -13243,7 +13243,7 @@
               },
               {
                 "date": "2026-11-28",
-                "count": 26,
+                "count": 28,
                 "complete": false,
                 "level": 4
               }
@@ -13448,7 +13448,7 @@
                 "daily": [
                   {
                     "date": "2026-11-26",
-                    "count": 22,
+                    "count": 20,
                     "complete": false,
                     "level": 3
                   },
@@ -13460,7 +13460,7 @@
                   },
                   {
                     "date": "2026-11-28",
-                    "count": 7,
+                    "count": 9,
                     "complete": false,
                     "level": 2
                   }
@@ -13525,7 +13525,7 @@
             "reasons": [
               "incomplete_activity_coverage"
             ],
-            "latest_push": "2026-11-28T16:24:08Z",
+            "latest_push": "2026-11-28T17:19:10Z",
             "observed_pushes": 94,
             "daily": [
               {
@@ -13680,7 +13680,7 @@
               },
               {
                 "date": "2026-11-24",
-                "count": 8,
+                "count": 7,
                 "complete": false,
                 "level": 2
               },
@@ -13704,7 +13704,7 @@
               },
               {
                 "date": "2026-11-28",
-                "count": 18,
+                "count": 19,
                 "complete": false,
                 "level": 3
               }
@@ -13921,7 +13921,7 @@
                 "daily": [
                   {
                     "date": "2026-11-24",
-                    "count": 6,
+                    "count": 5,
                     "complete": false,
                     "level": 1
                   },
@@ -13945,7 +13945,7 @@
                   },
                   {
                     "date": "2026-11-28",
-                    "count": 18,
+                    "count": 19,
                     "complete": false,
                     "level": 3
                   }
@@ -17770,11 +17770,11 @@
   },
   "generation": {
     "source_kind": "github-api",
-    "generated_at": "2026-11-28T17:03:17.217568Z",
-    "generator_revision": "ec75b46f844a4961e1e8f645c320358f9253d37b",
+    "generated_at": "2026-11-28T18:03:18.705459Z",
+    "generator_revision": "58b24c02a848c66034a0cb2cc0b906305ab53c70",
     "generator_source_digest": "ae45e2e5870c2ffee583f140026565c302867227e1942e9c3ea7b0e5351ae31e",
-    "claim_input_digest": "a52cca9aa7eb7b90f9c0f8be0735d038616f1bf46aa7aa5d9479f3827358a649",
-    "render_key": "ee5b3a88632acdb4ab28758d06ed34b4f795e6c50e52e743fe1d1165e75f59fc",
+    "claim_input_digest": "5d58d089ce3a86fb6a02fb6bcfc62212137433fed011b2b5400008468e9cbabd",
+    "render_key": "a155fbe210b794bb02bd503fb160fef9533f6933701e4d6fe4b8d83c6e801a9b",
     "schema": "profile-artifact-generation/v1"
   }
 }
