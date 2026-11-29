@@ -5,34 +5,34 @@
 
 </div>
 
-<a href="https://jguida941.github.io/jguida941/?from_snapshot=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745#overview">
+<a href="https://jguida941.github.io/jguida941/?from_snapshot=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d#overview">
 <picture>
-  <source media="(max-width: 767px)" srcset="assets/dashboard_summary_mobile.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745">
-  <img src="assets/dashboard_summary.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745" width="100%" alt="GitHub profile analytics: contributions, workflow configuration, code changes, project activity by repository and UTC day, recent repository pushes, language composition and projects. Exact values and definitions below.">
+  <source media="(max-width: 767px)" srcset="assets/dashboard_summary_mobile.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d">
+  <img src="assets/dashboard_summary.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d" width="100%" alt="GitHub profile analytics: contributions, workflow configuration, code changes, project activity by repository and UTC day, recent repository pushes, language composition and projects. Exact values and definitions below.">
 </picture>
 </a>
 
-[Weekly trend](https://jguida941.github.io/jguida941/?from_snapshot=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745#weekly-contributions) · [Calendar](https://jguida941.github.io/jguida941/?from_snapshot=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745#calendar-panel) · [Weekday totals](https://jguida941.github.io/jguida941/?from_snapshot=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745#rhythm-panel) · [Languages](https://jguida941.github.io/jguida941/?from_snapshot=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745#languages) · [Workflow configuration](https://jguida941.github.io/jguida941/?from_snapshot=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745#automation) · [Project activity details](https://jguida941.github.io/jguida941/?from_snapshot=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745#project-activity)
+[Weekly trend](https://jguida941.github.io/jguida941/?from_snapshot=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d#weekly-contributions) · [Calendar](https://jguida941.github.io/jguida941/?from_snapshot=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d#calendar-panel) · [Weekday totals](https://jguida941.github.io/jguida941/?from_snapshot=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d#rhythm-panel) · [Languages](https://jguida941.github.io/jguida941/?from_snapshot=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d#languages) · [Workflow configuration](https://jguida941.github.io/jguida941/?from_snapshot=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d#automation) · [Project activity details](https://jguida941.github.io/jguida941/?from_snapshot=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d#project-activity)
 
 <details>
 <summary>Read the numbers and definitions</summary>
 
-Reported inventory means its completeness and freshness are unverified. Repository push dates and reported headlines are independent observations, with no inferred branch or delivery status. Snapshot 2026-11-29T19:04:06.749665Z.
+Reported inventory means its completeness and freshness are unverified. Repository push dates and reported headlines are independent observations, with no inferred branch or delivery status. Snapshot 2026-11-29T20:03:44.450539Z.
 
 Contributions and calendar use one unfiltered GitHub profile response, including eligible private and organization activity. The total is GitHub's reported total; weekly and weekday charts sum the returned day counts. Values reflect the update time.
 
 | Metric | Value | Population / period | Qualification |
 | --- | ---: | --- | --- |
-| Contributions | 14,391 | github user contributions visible to provider; 2025-11-23T05:00:00Z – 2026-11-30T04:59:59Z |  |
-| contributions | 14,391 | github contribution calendar visible to provider; 2025-11-30 – 2026-11-29 · GitHub | Last date may be in progress |
-| public repos | 56 | public owned including forks; Observed 2026-11-29T19:01:37.423781Z |  |
-| public non-fork repos | 55 | public owned nonfork profile included; Observed 2026-11-29T19:01:37.423781Z |  |
-| private owned repos | 202 | private owned including forks; Observed 2026-11-29T19:01:37.423781Z |  |
-| stargazers | 58 | public owned nonfork; Observed 2026-11-29T19:01:37.423781Z |  |
-| public forks | 1 | public owned forks; Observed 2026-11-29T19:01:37.423781Z |  |
+| Contributions | 14,412 | github user contributions visible to provider; 2025-11-23T05:00:00Z – 2026-11-30T04:59:59Z |  |
+| contributions | 14,412 | github contribution calendar visible to provider; 2025-11-30 – 2026-11-29 · GitHub | Last date may be in progress |
+| public repos | 56 | public owned including forks; Observed 2026-11-29T20:01:30.812855Z |  |
+| public non-fork repos | 55 | public owned nonfork profile included; Observed 2026-11-29T20:01:30.812855Z |  |
+| private owned repos | 202 | private owned including forks; Observed 2026-11-29T20:01:30.812855Z |  |
+| stargazers | 58 | public owned nonfork; Observed 2026-11-29T20:01:30.812855Z |  |
+| public forks | 1 | public owned forks; Observed 2026-11-29T20:01:30.812855Z |  |
 | Public commits | 8,768 | owned public nonfork repositories; returned repository history |  |
-| Merged PRs | 320 | authored pull requests visible to primary pr search; 2025-11-30T05:00:00Z – 2026-11-29T19:00:45Z |  |
-| Releases · 30 days | 3 | owned public nonfork repositories; 2026-10-31T04:00:00Z – 2026-11-29T19:00:42Z |  |
+| Merged PRs | 322 | authored pull requests visible to primary pr search; 2025-11-30T05:00:00Z – 2026-11-29T20:00:37Z |  |
+| Releases · 30 days | 3 | owned public nonfork repositories; 2026-10-31T04:00:00Z – 2026-11-29T20:00:35Z |  |
 | active repos | 7 | owned public private nonfork profile included; last 7 days |  |
 | active repos | 6 | observed recent repositories with verified profile refreshes removed; last 7 days | Partial |
 | languages | 35 | owned public private nonfork profile included; observed repository HEADs |  |
@@ -63,7 +63,7 @@ Owned public + private nonfork repositories; profile included. GitHub workflow c
 | 2026-11-02 – 2026-11-08 | 351 | Complete |
 | 2026-11-09 – 2026-11-15 | 520 | Complete |
 | 2026-11-16 – 2026-11-22 | 539 | Complete |
-| 2026-11-23 – 2026-11-29 | 654 | Partial |
+| 2026-11-23 – 2026-11-29 | 675 | Partial |
 
 
 Counts reported by the GitHub contribution calendar. Private contributions are included only when returned; no public/private split or coding hours are inferred. These bars show contribution totals, not daily averages. Weekdays may occur a different number of times in this date window.
@@ -76,30 +76,30 @@ Counts reported by the GitHub contribution calendar. Private contributions are i
 | Thu | 2,297 | 52 |
 | Fri | 1,942 | 52 |
 | Sat | 2,362 | 52 |
-| Sun | 2,246 | 53 |
+| Sun | 2,267 | 53 |
 
 
 | Language | Observed bytes | Share |
 | --- | ---: | ---: |
-| Python | 101,320,847 | 69.2% |
-| Rust | 10,904,193 | 7.4% |
-| C++ | 7,922,855 | 5.4% |
-| Swift | 6,142,050 | 4.2% |
-| Makefile | 5,888,920 | 4.0% |
-| HTML | 5,374,040 | 3.7% |
+| Python | 101,512,991 | 70.9% |
+| Rust | 10,904,193 | 7.6% |
+| C++ | 7,869,352 | 5.5% |
+| Swift | 6,142,050 | 4.3% |
+| HTML | 5,374,040 | 3.8% |
+| Makefile | 2,645,774 | 1.8% |
 | Java | 2,144,963 | 1.5% |
 | JavaScript | 1,467,258 | 1.0% |
-| Shell | 1,260,401 | 0.9% |
+| Shell | 1,257,399 | 0.9% |
 | GDScript | 1,129,648 | 0.8% |
 | Jupyter Notebook | 899,502 | 0.6% |
-| TypeScript | 460,576 | 0.3% |
-| C | 443,442 | 0.3% |
-| CMake | 392,196 | 0.3% |
+| TypeScript | 459,051 | 0.3% |
+| CMake | 324,312 | 0.2% |
 | CSS | 252,928 | 0.2% |
+| C | 251,364 | 0.2% |
 | GLSL | 103,431 | 0.1% |
 | C# | 83,058 | 0.1% |
 | Assembly | 74,798 | 0.1% |
-| Rich Text Format | 71,946 | 0.0% |
+| Rich Text Format | 71,946 | 0.1% |
 | Kotlin | 22,961 | 0.0% |
 | PowerShell | 19,687 | 0.0% |
 | Dockerfile | 19,316 | 0.0% |
@@ -486,7 +486,7 @@ Counts reported by the GitHub contribution calendar. Private contributions are i
 | 2026-11-26 | 23 |
 | 2026-11-27 | 15 |
 | 2026-11-28 | 148 |
-| 2026-11-29 | 118 |
+| 2026-11-29 | 139 |
 
 
 </details>
@@ -495,8 +495,8 @@ Counts reported by the GitHub contribution calendar. Private contributions are i
 <details>
 <summary>Repository details and project links</summary>
 
-- [advising-assistance-cpp](https://github.com/jguida941/advising-assistance-cpp) — Makefile; private; repository pushed 2026-11-29T19:00:22Z. Reported headline: Merge pull request #14 from jguida941/cs499/issue-3-adviser-graph.
-- [cs499-review](https://github.com/jguida941/cs499-review) — Python; private; repository pushed 2026-11-29T18:54:42Z. Reported headline: Merge pull request #119 from jguida941/cs499/issue-96-typed-commands.
+- [cs499-review](https://github.com/jguida941/cs499-review) — Python; private; repository pushed 2026-11-29T19:58:28Z. Reported headline: Merge pull request #140 from jguida941/cs499/issue-136-milestone-thre….
+- [advising-assistance-cpp](https://github.com/jguida941/advising-assistance-cpp) — C++; private; repository pushed 2026-11-29T19:42:24Z. Reported headline: Merge pull request #19 from jguida941/cs499/issue-18-main-window-order.
 - [profile-private-continuation](https://github.com/jguida941/profile-private-continuation) — Python; private; repository pushed 2026-11-28T20:32:12Z. Reported headline: Record bounded profile receiving and restore the parent continuation.
 - [cs320-orig-contact-service](https://github.com/jguida941/cs320-orig-contact-service) — Java; private; repository pushed 2026-11-28T18:00:51Z. Reported headline: Merge pull request #20 from jguida941/cs499/issue-8-receiving-record.
 - [repo-views](https://github.com/jguida941/repo-views) — Python; private; repository pushed 2026-11-27T05:38:48Z. Reported headline: Merge pull request #37 from jguida941/work/s018-closeout.
@@ -511,8 +511,8 @@ Counts reported by the GitHub contribution calendar. Private contributions are i
 **Current Focus**
 
 Now:
-- [advising-assistance-cpp](https://github.com/jguida941/advising-assistance-cpp) — Makefile · pushed today
 - [cs499-review](https://github.com/jguida941/cs499-review) — Python · pushed today
+- [advising-assistance-cpp](https://github.com/jguida941/advising-assistance-cpp) — C++ · pushed today
 - [jguida941](https://github.com/jguida941/jguida941) — Python · pushed today
 Next:
 - No planned item supplied.
@@ -528,9 +528,9 @@ Recent Updates:
 Last 30 days · 2026-10-31 – 2026-11-29 UTC; today is partial. Inspected 11 of 11 eligible recently pushed repositories.
 
 
-Latest observed pushed branch: jguida941/cs499-review · refs/heads/cs499/issue-136-milestone-three-submission · [2f0715db379647aa6afd449c90a9847dea5e899f](https://github.com/jguida941/cs499-review/commit/2f0715db379647aa6afd449c90a9847dea5e899f).
+Latest observed pushed branch: jguida941/cs499-review · refs/heads/cs499/issue-141-accept-retire-prune · [226ccd8133d6f6db101039cbbed9bd3f0d56e833](https://github.com/jguida941/cs499-review/commit/226ccd8133d6f6db101039cbbed9bd3f0d56e833).
 
-276937 additions · 10522 deletions · observed / partial. 322 of 322 observed non-merge commits have line stats; 55 merges excluded. Summed non-merge commit line changes reachable from the selected head, not net tree size or all branches.
+277018 additions · 10546 deletions · observed / partial. 325 of 325 observed non-merge commits have line stats; 56 merges excluded. Summed non-merge commit line changes reachable from the selected head, not net tree size or all branches.
 
 | UTC date | Additions | Deletions |
 | --- | ---: | ---: |
@@ -563,7 +563,7 @@ Latest observed pushed branch: jguida941/cs499-review · refs/heads/cs499/issue-
 | 2026-11-26 | unavailable | unavailable |
 | 2026-11-27 | unavailable | unavailable |
 | 2026-11-28 | 37493 | 1756 |
-| 2026-11-29 | 34920 | 578 |
+| 2026-11-29 | 35001 | 602 |
 
 
 Selection: partial · activity_incomplete. History: ok. Missing history is not zero.
@@ -576,8 +576,8 @@ Selection: partial · activity_incomplete. History: ok. Missing history is not z
 | Repository | Observed runs | Qualification |
 | --- | ---: | --- |
 | [jguida941/jguida941](https://github.com/jguida941/jguida941) | 20 | partial |
-| [jguida941/advising-assistance-cpp](https://github.com/jguida941/advising-assistance-cpp) | 0 | empty |
 | [jguida941/cs499-review](https://github.com/jguida941/cs499-review) | 20 | partial |
+| [jguida941/advising-assistance-cpp](https://github.com/jguida941/advising-assistance-cpp) | 0 | empty |
 | [jguida941/profile-private-continuation](https://github.com/jguida941/profile-private-continuation) | 20 | partial |
 
 
@@ -601,27 +601,27 @@ Recently created:
 
 These compatibility images retain their existing presentation.
 
-<img src="assets/raw_snapshot.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745" width="100%" alt="Raw Snapshot: the generated profile metric values and their qualifications.">
+<img src="assets/raw_snapshot.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d" width="100%" alt="Raw Snapshot: the generated profile metric values and their qualifications.">
 
-- [Overview](metrics.general.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745)
-- [Streaks](assets/streak_summary.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745)
-- [Badges](assets/badges.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745)
-- [Scorecard](assets/builder_scorecard.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745)
-- [Cadence](assets/engineering_cadence.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745)
-- [Calendar](assets/contribution_calendar.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745)
-- [Focus](assets/now_next_shipped.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745)
-- [Recent work](assets/currently_working.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745)
-- [Languages](assets/lang_breakdown.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745)
-- [Rhythm](assets/activity_heatmap.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745)
-- [Projects](assets/repo_spotlight.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745)
-- [Snapshot](assets/raw_snapshot.svg?v=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745)
+- [Overview](metrics.general.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d)
+- [Streaks](assets/streak_summary.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d)
+- [Badges](assets/badges.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d)
+- [Scorecard](assets/builder_scorecard.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d)
+- [Cadence](assets/engineering_cadence.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d)
+- [Calendar](assets/contribution_calendar.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d)
+- [Focus](assets/now_next_shipped.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d)
+- [Recent work](assets/currently_working.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d)
+- [Languages](assets/lang_breakdown.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d)
+- [Rhythm](assets/activity_heatmap.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d)
+- [Projects](assets/repo_spotlight.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d)
+- [Snapshot](assets/raw_snapshot.svg?v=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d)
 
 
 </details>
 
 ### Deep Dive Data
 
-- [Open the full dashboard](https://jguida941.github.io/jguida941/?from_snapshot=a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745#overview)
+- [Open the full dashboard](https://jguida941.github.io/jguida941/?from_snapshot=d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d#overview)
 - [Open raw profile snapshot JSON](site/data/profile_snapshot.json)
 - Generated by `python scripts/profile_cli.py generate-profile --validate` from GitHub repository metadata.
 - A curated project matrix, recent delivery feed, top-language summary, and recent repository list are available in the dashboard + JSON.

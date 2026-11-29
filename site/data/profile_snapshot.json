@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:04:06.749665Z",
+  "generated_at": "2026-11-29T20:03:44.450539Z",
   "username": "jguida941",
   "dashboard_url": "https://jguida941.github.io/jguida941/",
   "theme": {
@@ -18,7 +18,7 @@
     "accent_blue": "#7aa2f7"
   },
   "snapshot": {
-    "last_year_contributions": 14391,
+    "last_year_contributions": 14412,
     "public_scope_commits": 8768,
     "total_repos": 55,
     "public_repos_total": 56,
@@ -26,19 +26,19 @@
     "private_owned_repos": 202,
     "total_stars": 58,
     "languages_count": 35,
-    "prs_merged": 320,
+    "prs_merged": 322,
     "releases": 3,
     "ci_repos": 57,
     "streak_days": 59,
-    "github_profile_contributions": 14391
+    "github_profile_contributions": 14412
   },
   "snapshot_rows": [
     {
       "key": "last_year_contributions",
       "label": "Last 12 Months Contributions",
       "dashboard_label": "12mo Contributions",
-      "value": 14391,
-      "display_value": "14,391"
+      "value": 14412,
+      "display_value": "14,412"
     },
     {
       "key": "public_scope_commits",
@@ -93,8 +93,8 @@
       "key": "prs_merged",
       "label": "PRs Merged (Last 12 Months)",
       "dashboard_label": "PRs Merged (12mo)",
-      "value": 320,
-      "display_value": "320"
+      "value": 322,
+      "display_value": "322"
     },
     {
       "key": "releases",
@@ -122,8 +122,8 @@
     {
       "key": "last_year_contributions",
       "label": "12mo Contributions",
-      "value": 14391,
-      "display_value": "14,391"
+      "value": 14412,
+      "display_value": "14,412"
     },
     {
       "key": "public_scope_commits",
@@ -170,8 +170,8 @@
     {
       "key": "prs_merged",
       "label": "PRs Merged (12mo)",
-      "value": 320,
-      "display_value": "320"
+      "value": 322,
+      "display_value": "322"
     },
     {
       "key": "releases",
@@ -229,7 +229,7 @@
         "population_signature": "3f7fd994baf9e875f0bc",
         "window_start": null,
         "window_end": null,
-        "observed_at": "2026-11-29T19:00:38Z",
+        "observed_at": "2026-11-29T20:00:31Z",
         "source_id": "github_rest_repo_commits",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -240,12 +240,12 @@
         "source_metric_id": "github_default_profile_contribution_total_and_days",
         "status": "ok",
         "complete": true,
-        "source_content_digest": "sha256:aa572ab68a269ef7b7b404423026ddfa340a9867da04283d56e44f5950ea9b42",
+        "source_content_digest": "sha256:00e14a6ae6f1fc06f075ec301030603c5d3cd31ea24b658b0a01b2fc3b753d3f",
         "population_id": "github-contribution-calendar-visible-to-provider",
         "population_signature": null,
         "window_start": "2025-11-23T05:00:00Z",
         "window_end": "2026-11-30T04:59:59Z",
-        "observed_at": "2026-11-29T19:00:46Z",
+        "observed_at": "2026-11-29T20:00:38Z",
         "source_id": "github_graphql_default_contributions_collection",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -254,14 +254,14 @@
         "schema": "profile-provider-observation/v1",
         "metric_id": "github_profile_contributions",
         "source_metric_id": "github_default_profile_contribution_total",
-        "source_content_digest": "sha256:aa572ab68a269ef7b7b404423026ddfa340a9867da04283d56e44f5950ea9b42",
+        "source_content_digest": "sha256:00e14a6ae6f1fc06f075ec301030603c5d3cd31ea24b658b0a01b2fc3b753d3f",
         "status": "ok",
         "complete": true,
         "population_id": "github-user-contributions-visible-to-provider",
         "population_signature": null,
         "window_start": "2025-11-23T05:00:00Z",
         "window_end": "2026-11-30T04:59:59Z",
-        "observed_at": "2026-11-29T19:00:46Z",
+        "observed_at": "2026-11-29T20:00:38Z",
         "source_id": "github_graphql_default_contributions_collection",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -275,8 +275,8 @@
         "population_id": "owned-public-nonfork-repositories",
         "population_signature": "3f7fd994baf9e875f0bc",
         "window_start": "2026-10-31T04:00:00Z",
-        "window_end": "2026-11-29T19:00:42Z",
-        "observed_at": "2026-11-29T19:00:45Z",
+        "window_end": "2026-11-29T20:00:35Z",
+        "observed_at": "2026-11-29T20:00:37Z",
         "source_id": "github_rest_repo_releases",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -290,8 +290,8 @@
         "population_id": "authored-pull-requests-visible-to-primary-pr-search",
         "population_signature": null,
         "window_start": "2025-11-30T05:00:00Z",
-        "window_end": "2026-11-29T19:00:45Z",
-        "observed_at": "2026-11-29T19:00:45Z",
+        "window_end": "2026-11-29T20:00:37Z",
+        "observed_at": "2026-11-29T20:00:37Z",
         "source_id": "github_rest_merged_pr_search_primary",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -306,7 +306,7 @@
         "population_signature": "jguida941:100:3:300",
         "window_start": null,
         "window_end": null,
-        "observed_at": "2026-11-29T19:00:35Z",
+        "observed_at": "2026-11-29T20:00:29Z",
         "source_id": "github_rest_public_events",
         "source_mode": "live",
         "completion_reason": "terminal_page"
@@ -321,11 +321,11 @@
     "avg_release_gap_days": 0.04677083333333333,
     "stars_per_public_repo": 1.0545454545454545,
     "ci_coverage_pct": 22.17898832684825,
-    "last_year_contributions": 14391,
+    "last_year_contributions": 14412,
     "active_days_last_year": 336,
     "automation_workflows": 183,
-    "primary_lang_share_pct": 69.2,
-    "median_days_since_push": 399.0,
+    "primary_lang_share_pct": 70.9,
+    "median_days_since_push": 400.0,
     "days_since_last_push": 0.0
   },
   "scorecard_cards": [
@@ -333,8 +333,8 @@
       "key": "last_year_contributions",
       "label": "12mo Contributions",
       "detail": "contribution calendar",
-      "value": 14391,
-      "display_value": "14,391",
+      "value": 14412,
+      "display_value": "14,412",
       "accent": "#7dcfff"
     },
     {
@@ -381,8 +381,8 @@
       "key": "primary_lang_share_pct",
       "label": "Primary Language",
       "detail": "share of code by bytes",
-      "value": 69.2,
-      "display_value": "69.2%",
+      "value": 70.9,
+      "display_value": "70.9%",
       "accent": "#7aa2f7"
     },
     {
@@ -468,63 +468,63 @@
   "top_languages": [
     {
       "name": "Python",
-      "bytes": 101320847,
-      "percent": 69.17
+      "bytes": 101512991,
+      "percent": 70.93
     },
     {
       "name": "Rust",
       "bytes": 10904193,
-      "percent": 7.44
+      "percent": 7.62
     },
     {
       "name": "C++",
-      "bytes": 7922855,
-      "percent": 5.41
+      "bytes": 7869352,
+      "percent": 5.5
     },
     {
       "name": "Swift",
       "bytes": 6142050,
-      "percent": 4.19
-    },
-    {
-      "name": "Makefile",
-      "bytes": 5888920,
-      "percent": 4.02
+      "percent": 4.29
     },
     {
       "name": "HTML",
       "bytes": 5374040,
-      "percent": 3.67
+      "percent": 3.76
+    },
+    {
+      "name": "Makefile",
+      "bytes": 2645774,
+      "percent": 1.85
     },
     {
       "name": "Java",
       "bytes": 2144963,
-      "percent": 1.46
+      "percent": 1.5
     },
     {
       "name": "JavaScript",
       "bytes": 1467258,
-      "percent": 1.0
+      "percent": 1.03
     },
     {
       "name": "Shell",
-      "bytes": 1260401,
-      "percent": 0.86
+      "bytes": 1257399,
+      "percent": 0.88
     },
     {
       "name": "GDScript",
       "bytes": 1129648,
-      "percent": 0.77
+      "percent": 0.79
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 899502,
-      "percent": 0.61
+      "percent": 0.63
     },
     {
       "name": "TypeScript",
-      "bytes": 460576,
-      "percent": 0.31
+      "bytes": 459051,
+      "percent": 0.32
     }
   ],
   "repo_language_matrix": [
@@ -577,22 +577,6 @@
       "featured": true
     },
     {
-      "name": "advising-assistance-cpp",
-      "full_name": "jguida941/advising-assistance-cpp",
-      "url": "https://github.com/jguida941/advising-assistance-cpp",
-      "language": "Makefile",
-      "stars": 1,
-      "forks": 0,
-      "ci": "no",
-      "pushed_at": "2026-11-29",
-      "pushed_at_raw": "2026-11-29T19:00:22Z",
-      "pushed_ago": "today",
-      "created_at": "2025-10-19",
-      "last_commit_msg": "Merge pull request #14 from jguida941/cs499/issue-3-adviser-graph",
-      "is_private": true,
-      "featured": false
-    },
-    {
       "name": "cs499-review",
       "full_name": "jguida941/cs499-review",
       "url": "https://github.com/jguida941/cs499-review",
@@ -601,10 +585,26 @@
       "forks": 0,
       "ci": "yes",
       "pushed_at": "2026-11-29",
-      "pushed_at_raw": "2026-11-29T18:54:42Z",
+      "pushed_at_raw": "2026-11-29T19:58:28Z",
       "pushed_ago": "today",
       "created_at": "2026-11-13",
-      "last_commit_msg": "Merge pull request #119 from jguida941/cs499/issue-96-typed-commands",
+      "last_commit_msg": "Merge pull request #140 from jguida941/cs499/issue-136-milestone-thre\u2026",
+      "is_private": true,
+      "featured": false
+    },
+    {
+      "name": "advising-assistance-cpp",
+      "full_name": "jguida941/advising-assistance-cpp",
+      "url": "https://github.com/jguida941/advising-assistance-cpp",
+      "language": "C++",
+      "stars": 1,
+      "forks": 0,
+      "ci": "no",
+      "pushed_at": "2026-11-29",
+      "pushed_at_raw": "2026-11-29T19:42:24Z",
+      "pushed_ago": "today",
+      "created_at": "2025-10-19",
+      "last_commit_msg": "Merge pull request #19 from jguida941/cs499/issue-18-main-window-order",
       "is_private": true,
       "featured": false
     },
@@ -617,7 +617,7 @@
       "forks": 0,
       "ci": "yes",
       "pushed_at": "2026-11-29",
-      "pushed_at_raw": "2026-11-29T18:24:17Z",
+      "pushed_at_raw": "2026-11-29T19:27:48Z",
       "pushed_ago": "today",
       "created_at": "2026-02-20",
       "last_commit_msg": "recent push detected",
@@ -634,7 +634,7 @@
       "ci": "yes",
       "pushed_at": "2026-11-28",
       "pushed_at_raw": "2026-11-28T20:32:12Z",
-      "pushed_ago": "22 hours ago",
+      "pushed_ago": "23 hours ago",
       "created_at": "2026-10-11",
       "last_commit_msg": "Record bounded profile receiving and restore the parent continuation",
       "is_private": true,
@@ -875,7 +875,7 @@
       "visibility": "private",
       "description": "Private coursework review workspace that invokes existing tools and application repositories.",
       "html_url": "https://github.com/jguida941/cs499-review",
-      "pushed_at": "2026-11-29T18:54:42Z",
+      "pushed_at": "2026-11-29T19:58:28Z",
       "created_at": "2026-11-13T17:44:30Z",
       "stargazers_count": 0,
       "stargazers_count_observed": true,
@@ -887,7 +887,7 @@
       "has_ci_workflows": true,
       "workflow_file_count": 1,
       "language_bytes": {
-        "Python": 1101337,
+        "Python": 1293481,
         "JavaScript": 57589,
         "CSS": 41109,
         "HTML": 28905,
@@ -897,7 +897,7 @@
         "Makefile": 2102
       },
       "language_bytes_complete": true,
-      "latest_commit_message": "Merge pull request #119 from jguida941/cs499/issue-96-typed-commands"
+      "latest_commit_message": "Merge pull request #140 from jguida941/cs499/issue-136-milestone-thre\u2026"
     },
     {
       "name": "bounded-slices-skill",
@@ -1088,15 +1088,15 @@
   "focus": {
     "now": [
       {
-        "title": "advising-assistance-cpp",
-        "detail": "Makefile \u00b7 pushed today",
-        "url": "https://github.com/jguida941/advising-assistance-cpp",
-        "is_private": true
-      },
-      {
         "title": "cs499-review",
         "detail": "Python \u00b7 pushed today",
         "url": "https://github.com/jguida941/cs499-review",
+        "is_private": true
+      },
+      {
+        "title": "advising-assistance-cpp",
+        "detail": "C++ \u00b7 pushed today",
+        "url": "https://github.com/jguida941/advising-assistance-cpp",
         "is_private": true
       },
       {
@@ -1128,25 +1128,25 @@
   "activity_feed": [
     {
       "kind": "activity",
-      "title": "Merge pull request #14 from jguida941/cs499/issue-3-adviser-graph",
-      "url": "https://github.com/jguida941/advising-assistance-cpp",
-      "repo": "jguida941/advising-assistance-cpp",
-      "repo_url": "https://github.com/jguida941/advising-assistance-cpp",
-      "state": "PUSH",
-      "time_ago": "today",
-      "created_at": "2026-11-29T19:00:22Z",
-      "is_private": true,
-      "observation_source": "repository push metadata"
-    },
-    {
-      "kind": "activity",
-      "title": "Merge pull request #119 from jguida941/cs499/issue-96-typed-commands",
+      "title": "Merge pull request #140 from jguida941/cs499/issue-136-milestone-thre\u2026",
       "url": "https://github.com/jguida941/cs499-review",
       "repo": "jguida941/cs499-review",
       "repo_url": "https://github.com/jguida941/cs499-review",
       "state": "PUSH",
       "time_ago": "today",
-      "created_at": "2026-11-29T18:54:42Z",
+      "created_at": "2026-11-29T19:58:28Z",
+      "is_private": true,
+      "observation_source": "repository push metadata"
+    },
+    {
+      "kind": "activity",
+      "title": "Merge pull request #19 from jguida941/cs499/issue-18-main-window-order",
+      "url": "https://github.com/jguida941/advising-assistance-cpp",
+      "repo": "jguida941/advising-assistance-cpp",
+      "repo_url": "https://github.com/jguida941/advising-assistance-cpp",
+      "state": "PUSH",
+      "time_ago": "today",
+      "created_at": "2026-11-29T19:42:24Z",
       "is_private": true,
       "observation_source": "repository push metadata"
     },
@@ -1158,7 +1158,7 @@
       "repo_url": "https://github.com/jguida941/jguida941",
       "state": "PUSH",
       "time_ago": "today",
-      "created_at": "2026-11-29T18:24:17Z",
+      "created_at": "2026-11-29T19:27:48Z",
       "is_private": false,
       "observation_source": "repository push metadata"
     },
@@ -1169,7 +1169,7 @@
       "repo": "jguida941/profile-private-continuation",
       "repo_url": "https://github.com/jguida941/profile-private-continuation",
       "state": "PUSH",
-      "time_ago": "22 hours ago",
+      "time_ago": "23 hours ago",
       "created_at": "2026-11-28T20:32:12Z",
       "is_private": true,
       "observation_source": "repository push metadata"
@@ -1366,7 +1366,7 @@
       351,
       520,
       539,
-      654
+      675
     ],
     "contribution_trend": {
       "status": "available",
@@ -1483,7 +1483,7 @@
           "observed_start": "2026-11-23",
           "observed_end": "2026-11-29",
           "days_observed": 7,
-          "contributions": 654,
+          "contributions": 675,
           "partial": true
         }
       ],
@@ -1491,9 +1491,9 @@
     },
     "automation_workflows": 183,
     "automation_repos": 57,
-    "primary_lang_share_pct": 69.2,
+    "primary_lang_share_pct": 70.9,
     "languages_over_5pct": 3,
-    "median_days_since_push": 399.0,
+    "median_days_since_push": 400.0,
     "days_since_last_push": 0.0,
     "public_repos_total": 56,
     "public_nonfork_repos": 55,
@@ -1506,15 +1506,15 @@
     "schema": "profile-provider-observation/v1",
     "metric_id": "github_profile_contributions",
     "source_metric_id": "github_default_profile_contribution_total",
-    "source_content_digest": "sha256:aa572ab68a269ef7b7b404423026ddfa340a9867da04283d56e44f5950ea9b42",
-    "value": 14391,
+    "source_content_digest": "sha256:00e14a6ae6f1fc06f075ec301030603c5d3cd31ea24b658b0a01b2fc3b753d3f",
+    "value": 14412,
     "status": "ok",
     "complete": true,
     "population_id": "github-user-contributions-visible-to-provider",
     "population_signature": null,
     "window_start": "2025-11-23T05:00:00Z",
     "window_end": "2026-11-30T04:59:59Z",
-    "observed_at": "2026-11-29T19:00:46Z",
+    "observed_at": "2026-11-29T20:00:38Z",
     "source_id": "github_graphql_default_contributions_collection",
     "source_mode": "live",
     "completion_reason": "all_components_observed"
@@ -1524,7 +1524,7 @@
     "source_id": "github_personal_owned_repository_census",
     "population_id": "personal-owned-repositories",
     "source_mode": "live",
-    "observed_at": "2026-11-29T19:01:37.423781Z",
+    "observed_at": "2026-11-29T20:01:30.812855Z",
     "metrics": {
       "public_repos_total": {
         "value": 56,
@@ -1547,9 +1547,9 @@
         "complete": true
       }
     },
-    "snapshot_generated_at": "2026-11-29T19:04:06.749665Z"
+    "snapshot_generated_at": "2026-11-29T20:03:44.450539Z"
   },
-  "collection_started_at": "2026-11-29T19:00:22.675199+00:00",
+  "collection_started_at": "2026-11-29T20:00:19.184611+00:00",
   "automation": {
     "public": {
       "observed_eligible_repos": 55,
@@ -1625,16 +1625,32 @@
   "ci_execution": {
     "schema": "profile-ci-execution/v1",
     "repository": "jguida941/jguida941",
-    "observed_at": "2026-11-29T19:02:28Z",
+    "observed_at": "2026-11-29T20:02:19Z",
     "sample_limit": 12,
     "scope": "Latest observed GitHub Actions runs in the public profile repository, across branches; not account-wide.",
     "status": "available",
     "observed_runs": 12,
     "runs": [
       {
-        "run_id": 46298350399,
+        "run_id": 46303974965,
         "workflow": "Generate Metrics",
         "outcome": "in_progress",
+        "created_at": "2026-11-29T20:00:02Z",
+        "event": "workflow_dispatch",
+        "head_branch": "main"
+      },
+      {
+        "run_id": 46301038454,
+        "workflow": "Deploy Profile Site",
+        "outcome": "success",
+        "created_at": "2026-11-29T19:27:56Z",
+        "event": "workflow_run",
+        "head_branch": "main"
+      },
+      {
+        "run_id": 46298350399,
+        "workflow": "Generate Metrics",
+        "outcome": "success",
         "created_at": "2026-11-29T19:00:02Z",
         "event": "workflow_dispatch",
         "head_branch": "main"
@@ -1710,31 +1726,15 @@
         "created_at": "2026-11-29T14:41:06Z",
         "event": "workflow_run",
         "head_branch": "main"
-      },
-      {
-        "run_id": 46271514514,
-        "workflow": "Generate Metrics",
-        "outcome": "success",
-        "created_at": "2026-11-29T14:12:09Z",
-        "event": "workflow_dispatch",
-        "head_branch": "main"
-      },
-      {
-        "run_id": 46267141465,
-        "workflow": "Deploy Profile Site",
-        "outcome": "success",
-        "created_at": "2026-11-29T13:22:46Z",
-        "event": "workflow_run",
-        "head_branch": "main"
       }
     ]
   },
   "ci_timeline": {
     "schema": "profile-ci-timeline/v1",
     "owner": "jguida941",
-    "observed_at": "2026-11-29T19:04:01Z",
-    "window_start": "2026-09-06T19:04:01Z",
-    "window_end": "2026-11-29T19:04:01Z",
+    "observed_at": "2026-11-29T20:03:40Z",
+    "window_start": "2026-09-06T20:03:40Z",
+    "window_end": "2026-11-29T20:03:40Z",
     "window_days": 84,
     "sample_limit_per_repo": 20,
     "scope": "Profile plus up to five most recently pushed nonfork repositories from the admitted personal and semverity-labs inventory, public and private; up to 20 most recent runs per repository within 84 days. Repository executions across actors, not personal contributions or complete history. Private repository workflow names, run identifiers, dates and outcomes are included.",
@@ -1755,9 +1755,21 @@
         "observed_runs": 20,
         "runs": [
           {
-            "run_id": 46298350399,
+            "run_id": 46303974965,
             "workflow": "Generate Metrics",
             "outcome": "in_progress",
+            "created_at": "2026-11-29T20:00:02Z"
+          },
+          {
+            "run_id": 46301038454,
+            "workflow": "Deploy Profile Site",
+            "outcome": "success",
+            "created_at": "2026-11-29T19:27:56Z"
+          },
+          {
+            "run_id": 46298350399,
+            "workflow": "Generate Metrics",
+            "outcome": "success",
             "created_at": "2026-11-29T19:00:02Z"
           },
           {
@@ -1861,36 +1873,8 @@
             "workflow": "Deploy Profile Site",
             "outcome": "success",
             "created_at": "2026-11-29T11:22:54Z"
-          },
-          {
-            "run_id": 46255026292,
-            "workflow": "Generate Metrics",
-            "outcome": "success",
-            "created_at": "2026-11-29T11:00:04Z"
-          },
-          {
-            "run_id": 46251742266,
-            "workflow": "Deploy Profile Site",
-            "outcome": "success",
-            "created_at": "2026-11-29T10:19:26Z"
           }
         ]
-      },
-      {
-        "repository_id": 1079152453,
-        "repository_key": "github:1079152453",
-        "full_name": "jguida941/advising-assistance-cpp",
-        "owner_login": "jguida941",
-        "aliases": [
-          "jguida941/advising-assistance-cpp"
-        ],
-        "is_private": true,
-        "repository": "jguida941/advising-assistance-cpp",
-        "status": "empty",
-        "truncated": false,
-        "outside_window": false,
-        "observed_runs": 0,
-        "runs": []
       },
       {
         "repository_id": 1456914962,
@@ -1907,6 +1891,36 @@
         "outside_window": false,
         "observed_runs": 20,
         "runs": [
+          {
+            "run_id": 46303849168,
+            "workflow": "Review workspace",
+            "outcome": "skipped",
+            "created_at": "2026-11-29T19:58:32Z"
+          },
+          {
+            "run_id": 46302686145,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-29T19:45:41Z"
+          },
+          {
+            "run_id": 46302408849,
+            "workflow": "Review workspace",
+            "outcome": "success",
+            "created_at": "2026-11-29T19:42:39Z"
+          },
+          {
+            "run_id": 46302362759,
+            "workflow": "Review workspace",
+            "outcome": "skipped",
+            "created_at": "2026-11-29T19:42:09Z"
+          },
+          {
+            "run_id": 46301016066,
+            "workflow": "Review workspace",
+            "outcome": "skipped",
+            "created_at": "2026-11-29T19:27:41Z"
+          },
           {
             "run_id": 46297885815,
             "workflow": "Review workspace",
@@ -1996,38 +2010,24 @@
             "workflow": "Review workspace",
             "outcome": "success",
             "created_at": "2026-11-29T01:51:53Z"
-          },
-          {
-            "run_id": 46212175042,
-            "workflow": "Review workspace",
-            "outcome": "success",
-            "created_at": "2026-11-29T01:39:25Z"
-          },
-          {
-            "run_id": 46208927595,
-            "workflow": "Review workspace",
-            "outcome": "success",
-            "created_at": "2026-11-29T00:58:07Z"
-          },
-          {
-            "run_id": 46208658928,
-            "workflow": "Review workspace",
-            "outcome": "success",
-            "created_at": "2026-11-29T00:54:43Z"
-          },
-          {
-            "run_id": 46204436234,
-            "workflow": "Review workspace",
-            "outcome": "success",
-            "created_at": "2026-11-29T00:02:14Z"
-          },
-          {
-            "run_id": 46204143805,
-            "workflow": "Review workspace",
-            "outcome": "success",
-            "created_at": "2026-11-28T23:58:45Z"
           }
         ]
+      },
+      {
+        "repository_id": 1079152453,
+        "repository_key": "github:1079152453",
+        "full_name": "jguida941/advising-assistance-cpp",
+        "owner_login": "jguida941",
+        "aliases": [
+          "jguida941/advising-assistance-cpp"
+        ],
+        "is_private": true,
+        "repository": "jguida941/advising-assistance-cpp",
+        "status": "empty",
+        "truncated": false,
+        "outside_window": false,
+        "observed_runs": 0,
+        "runs": []
       },
       {
         "repository_id": 1335668539,
@@ -2445,7 +2445,7 @@
     "status": "partial"
   },
   "contribution_calendar": {
-    "total": 14391,
+    "total": 14412,
     "weeks": [
       [
         {
@@ -4010,7 +4010,7 @@
         },
         {
           "date": "2026-11-29",
-          "count": 118
+          "count": 139
         }
       ]
     ],
@@ -4027,7 +4027,7 @@
     "window_start": "2025-11-30",
     "window_end": "2026-11-29",
     "days_observed": 365,
-    "total": 14292,
+    "total": 14313,
     "weekdays": [
       {
         "weekday": "Mon",
@@ -4061,7 +4061,7 @@
       },
       {
         "weekday": "Sun",
-        "contributions": 2246,
+        "contributions": 2267,
         "days_observed": 53
       }
     ],
@@ -4117,24 +4117,24 @@
       },
       {
         "weekday": "Sun",
-        "contributions": 2246,
+        "contributions": 2267,
         "days_observed": 53,
-        "count_text": "2,246"
+        "count_text": "2,267"
       }
     ]
   },
   "activity_analytics": {
     "schema": "profile-activity-analytics/v1",
     "window_start": "2026-10-31T00:00:00Z",
-    "window_end": "2026-11-29T19:01:07.901921Z",
+    "window_end": "2026-11-29T20:00:58.833391Z",
     "current_day_partial": true,
     "cohort": {
       "inventory": 257,
       "eligible": 11,
       "selected": 11,
       "queried": 11,
-      "complete": 4,
-      "partial": 7,
+      "complete": 5,
+      "partial": 6,
       "unavailable": 0,
       "inventory_complete": true,
       "excluded": {
@@ -4154,7 +4154,7 @@
         "status": "partial",
         "complete": false,
         "reason": "activity_incomplete",
-        "occurred_at": "2026-11-29T18:54:42Z"
+        "occurred_at": "2026-11-29T19:58:28Z"
       },
       "history": {
         "status": "ok",
@@ -4162,15 +4162,15 @@
         "reason": "end_of_connection"
       },
       "repository": "jguida941/cs499-review",
-      "ref": "refs/heads/cs499/issue-136-milestone-three-submission",
-      "head_sha": "2f0715db379647aa6afd449c90a9847dea5e899f",
-      "commit_url": "https://github.com/jguida941/cs499-review/commit/2f0715db379647aa6afd449c90a9847dea5e899f",
-      "additions": 276937,
-      "deletions": 10522,
-      "commit_count": 322,
-      "observed_commits": 377,
-      "stats_observed": 322,
-      "excluded_merges": 55,
+      "ref": "refs/heads/cs499/issue-141-accept-retire-prune",
+      "head_sha": "226ccd8133d6f6db101039cbbed9bd3f0d56e833",
+      "commit_url": "https://github.com/jguida941/cs499-review/commit/226ccd8133d6f6db101039cbbed9bd3f0d56e833",
+      "additions": 277018,
+      "deletions": 10546,
+      "commit_count": 325,
+      "observed_commits": 381,
+      "stats_observed": 325,
+      "excluded_merges": 56,
       "daily": [
         {
           "date": "2026-10-31",
@@ -4348,8 +4348,8 @@
         },
         {
           "date": "2026-11-29",
-          "additions": 34920,
-          "deletions": 578,
+          "additions": 35001,
+          "deletions": 602,
           "complete": false
         }
       ],
@@ -4361,55 +4361,54 @@
       "complete": false,
       "rows": [
         {
-          "id": "52380573110",
-          "repository": "jguida941/advising-assistance-cpp",
-          "timestamp": "2026-11-29T18:59:34Z",
-          "activity_type": "push",
-          "ref": "refs/heads/cs499/issue-16-order-visible",
-          "after": "d61907321101d5243e424a400bf11fed3dbab028",
-          "diff_status": "ok",
-          "additions": 120,
-          "deletions": 17,
-          "commits": [
-            "d61907321101d5243e424a400bf11fed3dbab028"
-          ],
-          "compare_url": "https://github.com/jguida941/advising-assistance-cpp/compare/e738a9c450ebdb9522c21c3b1c39fa780a236b58...d61907321101d5243e424a400bf11fed3dbab028",
-          "head_url": "https://github.com/jguida941/advising-assistance-cpp/commit/d61907321101d5243e424a400bf11fed3dbab028",
-          "is_private": true
-        },
-        {
-          "id": "52380166349",
+          "id": "52384236782",
           "repository": "jguida941/cs499-review",
-          "timestamp": "2026-11-29T18:54:42Z",
+          "timestamp": "2026-11-29T19:42:05Z",
           "activity_type": "push",
           "ref": "refs/heads/cs499/issue-136-milestone-three-submission",
-          "after": "2f0715db379647aa6afd449c90a9847dea5e899f",
+          "after": "1439912022cbbae334a48ebf89a170876de2b098",
           "diff_status": "ok",
-          "additions": 1316,
-          "deletions": 0,
+          "additions": 36,
+          "deletions": 21,
           "commits": [
-            "1f379346812751235783915ab92f455e8c6cf41f",
-            "2f0715db379647aa6afd449c90a9847dea5e899f"
+            "1439912022cbbae334a48ebf89a170876de2b098"
           ],
-          "compare_url": "https://github.com/jguida941/cs499-review/compare/7f1afecd42a67c42c948f571759ee31302f31765...2f0715db379647aa6afd449c90a9847dea5e899f",
-          "head_url": "https://github.com/jguida941/cs499-review/commit/2f0715db379647aa6afd449c90a9847dea5e899f",
+          "compare_url": "https://github.com/jguida941/cs499-review/compare/40b4450049ccb4f9f31d5549a367bfe6d0c3a7c0...1439912022cbbae334a48ebf89a170876de2b098",
+          "head_url": "https://github.com/jguida941/cs499-review/commit/1439912022cbbae334a48ebf89a170876de2b098",
           "is_private": true
         },
         {
-          "id": "52377557960",
+          "id": "52383972677",
+          "repository": "jguida941/advising-assistance-cpp",
+          "timestamp": "2026-11-29T19:39:03Z",
+          "activity_type": "push",
+          "ref": "refs/heads/cs499/issue-18-main-window-order",
+          "after": "30761088773dbd19c39e193dace64b07a2f2a4c6",
+          "diff_status": "ok",
+          "additions": 28,
+          "deletions": 17,
+          "commits": [
+            "30761088773dbd19c39e193dace64b07a2f2a4c6"
+          ],
+          "compare_url": "https://github.com/jguida941/advising-assistance-cpp/compare/275c41f81252f9d7c5ed6ac6af37f5a3f63c9bbc...30761088773dbd19c39e193dace64b07a2f2a4c6",
+          "head_url": "https://github.com/jguida941/advising-assistance-cpp/commit/30761088773dbd19c39e193dace64b07a2f2a4c6",
+          "is_private": true
+        },
+        {
+          "id": "52383011500",
           "repository": "jguida941/jguida941",
-          "timestamp": "2026-11-29T18:24:17Z",
+          "timestamp": "2026-11-29T19:27:48Z",
           "activity_type": "push",
           "ref": "refs/heads/main",
-          "after": "fad0eddd49ffb37848ead2002fcb103b5e4cc07c",
+          "after": "64d59a0ecf5e9345d0a32c9d4cac177808a17bfc",
           "diff_status": "ok",
-          "additions": 1090,
-          "deletions": 1347,
+          "additions": 1185,
+          "deletions": 1115,
           "commits": [
-            "fad0eddd49ffb37848ead2002fcb103b5e4cc07c"
+            "64d59a0ecf5e9345d0a32c9d4cac177808a17bfc"
           ],
-          "compare_url": "https://github.com/jguida941/jguida941/compare/71ec8d3718f2ea22e11ca5aa8a00ea68ac7b51ef...fad0eddd49ffb37848ead2002fcb103b5e4cc07c",
-          "head_url": "https://github.com/jguida941/jguida941/commit/fad0eddd49ffb37848ead2002fcb103b5e4cc07c",
+          "compare_url": "https://github.com/jguida941/jguida941/compare/fad0eddd49ffb37848ead2002fcb103b5e4cc07c...64d59a0ecf5e9345d0a32c9d4cac177808a17bfc",
+          "head_url": "https://github.com/jguida941/jguida941/commit/64d59a0ecf5e9345d0a32c9d4cac177808a17bfc",
           "is_private": false
         }
       ],
@@ -4420,8 +4419,8 @@
       "status": "partial",
       "complete": false,
       "window_start": "2026-10-31T00:00:00Z",
-      "window_end": "2026-11-29T19:01:07.901921Z",
-      "observed_at": "2026-11-29T19:01:07.901921Z",
+      "window_end": "2026-11-29T20:00:58.833391Z",
+      "observed_at": "2026-11-29T20:00:58.833391Z",
       "timezone": "UTC",
       "current_day_partial": true,
       "default_days": 14,
@@ -4465,455 +4464,6 @@
       ],
       "rows": [
         {
-          "repository": "jguida941/advising-assistance-cpp",
-          "is_private": true,
-          "status": "partial",
-          "complete": false,
-          "reasons": [
-            "incomplete_activity_coverage"
-          ],
-          "latest_push": "2026-11-29T18:59:34Z",
-          "observed_pushes": 11,
-          "daily": [
-            {
-              "date": "2026-10-31",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-01",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-02",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-03",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-04",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-05",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-06",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-07",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-08",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-09",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-10",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-11",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-12",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-13",
-              "count": 4,
-              "complete": false,
-              "level": 1
-            },
-            {
-              "date": "2026-11-14",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-15",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-16",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-17",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-18",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-19",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-20",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-21",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-22",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-23",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-24",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-25",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-26",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-27",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-28",
-              "count": 2,
-              "complete": false,
-              "level": 1
-            },
-            {
-              "date": "2026-11-29",
-              "count": 5,
-              "complete": false,
-              "level": 1
-            }
-          ],
-          "branch_empty_daily": [
-            {
-              "date": "2026-10-31",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-01",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-02",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-03",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-04",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-05",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-06",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-07",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-08",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-09",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-10",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-11",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-12",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-13",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-14",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-15",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-16",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-17",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-18",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-19",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-20",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-21",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-22",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-23",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-24",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-25",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-26",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-27",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-28",
-              "count": null,
-              "complete": false,
-              "level": null
-            },
-            {
-              "date": "2026-11-29",
-              "count": null,
-              "complete": false,
-              "level": null
-            }
-          ],
-          "branches": [
-            {
-              "ref": "refs/heads/cs499/issue-1-review-foundation",
-              "daily": [
-                {
-                  "date": "2026-11-13",
-                  "count": 2,
-                  "complete": false,
-                  "level": 1
-                }
-              ],
-              "observed_pushes": 2
-            },
-            {
-              "ref": "refs/heads/cs499/issue-16-order-visible",
-              "daily": [
-                {
-                  "date": "2026-11-29",
-                  "count": 1,
-                  "complete": false,
-                  "level": 1
-                }
-              ],
-              "observed_pushes": 1
-            },
-            {
-              "ref": "refs/heads/cs499/issue-3-adviser-graph",
-              "daily": [
-                {
-                  "date": "2026-11-28",
-                  "count": 1,
-                  "complete": false,
-                  "level": 1
-                },
-                {
-                  "date": "2026-11-29",
-                  "count": 3,
-                  "complete": false,
-                  "level": 1
-                }
-              ],
-              "observed_pushes": 4
-            },
-            {
-              "ref": "refs/heads/cs499/issue-5-build-layout",
-              "daily": [
-                {
-                  "date": "2026-11-28",
-                  "count": 1,
-                  "complete": false,
-                  "level": 1
-                },
-                {
-                  "date": "2026-11-29",
-                  "count": 1,
-                  "complete": false,
-                  "level": 1
-                }
-              ],
-              "observed_pushes": 2
-            },
-            {
-              "ref": "refs/heads/cs499/issue-6-receiving-records",
-              "daily": [
-                {
-                  "date": "2026-11-13",
-                  "count": 2,
-                  "complete": false,
-                  "level": 1
-                }
-              ],
-              "observed_pushes": 2
-            }
-          ]
-        },
-        {
           "repository": "jguida941/cs499-review",
           "is_private": true,
           "status": "partial",
@@ -4921,8 +4471,8 @@
           "reasons": [
             "incomplete_activity_coverage"
           ],
-          "latest_push": "2026-11-29T18:54:42Z",
-          "observed_pushes": 50,
+          "latest_push": "2026-11-29T19:42:05Z",
+          "observed_pushes": 48,
           "daily": [
             {
               "date": "2026-10-31",
@@ -5058,9 +4608,9 @@
             },
             {
               "date": "2026-11-22",
-              "count": 27,
+              "count": 23,
               "complete": false,
-              "level": 4
+              "level": 3
             },
             {
               "date": "2026-11-23",
@@ -5100,7 +4650,7 @@
             },
             {
               "date": "2026-11-29",
-              "count": 8,
+              "count": 10,
               "complete": false,
               "level": 2
             }
@@ -5293,24 +4843,24 @@
               "daily": [
                 {
                   "date": "2026-11-29",
-                  "count": 1,
+                  "count": 3,
                   "complete": false,
                   "level": 1
                 }
               ],
-              "observed_pushes": 1
+              "observed_pushes": 3
             },
             {
               "ref": "refs/heads/cs499/issue-35-contact-evidence-view",
               "daily": [
                 {
                   "date": "2026-11-22",
-                  "count": 27,
+                  "count": 23,
                   "complete": false,
-                  "level": 4
+                  "level": 3
                 }
               ],
-              "observed_pushes": 27
+              "observed_pushes": 23
             },
             {
               "ref": "refs/heads/cs499/issue-48-accounting-report",
@@ -5387,6 +4937,465 @@
           ]
         },
         {
+          "repository": "jguida941/advising-assistance-cpp",
+          "is_private": true,
+          "status": "ok",
+          "complete": true,
+          "reasons": [],
+          "latest_push": "2026-11-29T19:39:03Z",
+          "observed_pushes": 18,
+          "daily": [
+            {
+              "date": "2026-10-31",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-01",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-02",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-03",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-04",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-05",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-06",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-07",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-08",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-09",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-10",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-11",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-12",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-13",
+              "count": 4,
+              "complete": true,
+              "level": 1
+            },
+            {
+              "date": "2026-11-14",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-15",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-16",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-17",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-18",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-19",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-20",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-21",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-22",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-23",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-24",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-25",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-26",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-27",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-28",
+              "count": 2,
+              "complete": true,
+              "level": 1
+            },
+            {
+              "date": "2026-11-29",
+              "count": 12,
+              "complete": false,
+              "level": 3
+            }
+          ],
+          "branch_empty_daily": [
+            {
+              "date": "2026-10-31",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-01",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-02",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-03",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-04",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-05",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-06",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-07",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-08",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-09",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-10",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-11",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-12",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-13",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-14",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-15",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-16",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-17",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-18",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-19",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-20",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-21",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-22",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-23",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-24",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-25",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-26",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-27",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-28",
+              "count": 0,
+              "complete": true,
+              "level": 0
+            },
+            {
+              "date": "2026-11-29",
+              "count": null,
+              "complete": false,
+              "level": null
+            }
+          ],
+          "branches": [
+            {
+              "ref": "refs/heads/cs499/issue-1-review-foundation",
+              "daily": [
+                {
+                  "date": "2026-11-13",
+                  "count": 2,
+                  "complete": true,
+                  "level": 1
+                }
+              ],
+              "observed_pushes": 2
+            },
+            {
+              "ref": "refs/heads/cs499/issue-16-order-visible",
+              "daily": [
+                {
+                  "date": "2026-11-29",
+                  "count": 1,
+                  "complete": false,
+                  "level": 1
+                }
+              ],
+              "observed_pushes": 1
+            },
+            {
+              "ref": "refs/heads/cs499/issue-18-main-window-order",
+              "daily": [
+                {
+                  "date": "2026-11-29",
+                  "count": 7,
+                  "complete": false,
+                  "level": 2
+                }
+              ],
+              "observed_pushes": 7
+            },
+            {
+              "ref": "refs/heads/cs499/issue-3-adviser-graph",
+              "daily": [
+                {
+                  "date": "2026-11-28",
+                  "count": 1,
+                  "complete": true,
+                  "level": 1
+                },
+                {
+                  "date": "2026-11-29",
+                  "count": 3,
+                  "complete": false,
+                  "level": 1
+                }
+              ],
+              "observed_pushes": 4
+            },
+            {
+              "ref": "refs/heads/cs499/issue-5-build-layout",
+              "daily": [
+                {
+                  "date": "2026-11-28",
+                  "count": 1,
+                  "complete": true,
+                  "level": 1
+                },
+                {
+                  "date": "2026-11-29",
+                  "count": 1,
+                  "complete": false,
+                  "level": 1
+                }
+              ],
+              "observed_pushes": 2
+            },
+            {
+              "ref": "refs/heads/cs499/issue-6-receiving-records",
+              "daily": [
+                {
+                  "date": "2026-11-13",
+                  "count": 2,
+                  "complete": true,
+                  "level": 1
+                }
+              ],
+              "observed_pushes": 2
+            }
+          ]
+        },
+        {
           "repository": "jguida941/jguida941",
           "is_private": false,
           "status": "partial",
@@ -5394,7 +5403,7 @@
           "reasons": [
             "incomplete_activity_coverage"
           ],
-          "latest_push": "2026-11-29T18:24:17Z",
+          "latest_push": "2026-11-29T19:27:48Z",
           "observed_pushes": 100,
           "daily": [
             {
@@ -5549,9 +5558,9 @@
             },
             {
               "date": "2026-11-25",
-              "count": 11,
+              "count": 10,
               "complete": false,
-              "level": 3
+              "level": 2
             },
             {
               "date": "2026-11-26",
@@ -5573,7 +5582,7 @@
             },
             {
               "date": "2026-11-29",
-              "count": 18,
+              "count": 19,
               "complete": false,
               "level": 3
             }
@@ -5766,9 +5775,9 @@
               "daily": [
                 {
                   "date": "2026-11-25",
-                  "count": 11,
+                  "count": 10,
                   "complete": false,
-                  "level": 3
+                  "level": 2
                 },
                 {
                   "date": "2026-11-26",
@@ -5790,7 +5799,7 @@
                 },
                 {
                   "date": "2026-11-29",
-                  "count": 18,
+                  "count": 19,
                   "complete": false,
                   "level": 3
                 }
@@ -9185,11 +9194,11 @@
           },
           {
             "lower": 7,
-            "upper": 9,
+            "upper": 10,
             "level": 2
           },
           {
-            "lower": 10,
+            "lower": 11,
             "upper": 23,
             "level": 3
           },
@@ -9210,24 +9219,24 @@
         "selected": 11,
         "queried": 11,
         "repositories_received": 11,
-        "repositories_complete": 4,
+        "repositories_complete": 5,
         "received_complete": false,
         "ranking_complete": false,
         "default_visible": 8,
         "reasons": []
       },
-      "observed_pushes": 339
+      "observed_pushes": 344
     }
   },
   "dashboard_summary": {
     "schema": "profile-dashboard-summary/v1",
     "username": "jguida941",
-    "generated_at": "2026-11-29T19:04:06.749665Z",
+    "generated_at": "2026-11-29T20:03:44.450539Z",
     "facts": [
       {
         "metric_id": "profile.contributions",
-        "value": 14391,
-        "display_value": "14,391",
+        "value": 14412,
+        "display_value": "14,412",
         "label": "Contributions",
         "unit": "count",
         "population_id": "github-user-contributions-visible-to-provider",
@@ -9239,14 +9248,14 @@
         },
         "window_start": "2025-11-23T05:00:00Z",
         "window_end": "2026-11-30T04:59:59Z",
-        "observed_at": "2026-11-29T19:00:46Z",
+        "observed_at": "2026-11-29T20:00:38Z",
         "source_id": "github_graphql_default_contributions_collection",
-        "source_content_digest": "sha256:aa572ab68a269ef7b7b404423026ddfa340a9867da04283d56e44f5950ea9b42"
+        "source_content_digest": "sha256:00e14a6ae6f1fc06f075ec301030603c5d3cd31ea24b658b0a01b2fc3b753d3f"
       },
       {
         "metric_id": "calendar.total",
-        "value": 14391,
-        "display_value": "14,391",
+        "value": 14412,
+        "display_value": "14,412",
         "label": "contributions",
         "unit": "count",
         "population_id": "github-contribution-calendar-visible-to-provider",
@@ -9264,7 +9273,7 @@
         "label": "public repos",
         "unit": "count",
         "population_id": "public-owned-including-forks",
-        "window": "Observed 2026-11-29T19:01:37.423781Z",
+        "window": "Observed 2026-11-29T20:01:30.812855Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -9278,7 +9287,7 @@
         "label": "public non-fork repos",
         "unit": "count",
         "population_id": "public-owned-nonfork-profile-included",
-        "window": "Observed 2026-11-29T19:01:37.423781Z",
+        "window": "Observed 2026-11-29T20:01:30.812855Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -9292,7 +9301,7 @@
         "label": "private owned repos",
         "unit": "count",
         "population_id": "private-owned-including-forks",
-        "window": "Observed 2026-11-29T19:01:37.423781Z",
+        "window": "Observed 2026-11-29T20:01:30.812855Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -9306,7 +9315,7 @@
         "label": "stargazers",
         "unit": "count",
         "population_id": "public-owned-nonfork",
-        "window": "Observed 2026-11-29T19:01:37.423781Z",
+        "window": "Observed 2026-11-29T20:01:30.812855Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -9320,7 +9329,7 @@
         "label": "public forks",
         "unit": "count",
         "population_id": "public-owned-forks",
-        "window": "Observed 2026-11-29T19:01:37.423781Z",
+        "window": "Observed 2026-11-29T20:01:30.812855Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -9343,12 +9352,12 @@
       },
       {
         "metric_id": "activity.merged_prs",
-        "value": 320,
-        "display_value": "320",
+        "value": 322,
+        "display_value": "322",
         "label": "Merged PRs",
         "unit": "count",
         "population_id": "authored-pull-requests-visible-to-primary-pr-search",
-        "window": "2025-11-30T05:00:00Z \u2013 2026-11-29T19:00:45Z",
+        "window": "2025-11-30T05:00:00Z \u2013 2026-11-29T20:00:37Z",
         "quality": {
           "status": "exact",
           "reason": "provider_observation",
@@ -9362,7 +9371,7 @@
         "label": "Releases \u00b7 30 days",
         "unit": "count",
         "population_id": "owned-public-nonfork-repositories",
-        "window": "2026-10-31T04:00:00Z \u2013 2026-11-29T19:00:42Z",
+        "window": "2026-10-31T04:00:00Z \u2013 2026-11-29T20:00:35Z",
         "quality": {
           "status": "exact",
           "reason": "provider_observation",
@@ -9585,7 +9594,7 @@
             "observed_start": "2026-11-23",
             "observed_end": "2026-11-29",
             "days_observed": 7,
-            "contributions": 654,
+            "contributions": 675,
             "partial": true
           }
         ],
@@ -9606,12 +9615,12 @@
           351,
           520,
           539,
-          654
+          675
         ],
-        "peak": "Peak 654 contributions/week",
+        "peak": "Peak 675 contributions/week",
         "window": "Sep 7 \u2013 Nov 29, 2026 \u00b7 12 weeks",
         "qualification": "Mon\u2013Sun \u00b7 GitHub \u00b7 partial weeks included",
-        "description": "GitHub contribution calendar. 2026-09-07 to 2026-09-13: 125 contributions (complete); 2026-09-14 to 2026-09-20: 41 contributions (complete); 2026-09-21 to 2026-09-27: 25 contributions (complete); 2026-09-28 to 2026-10-04: 121 contributions (complete); 2026-10-05 to 2026-10-11: 333 contributions (complete); 2026-10-12 to 2026-10-18: 627 contributions (complete); 2026-10-19 to 2026-10-25: 237 contributions (complete); 2026-10-26 to 2026-11-01: 229 contributions (complete); 2026-11-02 to 2026-11-08: 351 contributions (complete); 2026-11-09 to 2026-11-15: 520 contributions (complete); 2026-11-16 to 2026-11-22: 539 contributions (complete); 2026-11-23 to 2026-11-29: 654 contributions (partial)"
+        "description": "GitHub contribution calendar. 2026-09-07 to 2026-09-13: 125 contributions (complete); 2026-09-14 to 2026-09-20: 41 contributions (complete); 2026-09-21 to 2026-09-27: 25 contributions (complete); 2026-09-28 to 2026-10-04: 121 contributions (complete); 2026-10-05 to 2026-10-11: 333 contributions (complete); 2026-10-12 to 2026-10-18: 627 contributions (complete); 2026-10-19 to 2026-10-25: 237 contributions (complete); 2026-10-26 to 2026-11-01: 229 contributions (complete); 2026-11-02 to 2026-11-08: 351 contributions (complete); 2026-11-09 to 2026-11-15: 520 contributions (complete); 2026-11-16 to 2026-11-22: 539 contributions (complete); 2026-11-23 to 2026-11-29: 675 contributions (partial)"
       }
     },
     "rhythm": {
@@ -9625,7 +9634,7 @@
         "window_start": "2025-11-30",
         "window_end": "2026-11-29",
         "days_observed": 365,
-        "total": 14292,
+        "total": 14313,
         "weekdays": [
           {
             "weekday": "Mon",
@@ -9659,7 +9668,7 @@
           },
           {
             "weekday": "Sun",
-            "contributions": 2246,
+            "contributions": 2267,
             "days_observed": 53
           }
         ],
@@ -9714,9 +9723,9 @@
           },
           {
             "weekday": "Sun",
-            "contributions": 2246,
+            "contributions": 2267,
             "days_observed": 53,
-            "count_text": "2,246"
+            "count_text": "2,267"
           }
         ]
       }
@@ -9725,260 +9734,260 @@
       "rows": [
         {
           "name": "Python",
-          "bytes": 101320847,
-          "percent": 69.17023008364428,
-          "display_value": "69.2%"
+          "bytes": 101512991,
+          "percent": 70.93283205308735,
+          "display_value": "70.9%"
         },
         {
           "name": "Rust",
           "bytes": 10904193,
-          "percent": 7.444129821442012,
-          "display_value": "7.4%"
+          "percent": 7.619372487443019,
+          "display_value": "7.6%"
         },
         {
           "name": "C++",
-          "bytes": 7922855,
-          "percent": 5.4088148638290745,
-          "display_value": "5.4%"
+          "bytes": 7869352,
+          "percent": 5.498758516361981,
+          "display_value": "5.5%"
         },
         {
           "name": "Swift",
           "bytes": 6142050,
-          "percent": 4.193085867958125,
-          "display_value": "4.2%"
-        },
-        {
-          "name": "Makefile",
-          "bytes": 5888920,
-          "percent": 4.0202777947974955,
-          "display_value": "4.0%"
+          "percent": 4.291795530994306,
+          "display_value": "4.3%"
         },
         {
           "name": "HTML",
           "bytes": 5374040,
-          "percent": 3.6687769031254516,
-          "display_value": "3.7%"
+          "percent": 3.7551437802337397,
+          "display_value": "3.8%"
+        },
+        {
+          "name": "Makefile",
+          "bytes": 2645774,
+          "percent": 1.8487509918058187,
+          "display_value": "1.8%"
         },
         {
           "name": "Other",
-          "bytes": 8927520,
-          "percent": 6.094684665203559,
+          "bytes": 8663031,
+          "percent": 6.053346640073776,
           "display_value": "6.1%"
         }
       ],
       "all_rows": [
         {
           "name": "Python",
-          "bytes": 101320847,
-          "percent": 69.17023008364428,
-          "display_value": "69.2%"
+          "bytes": 101512991,
+          "percent": 70.93283205308735,
+          "display_value": "70.9%"
         },
         {
           "name": "Rust",
           "bytes": 10904193,
-          "percent": 7.444129821442012,
-          "display_value": "7.4%"
+          "percent": 7.619372487443019,
+          "display_value": "7.6%"
         },
         {
           "name": "C++",
-          "bytes": 7922855,
-          "percent": 5.4088148638290745,
-          "display_value": "5.4%"
+          "bytes": 7869352,
+          "percent": 5.498758516361981,
+          "display_value": "5.5%"
         },
         {
           "name": "Swift",
           "bytes": 6142050,
-          "percent": 4.193085867958125,
-          "display_value": "4.2%"
-        },
-        {
-          "name": "Makefile",
-          "bytes": 5888920,
-          "percent": 4.0202777947974955,
-          "display_value": "4.0%"
+          "percent": 4.291795530994306,
+          "display_value": "4.3%"
         },
         {
           "name": "HTML",
           "bytes": 5374040,
-          "percent": 3.6687769031254516,
-          "display_value": "3.7%"
+          "percent": 3.7551437802337397,
+          "display_value": "3.8%"
+        },
+        {
+          "name": "Makefile",
+          "bytes": 2645774,
+          "percent": 1.8487509918058187,
+          "display_value": "1.8%"
         },
         {
           "name": "Java",
           "bytes": 2144963,
-          "percent": 1.4643342275938918,
+          "percent": 1.4988061994852109,
           "display_value": "1.5%"
         },
         {
           "name": "JavaScript",
           "bytes": 1467258,
-          "percent": 1.0016751385040015,
+          "percent": 1.0252556275536089,
           "display_value": "1.0%"
         },
         {
           "name": "Shell",
-          "bytes": 1260401,
-          "percent": 0.8604569518418587,
+          "bytes": 1257399,
+          "percent": 0.878615349741,
           "display_value": "0.9%"
         },
         {
           "name": "GDScript",
           "bytes": 1129648,
-          "percent": 0.7711938301653617,
+          "percent": 0.789348546168894,
           "display_value": "0.8%"
         },
         {
           "name": "Jupyter Notebook",
           "bytes": 899502,
-          "percent": 0.6140765907799626,
+          "percent": 0.628532601284659,
           "display_value": "0.6%"
         },
         {
           "name": "TypeScript",
-          "bytes": 460576,
-          "percent": 0.31442836133223945,
-          "display_value": "0.3%"
-        },
-        {
-          "name": "C",
-          "bytes": 443442,
-          "percent": 0.3027312352486689,
+          "bytes": 459051,
+          "percent": 0.3207647333216869,
           "display_value": "0.3%"
         },
         {
           "name": "CMake",
-          "bytes": 392196,
-          "percent": 0.26774635586973483,
-          "display_value": "0.3%"
+          "bytes": 324312,
+          "percent": 0.22661502140943585,
+          "display_value": "0.2%"
         },
         {
           "name": "CSS",
           "bytes": 252928,
-          "percent": 0.17267017077537836,
+          "percent": 0.17673500868005435,
+          "display_value": "0.2%"
+        },
+        {
+          "name": "C",
+          "bytes": 251364,
+          "percent": 0.175642153979999,
           "display_value": "0.2%"
         },
         {
           "name": "GLSL",
           "bytes": 103431,
-          "percent": 0.07061080004376011,
+          "percent": 0.07227305273748538,
           "display_value": "0.1%"
         },
         {
           "name": "C#",
           "bytes": 83058,
-          "percent": 0.05670245700065384,
+          "percent": 0.05803729263248021,
           "display_value": "0.1%"
         },
         {
           "name": "Assembly",
           "bytes": 74798,
-          "percent": 0.05106347827704623,
+          "percent": 0.052265566403287514,
           "display_value": "0.1%"
         },
         {
           "name": "Rich Text Format",
           "bytes": 71946,
-          "percent": 0.04911646044172797,
-          "display_value": "0.0%"
+          "percent": 0.050272713714951255,
+          "display_value": "0.1%"
         },
         {
           "name": "Kotlin",
           "bytes": 22961,
-          "percent": 0.015675132018493257,
+          "percent": 0.016044141155991936,
           "display_value": "0.0%"
         },
         {
           "name": "PowerShell",
           "bytes": 19687,
-          "percent": 0.013440021081315132,
+          "percent": 0.013756413350377302,
           "display_value": "0.0%"
         },
         {
           "name": "Dockerfile",
           "bytes": 19316,
-          "percent": 0.013186744918305637,
+          "percent": 0.013497174799405088,
           "display_value": "0.0%"
         },
         {
           "name": "TeX",
           "bytes": 13407,
-          "percent": 0.009152758807192156,
+          "percent": 0.009368224401305861,
           "display_value": "0.0%"
         },
         {
           "name": "Batchfile",
           "bytes": 11667,
-          "percent": 0.007964886775826872,
+          "percent": 0.008152388609684156,
           "display_value": "0.0%"
         },
         {
           "name": "SCSS",
           "bytes": 10916,
-          "percent": 0.007452190284128409,
+          "percent": 0.007627622701920995,
           "display_value": "0.0%"
         },
         {
           "name": "Go Template",
           "bytes": 9490,
-          "percent": 0.006478681366469273,
+          "percent": 0.006631196357752862,
           "display_value": "0.0%"
         },
         {
           "name": "MATLAB",
           "bytes": 8516,
-          "percent": 0.005813746102934915,
+          "percent": 0.0059506078169255395,
           "display_value": "0.0%"
         },
         {
           "name": "Open Policy Agent",
           "bytes": 7012,
-          "percent": 0.004786987749386992,
+          "percent": 0.004899678488995054,
           "display_value": "0.0%"
         },
         {
           "name": "Tcl",
           "bytes": 5344,
-          "percent": 0.0036482690434575136,
+          "percent": 0.0037341531439232132,
           "display_value": "0.0%"
         },
         {
           "name": "Ruby",
           "bytes": 5192,
-          "percent": 0.0035445009119819248,
+          "percent": 0.0036279422012068345,
           "display_value": "0.0%"
         },
         {
           "name": "GAP",
           "bytes": 4677,
-          "percent": 0.003192918098100821,
+          "percent": 0.0032680827571348933,
           "display_value": "0.0%"
         },
         {
           "name": "Groovy",
           "bytes": 3613,
-          "percent": 0.0024665411777717054,
+          "percent": 0.0025246061581202413,
           "display_value": "0.0%"
         },
         {
           "name": "Objective-C",
           "bytes": 1096,
-          "percent": 0.0007482228427450289,
+          "percent": 0.0007658367974812578,
           "display_value": "0.0%"
         },
         {
           "name": "Handlebars",
           "bytes": 286,
-          "percent": 0.0001952479315922247,
+          "percent": 0.00019984427379529172,
           "display_value": "0.0%"
         },
         {
           "name": "Jinja",
           "bytes": 193,
-          "percent": 0.00013175821957097682,
+          "percent": 0.00013485994700171782,
           "display_value": "0.0%"
         }
       ],
-      "total_bytes": 146480425,
+      "total_bytes": 143111431,
       "quality": "exact",
       "scope": "Owned public + private non-fork repositories; profile included"
     },
@@ -11516,7 +11525,7 @@
         },
         {
           "date": "2026-11-29",
-          "count": 118
+          "count": 139
         }
       ],
       "window": "2025-11-30 \u2013 2026-11-29 \u00b7 GitHub",
@@ -11524,21 +11533,21 @@
     },
     "working": [
       {
-        "name": "advising-assistance-cpp",
-        "language": "Makefile",
-        "pushed_at": "2026-11-29T19:00:22Z",
-        "last_commit_msg": "Merge pull request #14 from jguida941/cs499/issue-3-adviser-graph",
+        "name": "cs499-review",
+        "language": "Python",
+        "pushed_at": "2026-11-29T19:58:28Z",
+        "last_commit_msg": "Merge pull request #140 from jguida941/cs499/issue-136-milestone-thre\u2026",
         "is_private": true,
-        "url": "https://github.com/jguida941/advising-assistance-cpp",
+        "url": "https://github.com/jguida941/cs499-review",
         "push_age": "pushed <1h ago"
       },
       {
-        "name": "cs499-review",
-        "language": "Python",
-        "pushed_at": "2026-11-29T18:54:42Z",
-        "last_commit_msg": "Merge pull request #119 from jguida941/cs499/issue-96-typed-commands",
+        "name": "advising-assistance-cpp",
+        "language": "C++",
+        "pushed_at": "2026-11-29T19:42:24Z",
+        "last_commit_msg": "Merge pull request #19 from jguida941/cs499/issue-18-main-window-order",
         "is_private": true,
-        "url": "https://github.com/jguida941/cs499-review",
+        "url": "https://github.com/jguida941/advising-assistance-cpp",
         "push_age": "pushed <1h ago"
       },
       {
@@ -11548,7 +11557,7 @@
         "last_commit_msg": "Record bounded profile receiving and restore the parent continuation",
         "is_private": true,
         "url": "https://github.com/jguida941/profile-private-continuation",
-        "push_age": "pushed 22h ago"
+        "push_age": "pushed 23h ago"
       },
       {
         "name": "cs320-orig-contact-service",
@@ -11581,15 +11590,15 @@
     "focus": {
       "now": [
         {
-          "title": "advising-assistance-cpp",
-          "detail": "Makefile \u00b7 pushed today",
-          "url": "https://github.com/jguida941/advising-assistance-cpp",
-          "is_private": true
-        },
-        {
           "title": "cs499-review",
           "detail": "Python \u00b7 pushed today",
           "url": "https://github.com/jguida941/cs499-review",
+          "is_private": true
+        },
+        {
+          "title": "advising-assistance-cpp",
+          "detail": "C++ \u00b7 pushed today",
+          "url": "https://github.com/jguida941/advising-assistance-cpp",
           "is_private": true
         },
         {
@@ -11745,9 +11754,9 @@
     "ci_timeline": {
       "schema": "profile-ci-timeline/v1",
       "owner": "jguida941",
-      "observed_at": "2026-11-29T19:04:01Z",
-      "window_start": "2026-09-06T19:04:01Z",
-      "window_end": "2026-11-29T19:04:01Z",
+      "observed_at": "2026-11-29T20:03:40Z",
+      "window_start": "2026-09-06T20:03:40Z",
+      "window_end": "2026-11-29T20:03:40Z",
       "window_days": 84,
       "sample_limit_per_repo": 20,
       "scope": "Profile plus up to five most recently pushed nonfork repositories from the admitted personal and semverity-labs inventory, public and private; up to 20 most recent runs per repository within 84 days. Repository executions across actors, not personal contributions or complete history. Private repository workflow names, run identifiers, dates and outcomes are included.",
@@ -11768,9 +11777,21 @@
           "observed_runs": 20,
           "runs": [
             {
-              "run_id": 46298350399,
+              "run_id": 46303974965,
               "workflow": "Generate Metrics",
               "outcome": "in_progress",
+              "created_at": "2026-11-29T20:00:02Z"
+            },
+            {
+              "run_id": 46301038454,
+              "workflow": "Deploy Profile Site",
+              "outcome": "success",
+              "created_at": "2026-11-29T19:27:56Z"
+            },
+            {
+              "run_id": 46298350399,
+              "workflow": "Generate Metrics",
+              "outcome": "success",
               "created_at": "2026-11-29T19:00:02Z"
             },
             {
@@ -11874,36 +11895,8 @@
               "workflow": "Deploy Profile Site",
               "outcome": "success",
               "created_at": "2026-11-29T11:22:54Z"
-            },
-            {
-              "run_id": 46255026292,
-              "workflow": "Generate Metrics",
-              "outcome": "success",
-              "created_at": "2026-11-29T11:00:04Z"
-            },
-            {
-              "run_id": 46251742266,
-              "workflow": "Deploy Profile Site",
-              "outcome": "success",
-              "created_at": "2026-11-29T10:19:26Z"
             }
           ]
-        },
-        {
-          "repository_id": 1079152453,
-          "repository_key": "github:1079152453",
-          "full_name": "jguida941/advising-assistance-cpp",
-          "owner_login": "jguida941",
-          "aliases": [
-            "jguida941/advising-assistance-cpp"
-          ],
-          "is_private": true,
-          "repository": "jguida941/advising-assistance-cpp",
-          "status": "empty",
-          "truncated": false,
-          "outside_window": false,
-          "observed_runs": 0,
-          "runs": []
         },
         {
           "repository_id": 1456914962,
@@ -11920,6 +11913,36 @@
           "outside_window": false,
           "observed_runs": 20,
           "runs": [
+            {
+              "run_id": 46303849168,
+              "workflow": "Review workspace",
+              "outcome": "skipped",
+              "created_at": "2026-11-29T19:58:32Z"
+            },
+            {
+              "run_id": 46302686145,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-29T19:45:41Z"
+            },
+            {
+              "run_id": 46302408849,
+              "workflow": "Review workspace",
+              "outcome": "success",
+              "created_at": "2026-11-29T19:42:39Z"
+            },
+            {
+              "run_id": 46302362759,
+              "workflow": "Review workspace",
+              "outcome": "skipped",
+              "created_at": "2026-11-29T19:42:09Z"
+            },
+            {
+              "run_id": 46301016066,
+              "workflow": "Review workspace",
+              "outcome": "skipped",
+              "created_at": "2026-11-29T19:27:41Z"
+            },
             {
               "run_id": 46297885815,
               "workflow": "Review workspace",
@@ -12009,38 +12032,24 @@
               "workflow": "Review workspace",
               "outcome": "success",
               "created_at": "2026-11-29T01:51:53Z"
-            },
-            {
-              "run_id": 46212175042,
-              "workflow": "Review workspace",
-              "outcome": "success",
-              "created_at": "2026-11-29T01:39:25Z"
-            },
-            {
-              "run_id": 46208927595,
-              "workflow": "Review workspace",
-              "outcome": "success",
-              "created_at": "2026-11-29T00:58:07Z"
-            },
-            {
-              "run_id": 46208658928,
-              "workflow": "Review workspace",
-              "outcome": "success",
-              "created_at": "2026-11-29T00:54:43Z"
-            },
-            {
-              "run_id": 46204436234,
-              "workflow": "Review workspace",
-              "outcome": "success",
-              "created_at": "2026-11-29T00:02:14Z"
-            },
-            {
-              "run_id": 46204143805,
-              "workflow": "Review workspace",
-              "outcome": "success",
-              "created_at": "2026-11-28T23:58:45Z"
             }
           ]
+        },
+        {
+          "repository_id": 1079152453,
+          "repository_key": "github:1079152453",
+          "full_name": "jguida941/advising-assistance-cpp",
+          "owner_login": "jguida941",
+          "aliases": [
+            "jguida941/advising-assistance-cpp"
+          ],
+          "is_private": true,
+          "repository": "jguida941/advising-assistance-cpp",
+          "status": "empty",
+          "truncated": false,
+          "outside_window": false,
+          "observed_runs": 0,
+          "runs": []
         },
         {
           "repository_id": 1335668539,
@@ -12460,15 +12469,15 @@
     "activity_analytics": {
       "schema": "profile-activity-analytics/v1",
       "window_start": "2026-10-31T00:00:00Z",
-      "window_end": "2026-11-29T19:01:07.901921Z",
+      "window_end": "2026-11-29T20:00:58.833391Z",
       "current_day_partial": true,
       "cohort": {
         "inventory": 257,
         "eligible": 11,
         "selected": 11,
         "queried": 11,
-        "complete": 4,
-        "partial": 7,
+        "complete": 5,
+        "partial": 6,
         "unavailable": 0,
         "inventory_complete": true,
         "excluded": {
@@ -12488,7 +12497,7 @@
           "status": "partial",
           "complete": false,
           "reason": "activity_incomplete",
-          "occurred_at": "2026-11-29T18:54:42Z"
+          "occurred_at": "2026-11-29T19:58:28Z"
         },
         "history": {
           "status": "ok",
@@ -12496,15 +12505,15 @@
           "reason": "end_of_connection"
         },
         "repository": "jguida941/cs499-review",
-        "ref": "refs/heads/cs499/issue-136-milestone-three-submission",
-        "head_sha": "2f0715db379647aa6afd449c90a9847dea5e899f",
-        "commit_url": "https://github.com/jguida941/cs499-review/commit/2f0715db379647aa6afd449c90a9847dea5e899f",
-        "additions": 276937,
-        "deletions": 10522,
-        "commit_count": 322,
-        "observed_commits": 377,
-        "stats_observed": 322,
-        "excluded_merges": 55,
+        "ref": "refs/heads/cs499/issue-141-accept-retire-prune",
+        "head_sha": "226ccd8133d6f6db101039cbbed9bd3f0d56e833",
+        "commit_url": "https://github.com/jguida941/cs499-review/commit/226ccd8133d6f6db101039cbbed9bd3f0d56e833",
+        "additions": 277018,
+        "deletions": 10546,
+        "commit_count": 325,
+        "observed_commits": 381,
+        "stats_observed": 325,
+        "excluded_merges": 56,
         "daily": [
           {
             "date": "2026-10-31",
@@ -12682,8 +12691,8 @@
           },
           {
             "date": "2026-11-29",
-            "additions": 34920,
-            "deletions": 578,
+            "additions": 35001,
+            "deletions": 602,
             "complete": false
           }
         ],
@@ -12695,55 +12704,54 @@
         "complete": false,
         "rows": [
           {
-            "id": "52380573110",
-            "repository": "jguida941/advising-assistance-cpp",
-            "timestamp": "2026-11-29T18:59:34Z",
-            "activity_type": "push",
-            "ref": "refs/heads/cs499/issue-16-order-visible",
-            "after": "d61907321101d5243e424a400bf11fed3dbab028",
-            "diff_status": "ok",
-            "additions": 120,
-            "deletions": 17,
-            "commits": [
-              "d61907321101d5243e424a400bf11fed3dbab028"
-            ],
-            "compare_url": "https://github.com/jguida941/advising-assistance-cpp/compare/e738a9c450ebdb9522c21c3b1c39fa780a236b58...d61907321101d5243e424a400bf11fed3dbab028",
-            "head_url": "https://github.com/jguida941/advising-assistance-cpp/commit/d61907321101d5243e424a400bf11fed3dbab028",
-            "is_private": true
-          },
-          {
-            "id": "52380166349",
+            "id": "52384236782",
             "repository": "jguida941/cs499-review",
-            "timestamp": "2026-11-29T18:54:42Z",
+            "timestamp": "2026-11-29T19:42:05Z",
             "activity_type": "push",
             "ref": "refs/heads/cs499/issue-136-milestone-three-submission",
-            "after": "2f0715db379647aa6afd449c90a9847dea5e899f",
+            "after": "1439912022cbbae334a48ebf89a170876de2b098",
             "diff_status": "ok",
-            "additions": 1316,
-            "deletions": 0,
+            "additions": 36,
+            "deletions": 21,
             "commits": [
-              "1f379346812751235783915ab92f455e8c6cf41f",
-              "2f0715db379647aa6afd449c90a9847dea5e899f"
+              "1439912022cbbae334a48ebf89a170876de2b098"
             ],
-            "compare_url": "https://github.com/jguida941/cs499-review/compare/7f1afecd42a67c42c948f571759ee31302f31765...2f0715db379647aa6afd449c90a9847dea5e899f",
-            "head_url": "https://github.com/jguida941/cs499-review/commit/2f0715db379647aa6afd449c90a9847dea5e899f",
+            "compare_url": "https://github.com/jguida941/cs499-review/compare/40b4450049ccb4f9f31d5549a367bfe6d0c3a7c0...1439912022cbbae334a48ebf89a170876de2b098",
+            "head_url": "https://github.com/jguida941/cs499-review/commit/1439912022cbbae334a48ebf89a170876de2b098",
             "is_private": true
           },
           {
-            "id": "52377557960",
+            "id": "52383972677",
+            "repository": "jguida941/advising-assistance-cpp",
+            "timestamp": "2026-11-29T19:39:03Z",
+            "activity_type": "push",
+            "ref": "refs/heads/cs499/issue-18-main-window-order",
+            "after": "30761088773dbd19c39e193dace64b07a2f2a4c6",
+            "diff_status": "ok",
+            "additions": 28,
+            "deletions": 17,
+            "commits": [
+              "30761088773dbd19c39e193dace64b07a2f2a4c6"
+            ],
+            "compare_url": "https://github.com/jguida941/advising-assistance-cpp/compare/275c41f81252f9d7c5ed6ac6af37f5a3f63c9bbc...30761088773dbd19c39e193dace64b07a2f2a4c6",
+            "head_url": "https://github.com/jguida941/advising-assistance-cpp/commit/30761088773dbd19c39e193dace64b07a2f2a4c6",
+            "is_private": true
+          },
+          {
+            "id": "52383011500",
             "repository": "jguida941/jguida941",
-            "timestamp": "2026-11-29T18:24:17Z",
+            "timestamp": "2026-11-29T19:27:48Z",
             "activity_type": "push",
             "ref": "refs/heads/main",
-            "after": "fad0eddd49ffb37848ead2002fcb103b5e4cc07c",
+            "after": "64d59a0ecf5e9345d0a32c9d4cac177808a17bfc",
             "diff_status": "ok",
-            "additions": 1090,
-            "deletions": 1347,
+            "additions": 1185,
+            "deletions": 1115,
             "commits": [
-              "fad0eddd49ffb37848ead2002fcb103b5e4cc07c"
+              "64d59a0ecf5e9345d0a32c9d4cac177808a17bfc"
             ],
-            "compare_url": "https://github.com/jguida941/jguida941/compare/71ec8d3718f2ea22e11ca5aa8a00ea68ac7b51ef...fad0eddd49ffb37848ead2002fcb103b5e4cc07c",
-            "head_url": "https://github.com/jguida941/jguida941/commit/fad0eddd49ffb37848ead2002fcb103b5e4cc07c",
+            "compare_url": "https://github.com/jguida941/jguida941/compare/fad0eddd49ffb37848ead2002fcb103b5e4cc07c...64d59a0ecf5e9345d0a32c9d4cac177808a17bfc",
+            "head_url": "https://github.com/jguida941/jguida941/commit/64d59a0ecf5e9345d0a32c9d4cac177808a17bfc",
             "is_private": false
           }
         ],
@@ -12754,8 +12762,8 @@
         "status": "partial",
         "complete": false,
         "window_start": "2026-10-31T00:00:00Z",
-        "window_end": "2026-11-29T19:01:07.901921Z",
-        "observed_at": "2026-11-29T19:01:07.901921Z",
+        "window_end": "2026-11-29T20:00:58.833391Z",
+        "observed_at": "2026-11-29T20:00:58.833391Z",
         "timezone": "UTC",
         "current_day_partial": true,
         "default_days": 14,
@@ -12799,455 +12807,6 @@
         ],
         "rows": [
           {
-            "repository": "jguida941/advising-assistance-cpp",
-            "is_private": true,
-            "status": "partial",
-            "complete": false,
-            "reasons": [
-              "incomplete_activity_coverage"
-            ],
-            "latest_push": "2026-11-29T18:59:34Z",
-            "observed_pushes": 11,
-            "daily": [
-              {
-                "date": "2026-10-31",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-01",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-02",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-03",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-04",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-05",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-06",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-07",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-08",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-09",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-10",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-11",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-12",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-13",
-                "count": 4,
-                "complete": false,
-                "level": 1
-              },
-              {
-                "date": "2026-11-14",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-15",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-16",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-17",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-18",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-19",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-20",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-21",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-22",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-23",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-24",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-25",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-26",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-27",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-28",
-                "count": 2,
-                "complete": false,
-                "level": 1
-              },
-              {
-                "date": "2026-11-29",
-                "count": 5,
-                "complete": false,
-                "level": 1
-              }
-            ],
-            "branch_empty_daily": [
-              {
-                "date": "2026-10-31",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-01",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-02",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-03",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-04",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-05",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-06",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-07",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-08",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-09",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-10",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-11",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-12",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-13",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-14",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-15",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-16",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-17",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-18",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-19",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-20",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-21",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-22",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-23",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-24",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-25",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-26",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-27",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-28",
-                "count": null,
-                "complete": false,
-                "level": null
-              },
-              {
-                "date": "2026-11-29",
-                "count": null,
-                "complete": false,
-                "level": null
-              }
-            ],
-            "branches": [
-              {
-                "ref": "refs/heads/cs499/issue-1-review-foundation",
-                "daily": [
-                  {
-                    "date": "2026-11-13",
-                    "count": 2,
-                    "complete": false,
-                    "level": 1
-                  }
-                ],
-                "observed_pushes": 2
-              },
-              {
-                "ref": "refs/heads/cs499/issue-16-order-visible",
-                "daily": [
-                  {
-                    "date": "2026-11-29",
-                    "count": 1,
-                    "complete": false,
-                    "level": 1
-                  }
-                ],
-                "observed_pushes": 1
-              },
-              {
-                "ref": "refs/heads/cs499/issue-3-adviser-graph",
-                "daily": [
-                  {
-                    "date": "2026-11-28",
-                    "count": 1,
-                    "complete": false,
-                    "level": 1
-                  },
-                  {
-                    "date": "2026-11-29",
-                    "count": 3,
-                    "complete": false,
-                    "level": 1
-                  }
-                ],
-                "observed_pushes": 4
-              },
-              {
-                "ref": "refs/heads/cs499/issue-5-build-layout",
-                "daily": [
-                  {
-                    "date": "2026-11-28",
-                    "count": 1,
-                    "complete": false,
-                    "level": 1
-                  },
-                  {
-                    "date": "2026-11-29",
-                    "count": 1,
-                    "complete": false,
-                    "level": 1
-                  }
-                ],
-                "observed_pushes": 2
-              },
-              {
-                "ref": "refs/heads/cs499/issue-6-receiving-records",
-                "daily": [
-                  {
-                    "date": "2026-11-13",
-                    "count": 2,
-                    "complete": false,
-                    "level": 1
-                  }
-                ],
-                "observed_pushes": 2
-              }
-            ]
-          },
-          {
             "repository": "jguida941/cs499-review",
             "is_private": true,
             "status": "partial",
@@ -13255,8 +12814,8 @@
             "reasons": [
               "incomplete_activity_coverage"
             ],
-            "latest_push": "2026-11-29T18:54:42Z",
-            "observed_pushes": 50,
+            "latest_push": "2026-11-29T19:42:05Z",
+            "observed_pushes": 48,
             "daily": [
               {
                 "date": "2026-10-31",
@@ -13392,9 +12951,9 @@
               },
               {
                 "date": "2026-11-22",
-                "count": 27,
+                "count": 23,
                 "complete": false,
-                "level": 4
+                "level": 3
               },
               {
                 "date": "2026-11-23",
@@ -13434,7 +12993,7 @@
               },
               {
                 "date": "2026-11-29",
-                "count": 8,
+                "count": 10,
                 "complete": false,
                 "level": 2
               }
@@ -13627,24 +13186,24 @@
                 "daily": [
                   {
                     "date": "2026-11-29",
-                    "count": 1,
+                    "count": 3,
                     "complete": false,
                     "level": 1
                   }
                 ],
-                "observed_pushes": 1
+                "observed_pushes": 3
               },
               {
                 "ref": "refs/heads/cs499/issue-35-contact-evidence-view",
                 "daily": [
                   {
                     "date": "2026-11-22",
-                    "count": 27,
+                    "count": 23,
                     "complete": false,
-                    "level": 4
+                    "level": 3
                   }
                 ],
-                "observed_pushes": 27
+                "observed_pushes": 23
               },
               {
                 "ref": "refs/heads/cs499/issue-48-accounting-report",
@@ -13721,6 +13280,465 @@
             ]
           },
           {
+            "repository": "jguida941/advising-assistance-cpp",
+            "is_private": true,
+            "status": "ok",
+            "complete": true,
+            "reasons": [],
+            "latest_push": "2026-11-29T19:39:03Z",
+            "observed_pushes": 18,
+            "daily": [
+              {
+                "date": "2026-10-31",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-01",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-02",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-03",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-04",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-05",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-06",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-07",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-08",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-09",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-10",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-11",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-12",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-13",
+                "count": 4,
+                "complete": true,
+                "level": 1
+              },
+              {
+                "date": "2026-11-14",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-15",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-16",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-17",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-18",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-19",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-20",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-21",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-22",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-23",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-24",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-25",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-26",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-27",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-28",
+                "count": 2,
+                "complete": true,
+                "level": 1
+              },
+              {
+                "date": "2026-11-29",
+                "count": 12,
+                "complete": false,
+                "level": 3
+              }
+            ],
+            "branch_empty_daily": [
+              {
+                "date": "2026-10-31",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-01",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-02",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-03",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-04",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-05",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-06",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-07",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-08",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-09",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-10",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-11",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-12",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-13",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-14",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-15",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-16",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-17",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-18",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-19",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-20",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-21",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-22",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-23",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-24",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-25",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-26",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-27",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-28",
+                "count": 0,
+                "complete": true,
+                "level": 0
+              },
+              {
+                "date": "2026-11-29",
+                "count": null,
+                "complete": false,
+                "level": null
+              }
+            ],
+            "branches": [
+              {
+                "ref": "refs/heads/cs499/issue-1-review-foundation",
+                "daily": [
+                  {
+                    "date": "2026-11-13",
+                    "count": 2,
+                    "complete": true,
+                    "level": 1
+                  }
+                ],
+                "observed_pushes": 2
+              },
+              {
+                "ref": "refs/heads/cs499/issue-16-order-visible",
+                "daily": [
+                  {
+                    "date": "2026-11-29",
+                    "count": 1,
+                    "complete": false,
+                    "level": 1
+                  }
+                ],
+                "observed_pushes": 1
+              },
+              {
+                "ref": "refs/heads/cs499/issue-18-main-window-order",
+                "daily": [
+                  {
+                    "date": "2026-11-29",
+                    "count": 7,
+                    "complete": false,
+                    "level": 2
+                  }
+                ],
+                "observed_pushes": 7
+              },
+              {
+                "ref": "refs/heads/cs499/issue-3-adviser-graph",
+                "daily": [
+                  {
+                    "date": "2026-11-28",
+                    "count": 1,
+                    "complete": true,
+                    "level": 1
+                  },
+                  {
+                    "date": "2026-11-29",
+                    "count": 3,
+                    "complete": false,
+                    "level": 1
+                  }
+                ],
+                "observed_pushes": 4
+              },
+              {
+                "ref": "refs/heads/cs499/issue-5-build-layout",
+                "daily": [
+                  {
+                    "date": "2026-11-28",
+                    "count": 1,
+                    "complete": true,
+                    "level": 1
+                  },
+                  {
+                    "date": "2026-11-29",
+                    "count": 1,
+                    "complete": false,
+                    "level": 1
+                  }
+                ],
+                "observed_pushes": 2
+              },
+              {
+                "ref": "refs/heads/cs499/issue-6-receiving-records",
+                "daily": [
+                  {
+                    "date": "2026-11-13",
+                    "count": 2,
+                    "complete": true,
+                    "level": 1
+                  }
+                ],
+                "observed_pushes": 2
+              }
+            ]
+          },
+          {
             "repository": "jguida941/jguida941",
             "is_private": false,
             "status": "partial",
@@ -13728,7 +13746,7 @@
             "reasons": [
               "incomplete_activity_coverage"
             ],
-            "latest_push": "2026-11-29T18:24:17Z",
+            "latest_push": "2026-11-29T19:27:48Z",
             "observed_pushes": 100,
             "daily": [
               {
@@ -13883,9 +13901,9 @@
               },
               {
                 "date": "2026-11-25",
-                "count": 11,
+                "count": 10,
                 "complete": false,
-                "level": 3
+                "level": 2
               },
               {
                 "date": "2026-11-26",
@@ -13907,7 +13925,7 @@
               },
               {
                 "date": "2026-11-29",
-                "count": 18,
+                "count": 19,
                 "complete": false,
                 "level": 3
               }
@@ -14100,9 +14118,9 @@
                 "daily": [
                   {
                     "date": "2026-11-25",
-                    "count": 11,
+                    "count": 10,
                     "complete": false,
-                    "level": 3
+                    "level": 2
                   },
                   {
                     "date": "2026-11-26",
@@ -14124,7 +14142,7 @@
                   },
                   {
                     "date": "2026-11-29",
-                    "count": 18,
+                    "count": 19,
                     "complete": false,
                     "level": 3
                   }
@@ -17519,11 +17537,11 @@
             },
             {
               "lower": 7,
-              "upper": 9,
+              "upper": 10,
               "level": 2
             },
             {
-              "lower": 10,
+              "lower": 11,
               "upper": 23,
               "level": 3
             },
@@ -17544,23 +17562,23 @@
           "selected": 11,
           "queried": 11,
           "repositories_received": 11,
-          "repositories_complete": 4,
+          "repositories_complete": 5,
           "received_complete": false,
           "ranking_complete": false,
           "default_visible": 8,
           "reasons": []
         },
-        "observed_pushes": 339
+        "observed_pushes": 344
       }
     }
   },
   "generation": {
     "source_kind": "github-api",
-    "generated_at": "2026-11-29T19:04:06.749665Z",
-    "generator_revision": "fad0eddd49ffb37848ead2002fcb103b5e4cc07c",
+    "generated_at": "2026-11-29T20:03:44.450539Z",
+    "generator_revision": "64d59a0ecf5e9345d0a32c9d4cac177808a17bfc",
     "generator_source_digest": "ae45e2e5870c2ffee583f140026565c302867227e1942e9c3ea7b0e5351ae31e",
-    "claim_input_digest": "efe49c4f9b7ab4af910f628b27c436b0ba22a445ddf7280d3daf880fceefa225",
-    "render_key": "a1dbec45b782d89de2d02eca9c04b1f1d6f195579885dff2ac32ef988b25f745",
+    "claim_input_digest": "4a24fef10931d7bff869f725b6980632a7ba7ec523e3629aaea39959ef2c1e02",
+    "render_key": "d9b7a2345f9d7e11b26ff3915b401507a8a244a9f1ab26ec09dd21f943b4a52d",
     "schema": "profile-artifact-generation/v1"
   }
 }
