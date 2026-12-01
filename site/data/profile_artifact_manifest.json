@@ -1,6 +1,6 @@
 {
-  "artifact_set_digest": "d5461626781a998e23f51b5c61ec285bb4106c0ffc74a9a41f12b8fd1dff6549",
-  "claim_input_digest": "38c722febc8838f61b422b3f4ee16a1cf5b3a1f270b3eb68742f00de3f40f372",
+  "artifact_set_digest": "601c0a05711ede76ce8171e521d81bd3d1e39c32f7eba7b69c8a7a5439415cb5",
+  "claim_input_digest": "13c02f65dff95d1bbe50bf7304b58d24c95013f2b793a05b1f5e108567725e4b",
   "execution_identity": {
     "packages": {
       "jinja2": "3.1.6",
@@ -12,9 +12,9 @@
   },
   "files": [
     {
-      "byte_length": 23846,
+      "byte_length": 23482,
       "path": "README.md",
-      "sha256": "fd814bb268b78f733ade16aeeec6bd7bca30491b2951bbef8a7baee6fca293e7"
+      "sha256": "fb5a81dab53ef0ba9407d75634cf7fd1d39e9739d060e5df4f8e07c157860895"
     },
     {
       "byte_length": 7616,
@@ -29,7 +29,7 @@
     {
       "byte_length": 10726,
       "path": "assets/builder_scorecard.svg",
-      "sha256": "2b1e8ca899a466bdc3cc83a8fb2485e6324e956ada74848f887c00b60597dbbd"
+      "sha256": "943f7d490964acba7f772a6463b1fadc73e5151a873c29c6a8b6f334ef0abc25"
     },
     {
       "byte_length": 77995,
@@ -37,19 +37,19 @@
       "sha256": "1c35bbb7a3c4af00ff175abeea734202b87ec03e09dfb9a5b0deb972c5a6d73f"
     },
     {
-      "byte_length": 19379,
+      "byte_length": 19378,
       "path": "assets/currently_working.svg",
-      "sha256": "b007e83247d22528dad3300edd328daeac137c968286da81d79438167678df3a"
+      "sha256": "433e0d97c64bfdc65b69363bb69fa3d48673ace96e7ff529628912e3bb55a486"
     },
     {
-      "byte_length": 258871,
+      "byte_length": 274384,
       "path": "assets/dashboard_summary.svg",
-      "sha256": "cf3a7ff9617de8829c2047e9297f0a57576c40ed37d932a1f5b8bee53f57dbb4"
+      "sha256": "624b5aa619b3c2f2b76c918540c000e0ae3ef48abb39a672ad6e80db98ec9f53"
     },
     {
-      "byte_length": 258821,
+      "byte_length": 270084,
       "path": "assets/dashboard_summary_mobile.svg",
-      "sha256": "bac43b1e50bf949bc3259bd4f5367492a6a17d6addece8c40f22652f0305f1ca"
+      "sha256": "0447c8467ce8f6af83976525554e57ac626167c6f00d31341dda47d6ef39043e"
     },
     {
       "byte_length": 14441,
@@ -57,14 +57,14 @@
       "sha256": "403ef37c743a02efe413a0885ff5d8fff473934e6cf2793125901b3a39962852"
     },
     {
-      "byte_length": 7565,
+      "byte_length": 7571,
       "path": "assets/lang_breakdown.svg",
-      "sha256": "688214fb34a67e2534ebb6fbca238676475a309162c367380d93e6976aa0dceb"
+      "sha256": "f6d4787f54623e96d79c1dfd17f037900184952a43534d99cf441c91eaf41754"
     },
     {
-      "byte_length": 8922,
+      "byte_length": 8928,
       "path": "assets/now_next_shipped.svg",
-      "sha256": "1712f5a1238d9327167a6e43fb9b8b4c9fec5bc0279887358a52394567217dbc"
+      "sha256": "628a969b893ca7e4b231d45102746f55be649a30a3aad76ec748d781bdd39fb5"
     },
     {
       "byte_length": 13294,
@@ -84,16 +84,16 @@
     {
       "byte_length": 10989,
       "path": "metrics.general.svg",
-      "sha256": "22ec8b21749e31246c19212dd51dddcd46ff827c5ad2d1e7d879864191faa73c"
+      "sha256": "bc16a3b9388fa5ced5a66e59e9e71b259d2c9335ea173951a027da905bdd17d9"
     },
     {
-      "byte_length": 539685,
+      "byte_length": 539667,
       "path": "site/data/profile_snapshot.json",
-      "sha256": "b0c41c6987fa1c7f85b11205364b66503c4be9d430cc587ad2c5ca8828898713"
+      "sha256": "6945ab9aef9e82dbb39c155e0d3c2535aa92d2d5ea64dd84d3865514116994d0"
     }
   ],
-  "generated_at": "2026-12-01T05:03:32.368245Z",
-  "generator_revision": "5203a58a75788fd445e202dc407231149610dd7b",
+  "generated_at": "2026-12-01T06:05:25.428963Z",
+  "generator_revision": "e0420c8c2d5b1d929b8eaa6f3a8e266e8c2928ef",
   "generator_source_digest": "ae45e2e5870c2ffee583f140026565c302867227e1942e9c3ea7b0e5351ae31e",
   "render_config": {
     "activity_timezone": "America/New_York",
@@ -101,7 +101,7 @@
     "source_kind": "github-api",
     "username": "jguida941"
   },
-  "render_key": "96c01c62103a9512f8e22a1a69b2e4c8628211a381e5249489499e8149589bc6",
+  "render_key": "b65595cf068357e03b02ea7e122205a4e790799246b6de8ff2f15ba5c17c55bc",
   "schema": "profile-artifact-manifest/v1",
   "source_kind": "github-api"
 }
