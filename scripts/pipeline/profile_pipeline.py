@@ -46,6 +46,7 @@ class PublicationSubject:
     unqualified_partial_consumers: tuple[str, ...] = ()
     provider_hold_reasons: tuple[str, ...] = ()
     artifact_errors: tuple[str, ...] = ()
+    unavailable_observation_families: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -54,6 +55,7 @@ class PublicationDecision:
     reasons: tuple[str, ...] = ()
     subject: str = "candidate_generation"
     errors: tuple[str, ...] = ()
+    unavailable_observation_families: tuple[str, ...] = ()
 
     @property
     def allows_canonical_publication(self) -> bool:
@@ -84,7 +86,9 @@ class PublicationDecision:
 
     def describe(self) -> str:
         reasons = ", ".join(self.reasons) if self.reasons else "none"
-        return f"{self.state} (subject: {self.subject}; reasons: {reasons})"
+        unavailable = ("; unavailable observations: " + ", ".join(self.unavailable_observation_families)
+                       if self.unavailable_observation_families else "")
+        return f"{self.state} (subject: {self.subject}; reasons: {reasons}{unavailable})"
 
 
 def evaluate_profile_publication(subject: PublicationSubject) -> PublicationDecision:
@@ -138,6 +142,8 @@ def evaluate_profile_publication(subject: PublicationSubject) -> PublicationDeci
         reasons.append("INCOMPLETE_PRIVATE_EVIDENCE")
     if subject.contribution_currentness != "current":
         reasons.append("NONCURRENT_CONTRIBUTIONS")
+    if subject.unavailable_observation_families:
+        reasons.append("UNAVAILABLE_OBSERVATIONS")
     if not reasons:
         return PublicationDecision(state="READY", subject=subject.subject)
 
@@ -145,7 +151,74 @@ def evaluate_profile_publication(subject: PublicationSubject) -> PublicationDeci
     state = next(
         hold for hold in PUBLICATION_HOLD_PRECEDENCE if hold.removeprefix("HOLD_") in reasons
     )
-    return PublicationDecision(state=state, reasons=tuple(reasons), subject=subject.subject)
+    return PublicationDecision(
+        state=state, reasons=tuple(reasons), subject=subject.subject,
+        unavailable_observation_families=subject.unavailable_observation_families,
+    )
+
+
+def _unavailable_observation_families(data: object) -> tuple[str, ...]:
+    """Require observations, not positive activity or complete sampled history.
+
+    Discovery can fail before any CI request is selected. Checking only failed
+    requests therefore misses a wholly unavailable sample. Both publication
+    subjects check the normalized evidence that actually reaches the web and
+    summary consumers, including successful empty results.
+    """
+    def mapping(value):
+        return value if isinstance(value, dict) else {}
+
+    def count(value):
+        return type(value) is int and value >= 0
+
+    data = mapping(data)
+    unavailable = set()
+    for view in (data, mapping(data.get("dashboard_summary"))):
+        ci = mapping(view.get("ci_timeline"))
+        owner = ci.get("owner")
+        rows = ci.get("repositories")
+        ci_observed = (
+            ci.get("schema") == "profile-ci-timeline/v1"
+            and ci.get("status") in {"available", "partial"}
+            and isinstance(owner, str) and bool(owner)
+            and isinstance(rows, list)
+            and any(isinstance(row, dict)
+                    and row.get("status") in {"available", "partial", "empty"}
+                    and count(row.get("observed_runs"))
+                    and isinstance(row.get("repository"), str)
+                    and row["repository"].split("/", 1)[0].casefold() == owner.casefold()
+                    for row in rows)
+        )
+        if not ci_observed:
+            unavailable.add("ci_activity")
+
+        activity = mapping(view.get("activity_analytics"))
+        project = mapping(activity.get("project_activity"))
+        rows = project.get("rows")
+        project_observed = (
+            activity.get("schema") == "profile-activity-analytics/v1"
+            and project.get("schema") == "profile-project-activity/v1"
+            and isinstance(rows, list)
+            and ((project.get("status") == "ok" and project.get("complete") is True)
+                 or (project.get("status") == "partial"
+                     and any(isinstance(row, dict) and row.get("status") in {"ok", "partial"}
+                             for row in rows)))
+        )
+        if not project_observed:
+            unavailable.add("project_activity")
+
+        code = mapping(activity.get("code_changes"))
+        selection = mapping(code.get("selection"))
+        no_selected_branch = (
+            project_observed and project.get("complete") is True
+            and selection.get("status") == "ok" and selection.get("complete") is True
+            and selection.get("occurred_at") is None
+        )
+        code_observed = (code.get("status") in {"ok", "partial"}
+                         and count(code.get("additions")) and count(code.get("deletions")))
+        if not code_observed and not no_selected_branch:
+            unavailable.add("code_changes")
+    return tuple(sorted(unavailable))
 
 
 def candidate_publication_subject(
@@ -175,6 +248,7 @@ def candidate_publication_subject(
         metric_family_statuses=tuple(sorted((str(k), str(v)) for k, v in statuses.items())),
         unqualified_partial_consumers=_unqualified_partial_metrics(statuses, scopes),
         provider_hold_reasons=provider_hold_reasons,
+        unavailable_observation_families=_unavailable_observation_families(model.get("dashboard_data")),
     )
 
 
@@ -203,6 +277,7 @@ def stored_publication_subject(
         unqualified_partial_consumers=_unqualified_partial_metrics(statuses, scopes),
         provider_hold_reasons=provider_hold_reasons,
         artifact_errors=tuple(artifact_errors),
+        unavailable_observation_families=_unavailable_observation_families(snapshot),
     )
 
 

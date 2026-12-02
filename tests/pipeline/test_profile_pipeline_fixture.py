@@ -1118,11 +1118,28 @@ class ContributionPublicationConsistencyTests(unittest.TestCase):
         from tests.github.test_github_client import ContributionCalendarConsistencyTests
         from tests.pipeline.test_compute_metrics_accuracy import AccuracyTests
         observation = ContributionCalendarConsistencyTests._observation(zero=zero)
+        # Calendar publication controls need affirmative evidence for the other
+        # required families. A completed empty observation is not a missing one.
+        cutoff = "2026-11-15T00:30:00Z"
+        activity = {
+            "schema": "profile-activity-observations/v1",
+            "window_start": "2026-10-17T00:00:00Z", "window_end": cutoff,
+            "observed_at": cutoff, "repositories": [],
+            "cohort": {"eligible": 0, "selected": 0, "queried": 0,
+                       "complete": 0, "partial": 0, "unavailable": 0,
+                       "inventory_complete": True, "inventory_fresh": True,
+                       "excluded": {"identity": 0, "invalid_hint": 0, "selection_limit": 0}},
+            "selection": {"status": "ok", "complete": True, "reason": "observed"},
+            "code_changes": {"status": "unavailable", "complete": False,
+                             "reason": "branch_unavailable", "commits": []},
+        }
         return replace(
             AccuracyTests()._collected(),
             calendar=gh._calendar_from_contribution_value(observation["value"]),
             total_contributions=observation["value"]["total"],
             metric_observations={"last_year_contributions": observation},
+            ci_timeline_observation=ObservationPublicationConsistencyTests._ci("empty"),
+            activity_observations=activity,
         )
 
     @staticmethod
@@ -2813,7 +2830,12 @@ class NativeCalendarSourceBindingTests(unittest.TestCase):
         with patch.object(gh, "_settings", replace(gh._settings, token="test", tokens=("test",))), \
              patch.object(gh, "datetime", wraps=datetime) as clock:
             clock.now.return_value = datetime(2026, 11, 16, 3, 41 if changed else 40, tzinfo=timezone.utc)
-            return inventory_fixture_model(calendar_query=lambda *_: copy.deepcopy(response))
+            model = inventory_fixture_model(calendar_query=lambda *_: copy.deepcopy(response))
+        for target in (model, model["dashboard_data"], model["dashboard_summary"],
+                       model["dashboard_data"]["dashboard_summary"]):
+            target["ci_timeline"] = ObservationPublicationConsistencyTests._ci("empty")
+            target["activity_analytics"] = ObservationPublicationConsistencyTests._activity("empty-cohort")
+        return model
 
     @staticmethod
     def decisions(model):
@@ -2870,3 +2892,268 @@ class NativeCalendarSourceBindingTests(unittest.TestCase):
         self.assertRegex(native.get("source_content_digest", ""), r"^sha256:[0-9a-f]{64}$")
         self.assertEqual(native["source_content_digest"],
                          data["profile_contributions_observation"]["source_content_digest"])
+
+class ObservationPublicationConsistencyTests(unittest.TestCase):
+    """A failed refresh cannot replace accepted observations or their Updated time."""
+
+    # SEMLOOP: semantic-tdd-test@1
+    # RED TARGET: failed observations replace accepted output with a new Updated time.
+    # LAW: required unavailable observations cannot publish or replace accepted artifacts.
+    # CONTROL: positive, qualified partial, and successfully empty observations remain usable.
+    # LIMIT: provider I/O and unrelated model computation are fixtures; writers and seal are real.
+    # INVARIANT: PROFILE-OBSERVATION-PUBLICATION-1
+    # ARRANGE: actual family normalizers build positive, partial, empty, and
+    # failed observations; the existing calendar fixture supplies unrelated facts.
+    # ACT: candidate/stored subjects use the production decision; the real
+    # pipeline and seal wrapper receive consecutive successful and failed runs.
+    # ASSERT: unusable families cannot publish, and every canonical payload and
+    # manifest byte, including the previous Updated time, survives a failed run.
+    # LIMIT: provider I/O and unrelated model computation are fixtures. Product
+    # admission, family normalization, publication, writers, and sealing are real.
+
+    @staticmethod
+    def _activity(mode="positive"):
+        from scripts.github import github_client as gh
+        from scripts.pipeline.activity_analytics import build_activity_analytics
+        from scripts.pipeline.push_activity import select_recent_pushes
+
+        repository = f"{gh.USERNAME}/activity-kit"
+        cutoff = "2026-11-15T00:30:00Z"
+        event = {"id": "push-1", "repository": repository, "activity_type": "push",
+                 "ref": "refs/heads/main", "before": "a" * 40, "after": "b" * 40,
+                 "timestamp": "2026-11-14T23:00:00Z"}
+        empty = mode in {"empty", "empty-cohort", "partial-empty"}
+        failed = mode == "failed"
+        partial = mode in {"partial", "partial-empty"}
+        events = [] if empty or failed else [event]
+        complete = not (failed or partial)
+        family = {"source": "github_rest_activity", "observed_at": cutoff,
+                  "status": "unavailable" if failed else "partial" if partial else "ok",
+                  "complete": complete, "selection_valid": True,
+                  "reason": "rate_limited" if failed else "page_limit" if partial else "end_of_connection",
+                  "completion_evidence": "no_next_link" if complete else "none",
+                  "page_count": 0 if failed else 1, "rows": events}
+        repositories = [] if mode == "empty-cohort" else [{
+            "repository": repository, "name": "activity-kit", "is_private": False,
+            "activity": family}]
+        selected = len(repositories)
+        code = {"status": "unavailable", "complete": False,
+                "reason": "branch_unavailable", "commits": []}
+        if events:
+            code = {"repository": repository, "ref": event["ref"], "head_sha": event["after"],
+                    "status": "ok", "complete": True, "reason": "end_of_connection",
+                    "commits": [{"oid": event["after"], "committed_at": "2026-11-14T22:59:00Z",
+                                 "parent_count": 1, "additions": 3, "deletions": 2}]}
+        if mode == "code-failed":
+            code.update(status="unavailable", complete=False, reason="request_failed", commits=[])
+        source = {"schema": "profile-activity-observations/v1",
+                  "window_start": "2026-10-17T00:00:00Z", "window_end": cutoff,
+                  "observed_at": cutoff, "repositories": repositories,
+                  "cohort": {"inventory": 1, "eligible": selected, "selected": selected,
+                             "queried": 0 if failed else selected,
+                             "complete": selected if complete else 0,
+                             "partial": selected if partial else 0,
+                             "unavailable": selected if failed else 0,
+                             "inventory_complete": True, "inventory_fresh": True,
+                             "excluded": {"identity": 0, "fork": 0, "profile": 0,
+                                          "outside_window": int(mode == "empty-cohort"),
+                                          "invalid_hint": 0, "selection_limit": 0}},
+                  "selection": {"status": "unavailable" if failed or (partial and empty) else "partial" if partial else "ok",
+                                "complete": complete, "reason": "activity_incomplete" if failed or partial else "observed",
+                                "occurred_at": event["timestamp"] if events else None},
+                  "code_changes": code,
+                  "recent_pushes": select_recent_pushes(repositories, observed_at=cutoff,
+                                                         coverage_complete=complete)}
+        return build_activity_analytics(source)
+
+    @staticmethod
+    def _ci(mode="positive"):
+        from scripts.github import github_client as gh
+        from scripts.github.actions_audit import normalize_public_ci_timeline
+        observations = None if mode == "failed" else [{
+            "repository": f"{gh.USERNAME}/{gh.USERNAME}",
+            "runs": [] if mode == "empty" else [{"databaseId": 1, "workflowName": "Checks",
+                "status": "completed", "conclusion": "success", "createdAt": "2026-11-14T23:59:00Z"}]}]
+        if mode == "partial":
+            observations.append({"repository": f"{gh.USERNAME}/activity-kit", "runs": None})
+        return normalize_public_ci_timeline(observations, gh.USERNAME, "2026-11-15T00:30:00Z")
+
+    @classmethod
+    def _model(cls, *, ci="positive", activity="positive", failure=None, later=False):
+        fixture = ContributionPublicationConsistencyTests
+        model = fixture._model(fixture._collected())
+        ci_sample, analytics = cls._ci(ci), cls._activity(activity)
+        if failure in {"ci", "all"}:
+            ci_sample = cls._ci("failed")
+        if failure in {"project", "all"}:
+            failed = cls._activity("failed")
+            if failure == "all":
+                analytics = failed
+            else:
+                analytics["project_activity"] = failed["project_activity"]
+        if failure == "code":
+            analytics = cls._activity("code-failed")
+        if failure == "incomplete-no-selection":
+            analytics = cls._activity("partial-empty")
+        for target in (model, model["dashboard_data"], model["dashboard_summary"],
+                       model["dashboard_data"]["dashboard_summary"]):
+            target["ci_timeline"] = copy.deepcopy(ci_sample)
+            target["activity_analytics"] = copy.deepcopy(analytics)
+        if later:
+            for target in (model["dashboard_data"], model["dashboard_summary"],
+                           model["dashboard_data"]["dashboard_summary"]):
+                target["generated_at"] = "2026-11-15T02:00:00Z"
+        return model
+
+    @staticmethod
+    def _decisions(model, *, source_kind="github-api"):
+        from scripts.pipeline import profile_pipeline as pipeline
+        return [pipeline.evaluate_profile_publication(subject) for subject in (
+            pipeline.candidate_publication_subject(model, source_kind=source_kind),
+            pipeline.stored_publication_subject({"source_kind": source_kind}, model["dashboard_data"]))]
+
+    def test_unusable_families_block_candidate_and_stored_publication(self):
+        for family in ("ci", "project", "code", "all", "incomplete-no-selection"):
+            with self.subTest(family=family):
+                model = self._model(failure=family)
+                if family == "code":
+                    code = model["activity_analytics"]["code_changes"]
+                    self.assertIsNotNone(code["selection"]["occurred_at"])
+                    self.assertIsNone(code["repository"], "the normalizer drops failed history identity")
+                # ACT / EVALUATE CANDIDATE AND STORED PUBLICATION
+                accepted = [decision.subject for decision in self._decisions(model)
+                            if decision.allows_canonical_publication or decision.writes_local_artifacts]
+                # ASSERT / PRODUCT ORACLE / REQUIRE FAILED OBSERVATIONS HELD
+                self.assertEqual([], accepted,
+                    "[PROFILE-OBSERVATION-PUBLICATION-1] unusable required observations reached publication")
+
+    def test_positive_and_qualified_partial_observations_remain_publishable(self):
+        for mode in ("positive", "partial"):
+            with self.subTest(mode=mode):
+                model = self._model(ci=mode, activity=mode)
+                self.assertEqual(["READY", "READY"], [d.state for d in self._decisions(model)])
+
+    def test_missing_or_unavailable_consumer_cannot_borrow_the_other_consumers_evidence(self):
+        for consumer in ("web", "summary"):
+            for family in ("ci_timeline", "activity_analytics"):
+                for missing in (False, True):
+                    with self.subTest(consumer=consumer, family=family, missing=missing):
+                        model = self._model()
+                        target = model["dashboard_data"]
+                        if consumer == "summary":
+                            target = target["dashboard_summary"]
+                        if missing:
+                            target.pop(family)
+                        else:
+                            target[family] = (self._ci("failed") if family == "ci_timeline"
+                                              else self._activity("failed"))
+                        # ASSERT / PRODUCT ORACLE / REQUIRE EACH PUBLISHED CONSUMER QUALIFIED
+                        self.assertFalse(any(d.allows_canonical_publication for d in self._decisions(model)),
+                            "[PROFILE-OBSERVATION-PUBLICATION-1] one consumer hid another's unavailable observations")
+
+    def test_complete_deleted_branch_observation_can_publish_without_code_selection(self):
+        from datetime import datetime, timezone
+        from scripts.github import activity_observations as observations
+        from scripts.github import github_client as gh
+        from scripts.pipeline.activity_analytics import build_activity_analytics
+
+        # A complete push/deletion feed has history but no current branch to select.
+        now = datetime(2026, 11, 15, 0, 30, tzinfo=timezone.utc)
+        events = [
+            {"id": 2, "activity_type": "branch_deletion", "ref": "refs/heads/merged-topic",
+             "before": "b" * 40, "after": "0" * 40, "timestamp": "2026-11-14T23:10:00Z"},
+            {"id": 1, "activity_type": "push", "ref": "refs/heads/merged-topic",
+             "before": "0" * 40, "after": "b" * 40, "timestamp": "2026-11-14T23:00:00Z"},
+        ]
+
+        class Response:
+            links = {}
+
+            def json(self):
+                return copy.deepcopy(events)
+
+        def observed_response(_context, url, _params):
+            self.assertTrue(url.endswith("/activity"), "only the activity feed should be requested")
+            return Response(), "observed"
+
+        with patch.object(observations._Requests, "get", observed_response):
+            source = observations.collect_activity_observations(
+                [{"name": "activity-kit", "owner": {"login": gh.USERNAME},
+                  "private": False, "fork": False, "pushed_at": "2026-11-14T23:10:00Z"}],
+                [], {"public_owned_nonfork": 1, "private_owned_nonfork": 0}, observed_at=now)
+        self.assertEqual(("ok", True, None),
+                         (source["selection"]["status"], source["selection"]["complete"],
+                          source["selection"]["occurred_at"]))
+        analytics = build_activity_analytics(source)
+        project = analytics["project_activity"]
+        self.assertEqual(("ok", True, 1),
+                         (project["status"], project["complete"], project["observed_pushes"]))
+        self.assertEqual("unavailable", analytics["code_changes"]["status"])
+        self.assertEqual("branch_unavailable", analytics["code_changes"]["history"]["reason"])
+        model = self._model()
+        for target in (model, model["dashboard_data"], model["dashboard_summary"],
+                       model["dashboard_data"]["dashboard_summary"]):
+            target["activity_analytics"] = copy.deepcopy(analytics)
+        # ASSERT / PRODUCT ORACLE / REQUIRE COMPLETE NO-SELECTION TO REMAIN USABLE
+        self.assertEqual(["READY", "READY"], [decision.state for decision in self._decisions(model)],
+            "[PROFILE-OBSERVATION-PUBLICATION-1] complete deleted-branch observation was held")
+
+    def test_successful_empty_feed_and_empty_eligible_cohort_remain_publishable(self):
+        for mode in ("empty", "empty-cohort"):
+            with self.subTest(mode=mode):
+                model = self._model(ci="empty", activity=mode)
+                activity = model["activity_analytics"]
+                self.assertEqual("ok", activity["project_activity"]["status"])
+                self.assertEqual(0, activity["project_activity"]["observed_pushes"])
+                self.assertIsNone(activity["code_changes"]["selection"]["occurred_at"])
+                self.assertEqual("unavailable", activity["code_changes"]["status"])
+                self.assertEqual("empty", model["ci_timeline"]["repositories"][0]["status"])
+                self.assertEqual(["READY", "READY"], [d.state for d in self._decisions(model)])
+
+    def test_fixture_failure_stays_local_and_inspectable(self):
+        for decision in self._decisions(self._model(failure="all"), source_kind="fixture"):
+            self.assertEqual("HOLD_NONLIVE_SOURCE", decision.state)
+            self.assertFalse(decision.allows_canonical_publication)
+            self.assertTrue(decision.writes_local_artifacts)
+
+    def test_failed_refresh_preserves_payloads_manifest_and_last_successful_updated_time(self):
+        from scripts.pipeline import profile_pipeline as pipeline
+        collected = ContributionPublicationConsistencyTests._collected()
+        with tempfile.TemporaryDirectory() as temporary:
+            output = Path(temporary)
+            (output / "templates").mkdir()
+            shutil.copy2(ROOT / "templates/README.md.tpl", output / "templates/README.md.tpl")
+            previous = Path.cwd()
+            os.chdir(output)
+            self.addCleanup(os.chdir, previous)
+
+            def run(subject):
+                with patch.object(pipeline, "refuse_dirty_generator_source"), \
+                     patch.object(pipeline, "collect_profile_data", return_value=collected), \
+                     patch.object(pipeline, "compute_profile_model", return_value=subject):
+                    return pipeline.run_profile_pipeline(logger=lambda *_: None)
+
+            first = run(self._model())
+            self.assertTrue(first["artifact_set_written"], "healthy setup must write a real canonical set")
+            paths = ("README.md", "assets/dashboard_summary.svg", "assets/dashboard_summary_mobile.svg",
+                     "site/data/profile_snapshot.json", "site/data/profile_artifact_manifest.json")
+            originals = {path: (output / path).read_bytes() for path in paths}
+            accepted = json.loads(originals["site/data/profile_snapshot.json"])
+            accepted_time, accepted_identity = accepted["generated_at"], accepted["generation"]
+            for family in ("ci", "project", "code", "all", "incomplete-no-selection"):
+                with self.subTest(family=family):
+                    # ACT / RUN FAILED REFRESH THROUGH CANONICAL WRITERS
+                    result = run(self._model(failure=family, later=True))
+                    current = json.loads((output / "site/data/profile_snapshot.json").read_text())
+                    altered = [path for path, value in originals.items() if (output / path).read_bytes() != value]
+                    # ASSERT / PRODUCT ORACLE / REQUIRE ACCEPTED BYTES AND UPDATED TIME RETAINED
+                    self.assertEqual((False, [], accepted_time, accepted_identity),
+                                     (result["artifact_set_written"], altered, current["generated_at"], current["generation"]),
+                        "[PROFILE-OBSERVATION-PUBLICATION-1] failed refresh changed accepted output or its Updated time")
+            # A subsequent valid refresh can still advance the actual output.
+            final = run(self._model(later=True))
+            self.assertTrue(final["artifact_set_written"])
+            refreshed = json.loads((output / "site/data/profile_snapshot.json").read_text())
+            self.assertEqual("2026-11-15T02:00:00Z", refreshed["generated_at"])
+            self.assertNotEqual(accepted_identity, refreshed["generation"])
+            os.chdir(previous)
