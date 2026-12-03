@@ -289,6 +289,86 @@ class ProfileRecentWorkFreshnessTests(unittest.TestCase):
         self.assertEqual([], rows)
 
 
+class DisplayCleanupPreservationTests(unittest.TestCase):
+    def test_streak_range_keeps_both_years_and_exact_source_dates(self):
+        import copy
+        ns = "{http://www.w3.org/2000/svg}"
+        for start, end, label in (("2026-10-02", "2026-12-03", "Oct 2 – Dec 3, 2026"),
+                                  ("2025-09-30", "2026-09-30", "Sep 30, 2025 – Sep 30, 2026")):
+            fact = _fact("calendar.current_streak", 63, "current observed streak", "calendar", status="exact")
+            fact.update(range_start=start, range_end=end)
+            summary = {"facts": [fact]}
+            original = copy.deepcopy(summary)
+            for mobile in (False, True):
+                root = ET.fromstring(render_svg(summary, mobile=mobile))
+                owner = next(n for n in root.iter() if n.get("data-metric-id") == "calendar.current_streak")
+                lines = [n for n in owner.iter(ns+"text") if n.get("data-role") == "streak-range"]
+                self.assertEqual([label], [n.text for n in lines])
+                self.assertEqual((start, end), (lines[0].get("data-range-start"), lines[0].get("data-range-end")))
+                context = " ".join(n.text or "" for n in owner.iter(ns+"title"))
+                self.assertIn(start, context)
+                self.assertIn(end, context)
+            self.assertEqual(original, summary)
+
+    def test_streak_ranges_fit_real_browser_cards_when_chrome_is_available(self):
+        import html
+        import json
+        import re
+        import subprocess
+        import tempfile
+        from pathlib import Path
+        from scripts.quality.headless_receipts import _chrome, _chrome_version
+        try:
+            chrome = _chrome()
+        except FileNotFoundError:
+            self.skipTest("Actual Google Chrome is required for rendered date bounds")
+        self.assertTrue(_chrome_version(chrome).startswith("Google Chrome "))
+        documents = []
+        for mobile in (False, True):
+            for start, end in (("2026-10-02", "2026-12-03"), ("2025-09-30", "2026-09-30")):
+                fact = _fact("calendar.current_streak", 63, "current observed streak", "calendar", status="exact")
+                fact.update(range_start=start, range_end=end)
+                documents.append(render_svg({"facts": [fact]}, mobile=mobile))
+        probe = """<script>
+        document.fonts.ready.then(() => {
+          const rows = Array.from(document.querySelectorAll('[data-role="streak-range"]')).map(text => {
+            const box = text.closest('[data-metric-id]').querySelector('[data-role="metric-cell"]').getBBox();
+            const bounds = text.getBBox();
+            return {text:text.textContent, width:bounds.width, available:box.x+box.width-14-bounds.x,
+                    fits:bounds.x>=box.x+14 && bounds.x+bounds.width<=box.x+box.width-14};
+          });
+          const output = document.createElement('pre'); output.id='display-cleanup-probe';
+          output.textContent=JSON.stringify(rows); document.body.appendChild(output);
+        });</script>"""
+        with tempfile.TemporaryDirectory(prefix="streak-fit-") as directory:
+            source = Path(directory)/"streak-fit.html"
+            source.write_text('<!doctype html><html><body>'+''.join(documents)+probe+'</body></html>')
+            result = subprocess.run([str(chrome), "--headless=new", "--no-first-run",
+                "--no-default-browser-check", "--virtual-time-budget=1500", "--dump-dom", source.as_uri()],
+                check=True, capture_output=True, text=True, timeout=30)
+        match = re.search(r'<pre id="display-cleanup-probe">(.*?)</pre>', result.stdout, re.S)
+        self.assertIsNotNone(match, "Chrome must return actual measured text bounds")
+        rows = json.loads(html.unescape(match.group(1)))
+        self.assertEqual(4, len(rows))
+        self.assertTrue(all(row["fits"] for row in rows), rows)
+
+    def test_working_scope_and_quality_have_one_owner_outside_count_rail(self):
+        ns = "{http://www.w3.org/2000/svg}"
+        for status, value, qualification in (("exact", 13, ""), ("partial", 13, "Partial"),
+                                             ("unavailable", None, "Unavailable")):
+            fact = _fact("activity.working_repos_7d", value, "active repos", "owned", status=status, qualification=qualification)
+            for mobile in (False, True):
+                root = ET.fromstring(render_svg({"facts": [fact]}, mobile=mobile))
+                working = next(n for n in root.iter() if n.get("data-section") == "working")
+                subtitle = next(n for n in working.iter() if n.get("data-role") == "working-subtitle")
+                rail = next(n for n in working.iter() if n.get("data-metric-id") == fact["metric_id"])
+                self.assertEqual([fact["display_value"], "active repos"], [n.text for n in rail.iter(ns+"text")])
+                header = " ".join(subtitle.itertext())
+                self.assertEqual(1, header.count("last 7 days"))
+                if qualification:
+                    self.assertEqual(1, header.count(qualification))
+
+
 class DashboardFlatOverviewTests(unittest.TestCase):
     def test_only_selected_five_owners_are_flat_and_active_label_is_one_line(self):
         ns="{http://www.w3.org/2000/svg}"
@@ -309,8 +389,12 @@ class DashboardFlatOverviewTests(unittest.TestCase):
             self.assertEqual(value.text,"8")
             self.assertEqual(value.get("font-size"),"42")
             self.assertAlmostEqual(float(label.get("y"))-float(value.get("y")),24)
-            window=next(n for n in active.iter(ns+"text") if n.text=="last 7 days")
-            self.assertAlmostEqual(float(window.get("y"))-float(label.get("y")),19)
+            self.assertNotIn("last 7 days", " ".join(active.itertext()))
+            working=next(n for n in root.iter() if n.get("data-section")=="working")
+            subtitle=next(n for n in working.iter() if n.get("data-role")=="working-subtitle")
+            self.assertIn("last 7 days", " ".join(subtitle.itertext()))
+            window=next(n for n in subtitle.iter(ns+"text") if "last 7 days" in (n.text or ""))
+            self.assertLess(float(window.get("y")),float(value.get("y")))
             self.assertEqual(list(active.iter(ns+"path")), [])
 
     def test_calendar_copy_preserves_original_context_and_unknown_progress_warning(self):
@@ -333,7 +417,8 @@ class DashboardFlatOverviewTests(unittest.TestCase):
                 self.assertIn(benign,context)
                 self.assertIn("current observed streak",context)
                 self.assertIn("2026-10-08",context)
-                self.assertIn("2026-10-05",paint)
+                self.assertIn("Oct 5 – Oct 8, 2026",paint)
+                self.assertIn("2026-10-05",context)
             self.assertEqual(summary,original)
 
 
@@ -457,7 +542,7 @@ class CodeChangeDesktopPresentationTests(unittest.TestCase):
         self.assertGreaterEqual(max(float(node.get("height")) for node in bars), 100)
         scale = [float(node.get("height"))/math.log1p(int(node.get("data-value"))) for node in bars]
         self.assertAlmostEqual(min(scale), max(scale), places=5)
-        for label in ("Last 30 days", "today partial", "partial data", "Log scale", "Additions", "Deletions"):
+        for label in ("Last 30 days", "Limited coverage", "Log scale", "Additions", "Deletions"):
             self.assertIn(label, paint)
         for internal in ("Inspected", "Selection limited", "non-merge commits", "activity_incomplete"):
             self.assertNotIn(internal, paint)
@@ -1250,15 +1335,15 @@ class CIWeeklyProjectionTests(unittest.TestCase):
             self.assertEqual('Workflow runs and results', subtitle.text)
             section = next(n for n in root.iter() if n.get('data-section') == 'ci-timeline')
             self.assertEqual(1, sum(n.tag.endswith('text') and n.text == 'CI activity' for n in section.iter()))
+            heading_icons = [n for n in header if n.tag.endswith('g') and n.get('stroke')]
+            self.assertEqual(1, len(heading_icons), 'preserve the CI activity heading icon')
             metrics = [n for n in header.iter() if n.get('data-role') == 'ci-header-metric']
             self.assertEqual(['pass', 'fail', 'pending', 'other', 'unknown'], [n.get('data-group') for n in metrics])
             values = [next(n for n in metric if n.get('data-role') == 'ci-header-count') for metric in metrics]
             self.assertEqual([str(expected['counts'][metric.get('data-group')]) for metric in metrics], [n.text for n in values])
             self.assertTrue(all(float(n.get('font-size')) >= 24 and n.get('fill') == DASHBOARD_SUMMARY_COLORS['text'] for n in values))
             for metric in metrics:
-                glyph = next(n for n in metric.iter() if n.get('stroke'))
-                self.assertEqual(DASHBOARD_SUMMARY_COLORS['muted'], glyph.get('stroke'))
-                self.assertEqual('none', glyph.get('fill'))
+                self.assertFalse(any(n.get('stroke') for n in metric.iter()), 'outcome stats contain no decorative icons')
                 labels = [n for n in metric.iter() if n.tag.endswith('text') and n.get('data-role') != 'ci-header-count']
                 self.assertTrue(labels)
                 self.assertTrue(all(float(n.get('font-size')) >= 11 for n in labels))

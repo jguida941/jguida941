@@ -766,7 +766,7 @@ def _script() -> str:
     const start=Date.parse((a.window_start||"").slice(0,10)+"T00:00:00Z"), end=Date.parse((a.window_end||"").slice(0,10)+"T00:00:00Z");
     const days=Math.round((end-start)/86400000)+1;
     const unavailable=code.additions==null||code.status==="unavailable";
-    const windowText=(Number.isFinite(days)&&days>0?`Last ${days} days`:"Observation window unavailable")+(a.current_day_partial?" · today partial":"")+(!unavailable&&!code.complete?" · partial data":"");
+    const windowText=(Number.isFinite(days)&&days>0?`Last ${days} days`:"Observation window unavailable")+(!unavailable&&!code.complete?" · Limited coverage":"");
     const repository=r=>typeof r==="string"&&/^[A-Za-z0-9_.-]+\\/[A-Za-z0-9_.-]+$/.test(r);
     const commitLink=repository(code.repository)&&/^[0-9a-f]{40}$/.test(code.head_sha||"")?`https://github.com/${code.repository}/commit/${code.head_sha}`:"#";
     const identity=`${code.repository||""} · ${code.ref||""} · ${code.head_sha||""}`;
@@ -892,7 +892,7 @@ def _script() -> str:
     const rows = valid && Array.isArray(model.rows) ? model.rows.filter(row => row && typeof row.repository === "string" && Array.isArray(row.daily)).slice(0,20) : [];
     const visible = rows.slice(0, projectShowAll ? rows.length : 8), dates = valid ? model.dates.slice(-projectDays) : [];
     const today = valid ? model.dates.at(-1) : null, cutoff = valid && typeof model.observed_at === "string" ? model.observed_at : null;
-    const context = valid ? `Last ${projectDays} UTC days · today partial${model.complete === true ? "" : " · partial data"}` : "Observation cutoff unavailable";
+    const context = valid ? `Last ${projectDays} days${model.complete === true ? "" : " · Limited coverage"}` : "Observation cutoff unavailable";
     let html = `<div class="project-activity-header"><div><h2 class="title">Project activity</h2><p class="project-activity-subtitle">${context}</p></div>`;
     html += `<div class="project-activity-periods" role="group" aria-label="Project activity time window"><button type="button" data-project-period="14" aria-pressed="${projectDays === 14}" aria-controls="project-activity-matrix">14 days</button><button type="button" data-project-period="30" aria-pressed="${projectDays === 30}" aria-controls="project-activity-matrix">30 days</button></div></div>`;
     if (valid && model.complete === true && model.observed_pushes === 0) html += '<p class="project-activity-qualification">No push events observed in this window.</p>';
@@ -1136,7 +1136,7 @@ def _script() -> str:
     metrics.dataset.columns=String(groups.length);
     for(const group of groups){
       const metric=element("div","ci-metric"),value=element("div","ci-metric-value"),label=ciGroupLabel(group,projected.outcome_counts);
-      metric.dataset.group=group;value.appendChild(ciIcon(group));value.appendChild(element("span","num",count===null?"—":String(projected.counts[group])));
+      metric.dataset.group=group;value.appendChild(element("span","num",count===null?"—":String(projected.counts[group])));
       metric.appendChild(value);metric.appendChild(element("span","ci-metric-label",label));metrics.appendChild(metric);
       const key=element("span","ci-"+group),marker=element("span","ci-marker");marker.setAttribute("aria-hidden","true");key.appendChild(marker);key.appendChild(element("span","",label));key.title=ciGroupDetail(group,projected.outcome_counts);legend.appendChild(key);
     }
@@ -1310,7 +1310,10 @@ def _script() -> str:
     const wd = selectedWeekly?.display;
     const availableWeekly = wd?.available === true && wt?.status === "available" &&
       Array.isArray(wt.points) && wt.points.length > 0;
-    document.getElementById("weekly-status").textContent = availableWeekly ? wd.qualification : "Contribution trend unavailable";
+    // Source/calendar and partial-endpoint details remain in the data and table.
+    const weeklyStatus = document.getElementById("weekly-status");
+    weeklyStatus.textContent = availableWeekly ? (wt.completeness === "unknown" ? "Coverage unknown" : "") : "Contribution trend unavailable";
+    weeklyStatus.hidden = !weeklyStatus.textContent;
     document.getElementById("weekly-window").textContent = availableWeekly ? wd.window : "";
     if (availableWeekly) {
       const points = wt.points;
@@ -1333,7 +1336,7 @@ def _script() -> str:
     const rd = d.contribution_rhythm_display;
     const rhythmAvailable = rh?.status === "available" && rd?.available === true &&
       Array.isArray(rh.weekdays) && rh.weekdays.length === 7 && Array.isArray(rd.rows) && rd.rows.length === 7;
-    document.getElementById("rhythm-caption").textContent = rhythmAvailable ? rd.caption : "";
+    document.getElementById("rhythm-caption").textContent = rhythmAvailable ? rd.caption.replace(/ · (?:GitHub|UTC) calendar dates$/, "") : "";
     document.getElementById("rhythm-message").textContent = rhythmAvailable ? rd.message : "Contribution rhythm unavailable";
     document.getElementById("rhythm-qualification").textContent = rd?.qualification || "";
     document.getElementById("rhythm-scope").textContent = rd?.scope || "Calendar data unavailable";
@@ -1351,6 +1354,7 @@ def _script() -> str:
   fetch(DATA_URL, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error("Snapshot request failed"); return r.json(); }).then(hydrate).catch(e => {
     document.getElementById("hero-tag").textContent = "Could not load profile_snapshot.json";
     document.getElementById("weekly-status").textContent = "Contribution trend unavailable";
+    document.getElementById("weekly-status").hidden = false;
     document.getElementById("calendar-status").textContent = "Contribution calendar unavailable";
     realignSelectedHash();
   });

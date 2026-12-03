@@ -2,7 +2,7 @@
   "artifact": "assets/receipts/pages/index/screenshot-1280.png",
   "authority_status": "candidate_only",
   "cannot_mark_done": true,
-  "chrome_version": "Google Chrome 157.0.8103.78",
+  "chrome_version": "Google Chrome 158.0.8127.88",
   "command": [
     "/usr/bin/google-chrome",
     "--headless=new",
@@ -17,7 +17,7 @@
   "contract_id": "PageHeadlessReceiptProvenance",
   "kind": "chrome-headless-screenshot",
   "page": "index",
-  "page_sha256": "75a97ec9e3f95b166c52e0e22844dba6ca72a2e9fb17a2920ad4098380994f99",
+  "page_sha256": "ca096fba3a7910566a00793fbc383c0951d18941007558b85d1cbd08fba8d3af",
   "producer": "scripts/quality/headless_receipts.py",
   "producer_sha256": "e55b3d21fd82233fc8a0b9b45434a888627fac886bb9a50ad19450fcad3dc713",
   "route": "site/index.html",
