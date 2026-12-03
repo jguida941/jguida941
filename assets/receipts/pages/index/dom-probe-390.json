@@ -5,9 +5,9 @@
   "ci_count_contrast": {
     "applicable": true,
     "document_search": "",
-    "excluded_outside_labels": 2,
+    "excluded_outside_labels": 4,
     "excluded_unknown_labels": 0,
-    "inline_label_count": 7,
+    "inline_label_count": 4,
     "panel_status": "partial",
     "reason": "opaque-inline-labels",
     "samples": [
@@ -18,37 +18,17 @@
         "height": 15.9375,
         "painted": true,
         "repository": "jguida941/jguida941",
-        "text": "11",
-        "width": 11.640625
+        "text": "19",
+        "width": 12.25
       },
       {
-        "background": "rgb(247, 118, 142)",
+        "background": "rgb(224, 175, 104)",
         "foreground": "rgb(12, 14, 24)",
-        "group": "fail",
+        "group": "pending",
         "height": 15.9375,
         "painted": true,
-        "repository": "jguida941/jguida941",
-        "text": "7",
-        "width": 6.125
-      },
-      {
-        "background": "rgb(158, 206, 106)",
-        "foreground": "rgb(12, 14, 24)",
-        "group": "pass",
-        "height": 15.9375,
-        "painted": true,
-        "repository": "jguida941/profile-private-continuation",
-        "text": "3",
-        "width": 6.125
-      },
-      {
-        "background": "rgb(247, 118, 142)",
-        "foreground": "rgb(12, 14, 24)",
-        "group": "fail",
-        "height": 15.9375,
-        "painted": true,
-        "repository": "jguida941/profile-private-continuation",
-        "text": "15",
+        "repository": "jguida941/simple-scratchpad",
+        "text": "10",
         "width": 12.25
       },
       {
@@ -57,28 +37,18 @@
         "group": "other",
         "height": 15.9375,
         "painted": true,
+        "repository": "jguida941/simple-scratchpad",
+        "text": "8",
+        "width": 6.125
+      },
+      {
+        "background": "rgb(158, 206, 106)",
+        "foreground": "rgb(12, 14, 24)",
+        "group": "pass",
+        "height": 15.9375,
+        "painted": true,
         "repository": "jguida941/profile-private-continuation",
-        "text": "2",
-        "width": 6.125
-      },
-      {
-        "background": "rgb(158, 206, 106)",
-        "foreground": "rgb(12, 14, 24)",
-        "group": "pass",
-        "height": 15.9375,
-        "painted": true,
-        "repository": "jguida941/dijkstra-dashboard",
-        "text": "2",
-        "width": 6.125
-      },
-      {
-        "background": "rgb(158, 206, 106)",
-        "foreground": "rgb(12, 14, 24)",
-        "group": "pass",
-        "height": 15.9375,
-        "painted": true,
-        "repository": "jguida941/cs499-review",
-        "text": "20",
+        "text": "19",
         "width": 12.25
       }
     ],
@@ -119,13 +89,13 @@
       "contained_by_code_branch_ellipsis": true,
       "contained_by_table_scroll": false,
       "id": "",
-      "left": 708.39,
-      "overflow_px": 379.78,
+      "left": 745.39,
+      "overflow_px": 417.69,
       "position": "static",
-      "right": 769.78,
+      "right": 807.69,
       "scroll_container": null,
       "tag": "a",
-      "width": 61.39
+      "width": 62.3
     },
     {
       "class": "cal",

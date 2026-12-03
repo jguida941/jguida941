@@ -1009,7 +1009,7 @@ class CodeChangeProjectionTests(unittest.TestCase):
         html = web_fragment(activity)
         self.assertIn("+12,003", html)
         self.assertIn("−407", html)
-        self.assertIn("partial data", html)
+        self.assertIn("Limited coverage", html)
         self.assertNotIn("Code changes unavailable", html)
         self.assertIn("PRIVATE_WORK_BRANCH", html)
         self.assertIn("https://github.com/example/project/commit/" + "a" * 40, html)
