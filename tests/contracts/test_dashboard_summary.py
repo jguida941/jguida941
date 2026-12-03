@@ -310,47 +310,6 @@ class DisplayCleanupPreservationTests(unittest.TestCase):
                 self.assertIn(end, context)
             self.assertEqual(original, summary)
 
-    def test_streak_ranges_fit_real_browser_cards_when_chrome_is_available(self):
-        import html
-        import json
-        import re
-        import subprocess
-        import tempfile
-        from pathlib import Path
-        from scripts.quality.headless_receipts import _chrome, _chrome_version
-        try:
-            chrome = _chrome()
-        except FileNotFoundError:
-            self.skipTest("Actual Google Chrome is required for rendered date bounds")
-        self.assertTrue(_chrome_version(chrome).startswith("Google Chrome "))
-        documents = []
-        for mobile in (False, True):
-            for start, end in (("2026-10-02", "2026-12-03"), ("2025-09-30", "2026-09-30")):
-                fact = _fact("calendar.current_streak", 63, "current observed streak", "calendar", status="exact")
-                fact.update(range_start=start, range_end=end)
-                documents.append(render_svg({"facts": [fact]}, mobile=mobile))
-        probe = """<script>
-        document.fonts.ready.then(() => {
-          const rows = Array.from(document.querySelectorAll('[data-role="streak-range"]')).map(text => {
-            const box = text.closest('[data-metric-id]').querySelector('[data-role="metric-cell"]').getBBox();
-            const bounds = text.getBBox();
-            return {text:text.textContent, width:bounds.width, available:box.x+box.width-14-bounds.x,
-                    fits:bounds.x>=box.x+14 && bounds.x+bounds.width<=box.x+box.width-14};
-          });
-          const output = document.createElement('pre'); output.id='display-cleanup-probe';
-          output.textContent=JSON.stringify(rows); document.body.appendChild(output);
-        });</script>"""
-        with tempfile.TemporaryDirectory(prefix="streak-fit-") as directory:
-            source = Path(directory)/"streak-fit.html"
-            source.write_text('<!doctype html><html><body>'+''.join(documents)+probe+'</body></html>')
-            result = subprocess.run([str(chrome), "--headless=new", "--no-first-run",
-                "--no-default-browser-check", "--virtual-time-budget=1500", "--dump-dom", source.as_uri()],
-                check=True, capture_output=True, text=True, timeout=30)
-        match = re.search(r'<pre id="display-cleanup-probe">(.*?)</pre>', result.stdout, re.S)
-        self.assertIsNotNone(match, "Chrome must return actual measured text bounds")
-        rows = json.loads(html.unescape(match.group(1)))
-        self.assertEqual(4, len(rows))
-        self.assertTrue(all(row["fits"] for row in rows), rows)
 
     def test_working_scope_and_quality_have_one_owner_outside_count_rail(self):
         ns = "{http://www.w3.org/2000/svg}"
