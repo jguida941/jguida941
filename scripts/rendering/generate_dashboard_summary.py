@@ -50,6 +50,19 @@ INVENTORY_DISPLAY_LABELS = {
     "inventory.private_owned": "private repos",
 }
 
+def _compact_date_range(start, end):
+    """Format calendar-date labels without converting them to timestamps."""
+    first, last = date.fromisoformat(start), date.fromisoformat(end)
+    months = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+    left = f"{months[first.month - 1]} {first.day}"
+    right = f"{months[last.month - 1]} {last.day}, {last.year}"
+    if first == last:
+        return right
+    if first.year != last.year:
+        left += f", {first.year}"
+    return f"{left} – {right}"
+
+
 def _attrs(values):
     return " ".join(f'{name.replace("_", "-")}="{escape(str(value), quote=True)}"' for name, value in values.items() if value is not None)
 
@@ -111,11 +124,10 @@ class Canvas:
             self.parts.append('<title>'+escape(context)+'</title>')
             fact = {**fact, "label": display_label}
         if compact:
-            # The activity rail uses the reference's number / label / window hierarchy.
+            # Scope and qualification belong to the section header, outside the count rail.
             self.text(fact["display_value"], x, y+42, size=42, weight=600, data_role="value")
             self.text("active repos", x, y+66, size=14, color="muted")
-            self.text("last 7 days", x, y+85, size=14, color="muted")
-            bottom = y+100
+            bottom = y+80
             if qualify and fact["quality"].get("qualification"):
                 bottom = self.wrap(fact["quality"]["qualification"], x, bottom+14, width, size=14, color="muted")
             self.last_fact_box = None
@@ -146,11 +158,17 @@ class Canvas:
         if qualify and fact["quality"].get("qualification"):
             qualifier = "Reported · unverified" if fact["quality"].get("status") == "unknown" and fact["metric_id"].startswith("inventory.") else fact["quality"]["qualification"]
             captions.append(qualifier)
-        if fact.get("range_start"):
-            captions.append(fact["range_start"]+" – "+fact["range_end"])
         for text in captions:
             next_y=self.wrap(text,left,bottom+self.secondary+7,width-28,size=self.secondary,color="muted")
             bottom=next_y-self.secondary*1.2
+        if fact.get("range_start"):
+            # One compact line; the existing title retains the exact ISO endpoints.
+            range_y = bottom+self.secondary+7
+            self.text(_compact_date_range(fact["range_start"], fact["range_end"]),
+                      left, range_y, size=self.secondary, color="muted",
+                      data_role="streak-range", data_range_start=fact["range_start"],
+                      data_range_end=fact["range_end"])
+            bottom = range_y+self.secondary*.2
         bottom+=14
         self.parts[box_index]=self.metric_box(x,y,width,bottom-y,fill) if framed else ""
         self.last_fact_box=(box_index,x,y,width,fill) if framed else None
@@ -192,7 +210,7 @@ def _code_changes(c, x, y, span, data):
     code = data.get("code_changes") or {}
     start, end = data.get("window_start"), data.get("window_end")
     cohort = data.get("cohort") or {}
-    scope = f"Last 30 days · {str(start)[:10]} – {str(end)[:10]} UTC · today partial" if start and end else "Observation window unavailable"
+    scope = f"Last 30 days · {str(start)[:10]} – {str(end)[:10]} UTC" if start and end else "Observation window unavailable"
     y = c.wrap(scope, x, y, span, size=c.secondary, color="muted")
     y = c.wrap(f"Inspected {cohort.get('queried', 'unknown')} of {cohort.get('eligible', 'unknown')} eligible recently pushed repositories", x, y, span, size=c.secondary, color="muted")
     selection = code.get("selection") or {}
@@ -212,7 +230,7 @@ def _code_changes(c, x, y, span, data):
     c.text("deletions", x+span/2, y+46, size=c.secondary, color=RED)
     y += 65
     if not code.get("complete"):
-        y = c.wrap("Observed / partial", x, y, span, size=c.secondary, color="muted")
+        y = c.wrap("Limited coverage", x, y, span, size=c.secondary, color="muted")
     daily = code.get("daily") or []
     maximum = max((day.get(kind) or 0 for day in daily for kind in ("additions", "deletions")), default=0) or 1
     left = x+48
@@ -252,11 +270,9 @@ def _code_changes_desktop(c, x, y, span, data):
         scope = f"Last {days} days" if days > 0 else "Observation window unavailable"
     except ValueError:
         scope = "Observation window unavailable"
-    if data.get("current_day_partial"):
-        scope += " · today partial"
     unavailable = code.get("status") == "unavailable" or code.get("additions") is None
     if not unavailable and not code.get("complete"):
-        scope += " · partial data"
+        scope += " · Limited coverage"
     c.text(scope, x, y, size=16, color="muted")
     identity = " · ".join(str(code.get(key) or "") for key in ("repository", "ref", "head_sha"))
     c.parts.append('<title>'+escape(identity+f" · {start} – {end} UTC · "+scope)+'</title>')
@@ -497,11 +513,11 @@ def _project_activity(c, x, y, span, data):
             and isinstance(row.get("repository"), str) and row["repository"]
             and isinstance(row.get("daily"), list)]
     visible, dates = rows[:8], axis[-14:]
-    context = ["Last 14 UTC days · today partial"]
+    context = ["Last 14 days"]
     if project.get("complete") is not True:
-        context.append("partial data")
+        context.append("Limited coverage")
     if len(rows) > len(visible):
-        context.append(f"{len(visible)}/{len(rows)} repos")
+        context.append(f"{len(visible)} of {len(rows)} repositories shown")
     if c.mobile:
         c.text(context[0], x, y, size=c.secondary, color="muted")
         y += c.secondary * 1.4
@@ -767,7 +783,7 @@ def _ci_group_detail(group, counts):
 
 
 def _ci_header(c, x, y, span, sample, groups):
-    """Match the overview's split hierarchy without coloring summary icons."""
+    """Keep one heading icon; outcome counts and labels carry the summary."""
     c.group(data_role="ci-header")
     c.parts.append(icon("workflow", x, y+4, size=20, color=COLORS["muted"]))
     c.text("CI activity", x+28, y+22, size=22, weight=600, data_role="ci-title")
@@ -776,17 +792,15 @@ def _ci_header(c, x, y, span, sample, groups):
     metric_y = y+76 if c.mobile else y
     columns = 2 if c.mobile else 4
     cell_width = metric_span / columns
-    glyphs = {"pass": "ci_check", "fail": "cross", "pending": "clock", "other": "workflow", "unknown": "alert"}
     for start in range(0, len(groups), columns):
-        bottom = metric_y+83
+        bottom = metric_y+66
         for i, group in enumerate(groups[start:start+columns]):
             xx = metric_x+i*cell_width
             c.group(data_role="ci-header-metric", data_group=group)
-            c.parts.append(icon(glyphs[group], xx, metric_y+2, size=19, color=COLORS["muted"]))
             value = str(sample["counts"][group]) if sample["observed_runs"] is not None else "—"
-            c.text(value, xx, metric_y+47, size=28, weight=600, data_role="ci-header-count")
+            c.text(value, xx, metric_y+30, size=28, weight=600, data_role="ci-header-count")
             c.group(data_role="ci-header-label")
-            end = c.wrap(_ci_group_label(group, sample["outcome_counts"]), xx, metric_y+69,
+            end = c.wrap(_ci_group_label(group, sample["outcome_counts"]), xx, metric_y+52,
                          cell_width-12, size=11, color="muted")
             c.end()
             c.end()
@@ -1057,7 +1071,11 @@ def render_svg(summary, *, mobile=False, generation=None):
             if i >= 0:
                 day = date.fromisoformat(points[i]["observed_start"])
                 c.text(day.strftime("%b %-d"), coords[i][0], bottom+26, size=c.secondary, color="muted", anchor="start" if i==0 else "end" if i==len(points)-1 else "middle")
-        y = c.wrap(display.get("qualification", ""), pad, bottom+52, content, size=c.secondary, color="muted")
+        # Calendar-source and partial-week details remain in point metadata/tooltips.
+        c.parts.append('<title>'+escape(display.get("qualification", ""))+'</title>')
+        y = bottom+35
+        if model.get("completeness") == "unknown":
+            y = c.wrap("Coverage unknown", pad, bottom+52, content, size=c.secondary, color="muted")
     else:
         y = c.wrap("Contribution trend unavailable", pad, y, content, color="muted")
     c.end()
@@ -1068,7 +1086,8 @@ def render_svg(summary, *, mobile=False, generation=None):
         yy = c.heading("Contribution Rhythm", yy, x)
         rd = (summary.get("rhythm") or {}).get("display") or {}
         if rd.get("available"):
-            yy = c.wrap(rd.get("caption", ""), x, yy, span, size=c.secondary, color="muted")+7
+            caption = rd.get("caption", "").removesuffix(" · GitHub calendar dates").removesuffix(" · UTC calendar dates")
+            yy = c.wrap(caption, x, yy, span, size=c.secondary, color="muted")+7
             rows = rd.get("rows", [])
             maximum = max((row["contributions"] for row in rows), default=0) or 1
             for row in rows:
@@ -1149,8 +1168,14 @@ def render_svg(summary, *, mobile=False, generation=None):
 
     def working(x, yy, span):
         rows = summary.get("working") or []
-        yy = c.wrap("Recently pushed repositories · last 7 days",x,yy,span,size=c.secondary,color="muted")+8
-        counter_bottom = c.fact(fact("activity.working_repos_7d"), x, yy, span if mobile else 126, size=30, qualify=True,framed=False,compact=True)
+        active_repos = fact("activity.working_repos_7d")
+        subtitle = "Recently pushed repositories · last 7 days"
+        if qualification := active_repos["quality"].get("qualification"):
+            subtitle += " · " + qualification
+        c.group(data_role="working-subtitle")
+        yy = c.wrap(subtitle,x,yy,span,size=c.secondary,color="muted")+8
+        c.end()
+        counter_bottom = c.fact(active_repos, x, yy, span if mobile else 126, size=30, qualify=False,framed=False,compact=True)
         row_x, row_w = (x,span) if mobile else (x+158,span-158)
         row_y = counter_bottom+12 if mobile else yy
         first_y = row_y
@@ -1272,10 +1297,7 @@ def render_svg(summary, *, mobile=False, generation=None):
 
     def metrics(x,yy,span):
         keys=("activity.public_commits","activity.merged_prs","activity.releases_30d","inventory.public_forks","language.count")
-        yy=c.fact_grid([fact(key) for key in keys],x,yy,span,columns=2 if mobile else 3,qualify=True)
-        yy+=c.secondary
-        total=(summary.get("languages") or {}).get("total_bytes")
-        return c.wrap(f'{total:,} observed language bytes' if type(total) is int else "Language bytes unavailable",x,yy,span,size=c.secondary,color="muted")
+        return c.fact_grid([fact(key) for key in keys],x,yy,span,columns=2 if mobile else 3,qualify=True)
     y=c.panel("metrics","Profile facts",y,metrics)
 
     c.group(data_section="calendar")

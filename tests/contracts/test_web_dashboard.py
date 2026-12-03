@@ -354,7 +354,7 @@ process.stdout.write(JSON.stringify({html: nodes['activity-code'].innerHTML, act
         self.assertIsNotNone(header.find(".//*[@class='code-deletions']"))
         identity = tree.find(".//*[@class='code-branch']")
         self.assertIn("owner/project · develop", " ".join(identity.itertext()))
-        for label in ("Last 30 days", "today partial", "partial data", "Log scale", "Additions", "Deletions"):
+        for label in ("Last 30 days", "Limited coverage", "Log scale", "Additions", "Deletions"):
             self.assertIn(label, paint)
         for diagnostic in ("Inspected", "activity_incomplete", "Summed non-merge", "non-merge commits"):
             self.assertNotIn(diagnostic, paint)
@@ -364,6 +364,16 @@ process.stdout.write(JSON.stringify({html: nodes['activity-code'].innerHTML, act
         detail_text = " ".join(details[0].itertext())
         for value in ("13 of 13", "13 of 15", "2 merges excluded", "activity_incomplete", "History: ok", "Summed non-merge", "Missing history is not zero", "a"*40, "6970 additions", "unavailable"):
             self.assertIn(value, detail_text)
+
+    def test_current_day_alone_is_not_missing_coverage(self):
+        activity = self.activity()
+        self.assertTrue(activity["current_day_partial"])
+        partial = self.visible(self.hydrate(activity))
+        self.assertEqual(1, partial.count("Limited coverage"))
+        self.assertNotIn("today partial", partial)
+        self.assertNotIn("partial data", partial)
+        activity["code_changes"]["complete"] = True
+        self.assertNotIn("Limited coverage", self.visible(self.hydrate(activity)))
 
     def test_supplied_ranges_keep_observed_totals_and_unknown_bins(self):
         from datetime import date, timedelta
@@ -1353,7 +1363,7 @@ assert(all(nodes['ci-legend']).some(n=>n.textContent==='Cancelled'));
 assert(all(nodes['ci-legend']).some(n=>n.textContent==='Unknown'));
 assert.equal(all(nodes['ci-legend']).filter(n=>(n.className||'').includes('ci-marker')).length,5);
 assert(!all(nodes['ci-legend']).some(n=>n.className==='ci-icon'));
-assert.equal(all(nodes['ci-header-metrics']).filter(n=>n.className==='ci-icon').length,5,'header keeps neutral outline icons');
+assert.equal(all(nodes['ci-header-metrics']).filter(n=>n.className==='ci-icon').length,0,'outcome stats omit decorative icons');
 privateRow.open=true;privateRow.handlers.toggle();
 assert.equal(privateRow.children[0].getAttribute('aria-expanded'),'true');
 privateRow.open=false;privateRow.handlers.toggle();
