@@ -1,4 +1,4 @@
-# Board — the free-form dashboard grid
+# Board: the free-form dashboard grid
 
 The landing page's panels form a user-arrangeable BOARD: drag to move, resize on a snap grid,
 persisted locally — while every reachable arrangement stays a valid instance of the layout law.

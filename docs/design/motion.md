@@ -1,4 +1,4 @@
-# Motion — the governed animation system
+# Motion: the governed animation system
 
 Motion is DATA like colour: per-language duration/easing tokens with provenance, consumed as
 `var(--motion-*)`/`var(--ease-*)`; a hardcoded duration/easing in page CSS is off-token and

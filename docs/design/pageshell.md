@@ -90,7 +90,7 @@ contrast of chrome text over the actual ground. These are **judgment** aspects �
 decides them, per `docs/design/settings.md` §… (the live render is the final arbiter), never a static
 string-match. They stay `candidate` until receipt-backed.
 
-## §6 — Page archetypes
+## §6: Page archetypes
 
 Every shipped page declares WHAT IT IS in `contracts/page_manifest.json`: intent + archetype
 (CLOSED enum: landing / proof-report / control-plane / workbench) + the regions its archetype

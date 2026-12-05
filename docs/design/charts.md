@@ -1,4 +1,4 @@
-# Charts — the governed chart language
+# Charts: the governed chart language
 
 A chart is DATA + a build-time SVG render + invariants — never a client-drawn artifact. Multi-view
 panels pre-render EVERY view into the committed bytes; a frozen lookup script only toggles
