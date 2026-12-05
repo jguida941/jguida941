@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from datetime import date, datetime, timezone
+from datetime import date, datetime
 
 from scripts.core.config import SPACE, SVG_WIDTH, TEXT_DIM
 from scripts.rendering.components import empty_state, metric_tile, primary_kpi, section_header
@@ -32,7 +32,7 @@ def _fmt_range(start: date | None, end: date | None) -> str:
     return f"{_fmt_day(start, with_year=True)} - {_fmt_day(end, with_year=True)}"
 
 
-def _collect_days(calendar: dict | None, today_utc: date) -> list[tuple[date, int]]:
+def _collect_days(calendar: dict | None) -> list[tuple[date, int]]:
     rows: list[tuple[date, int]] = []
     if not isinstance(calendar, dict):
         return rows
@@ -48,7 +48,7 @@ def _collect_days(calendar: dict | None, today_utc: date) -> list[tuple[date, in
             if not isinstance(day, dict):
                 continue
             parsed = _parse_day_date(str(day.get("date", "")))
-            if parsed is None or parsed > today_utc:
+            if parsed is None:
                 continue
             try:
                 count = int(day.get("contributionCount", 0))
@@ -59,67 +59,26 @@ def _collect_days(calendar: dict | None, today_utc: date) -> list[tuple[date, in
     return rows
 
 
-def _streak_ranges(days: list[tuple[date, int]]) -> tuple[int, date | None, date | None, int, date | None, date | None]:
-    if not days:
-        return 0, None, None, 0, None, None
-
-    best_len = 0
-    best_start: date | None = None
-    best_end: date | None = None
-
-    run_len = 0
-    run_start: date | None = None
-    run_end: date | None = None
-
-    for day, count in days:
-        if count > 0:
-            if run_len == 0:
-                run_start = day
-            run_len += 1
-            run_end = day
-            if run_len > best_len:
-                best_len = run_len
-                best_start = run_start
-                best_end = run_end
-        else:
-            run_len = 0
-            run_start = None
-            run_end = None
-
-    current_len = 0
-    current_start: date | None = None
-    current_end: date | None = None
-    for day, count in reversed(days):
-        if count > 0:
-            current_len += 1
-            current_start = day
-            if current_end is None:
-                current_end = day
-        else:
-            break
-
-    return current_len, current_start, current_end, best_len, best_start, best_end
-
-
 def generate(
     *,
     calendar: dict | None,
-    current_streak_days: int,
+    streaks: dict | None,
     total_contributions: int | None,
     output_path: str = "assets/streak_summary.svg",
 ) -> str:
-    today_utc = datetime.now(timezone.utc).date()
-    day_rows = _collect_days(calendar, today_utc)
-    (
-        streak_days_computed,
-        current_start,
-        current_end,
-        longest_days,
-        longest_start,
-        longest_end,
-    ) = _streak_ranges(day_rows)
+    """Render published streak facts (calendar_runs.streak_facts); runs are never recomputed here.
 
-    current_days = max(int(current_streak_days or 0), streak_days_computed)
+    Provider date labels are shown as recorded; the calendar supplies only the
+    contribution window caption and the empty state.
+    """
+    day_rows = _collect_days(calendar)
+    streaks = streaks or {}
+    current = streaks.get("current") or {}
+    longest = streaks.get("longest") or {}
+    current_days = current.get("value")
+    current_start, current_end = _parse_day_date(current.get("range_start") or ""), _parse_day_date(current.get("range_end") or "")
+    longest_days = longest.get("value")
+    longest_start, longest_end = _parse_day_date(longest.get("range_start") or ""), _parse_day_date(longest.get("range_end") or "")
     contrib_start = day_rows[0][0] if day_rows else None
     contrib_end = day_rows[-1][0] if day_rows else None
 
@@ -168,9 +127,9 @@ def generate(
         primary_kpi(
             pad,
             kpi_y,
-            value=fmt_compact(current_days),
+            value=fmt_compact(current_days) if type(current_days) is int else "n/a",
             label="current streak",
-            sublabel=_fmt_range(current_start, current_end),
+            sublabel=_fmt_range(current_start, current_end) if type(current_days) is int else "Unavailable",
         )
     )
     kpi_w = 244
@@ -188,7 +147,7 @@ def generate(
     secondary = [
         ("calendar", fmt_compact(total_contributions), "total contributions",
          _fmt_range(contrib_start, contrib_end)),
-        ("trend_up", fmt_compact(longest_days), "longest streak",
+        ("trend_up", fmt_compact(longest_days) if type(longest_days) is int else "n/a", "longest streak",
          _fmt_range(longest_start, longest_end)),
     ]
     for i, (icon_name, value, label, caption) in enumerate(secondary):

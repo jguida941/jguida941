@@ -79,6 +79,7 @@ TEST_GROUPS: tuple[TestGroup, ...] = (
         (
             "test_compute_metrics_accuracy.py",
             "test_compute_metrics_integration.py",
+            "test_streak_open_day.py",
             "test_profile_pipeline_fixture.py",
             "test_push_activity.py",
         ),
