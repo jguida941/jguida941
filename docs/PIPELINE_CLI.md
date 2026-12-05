@@ -59,9 +59,9 @@ The separate `ci_execution` field retains a bounded sample of public profile
 workflow runs. Do not use that sample as an account-wide success rate or treat
 unavailable observations as zero. Run logs and credentials are not public outputs.
 
-## AI Ingestion Contract
+## Triage report format
 
-`site/data/triage_report.json` is the stable handoff for AI tools.
+`site/data/triage_report.json` contains structured diagnostic findings.
 
 - `schema.name`: `profile_triage_report`
 - `schema.version`: `1.0.0`
@@ -74,7 +74,8 @@ unavailable observations as zero. Run logs and credentials are not public output
   - `fix_hint`
   - `confidence`
 
-Use this report as input for AI summaries and fix-priority recommendations instead of parsing raw workflow logs.
+Use this report to summarize and prioritize findings. Consult the original source
+and execution evidence before deciding on a repair.
 
 ## Diagnostics Files
 

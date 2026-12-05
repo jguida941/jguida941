@@ -1,4 +1,4 @@
-# Charts — the governed chart language (P5-BOARD B-0)
+# Charts — the governed chart language
 
 A chart is DATA + a build-time SVG render + invariants — never a client-drawn artifact. Multi-view
 panels pre-render EVERY view into the committed bytes; a frozen lookup script only toggles
@@ -33,7 +33,7 @@ visibility, so every reachable view is drift-guarded and conformant.
 6. Hydration: chart SVGs are BUILD-TIME artifacts (deterministic bytes under the drift guard);
    only textual counters may hydrate client-side via existing data-bind conventions.
 
-## §3 Emitted invariants (roster `charts` + `component-chart` flip)
+## §3 Chart checks
 - `*-chart-palette` (`categorical_palette`): every fill/stroke in a rendered chart resolves to a
   token var or LANG_COLORS entry (fail-closed scan of the chart SVG/CSS).
 - `*-chart-cap` (`chart_segment_cap`): ≤6 categorical segments + "Other" grouping observed.

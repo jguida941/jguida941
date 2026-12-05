@@ -103,14 +103,13 @@ The CI-coverage **ring** and the **hero** are single charts/headers (HIG chartin
 
 ## 7. The deterministic gate (browserless) vs the judgment (visual receipt)
 
-Honest split — this repo's test suite has no headless browser, so (the deterministic gate is
-`test_design_character.test_metric_readout_is_grouped_not_giant_boxes`, RED-first, mutation-proven,
-codex-agreed):
+Structural tests and browser evidence answer different questions. The structural
+check is `test_design_character.test_metric_readout_is_grouped_not_giant_boxes`:
 - **DETERMINISTIC (red-now/green-after):** the STRUCTURAL composition —
   per-metric rows carry **no** independent border/border-radius/background; the cluster is ONE
   chromed `.mgroup` container; adjacent rows are divided by a 1px hairline; rows are inline
-  label+value (Value-1). This is **column-independent**, so it closes both codex escapes (a 2-up
-  grid of chromed tiles fails; a short chromed dead-space box fails) and cannot be satisfied by
+  label+value (Value-1). This applies regardless of the number of columns (a two-column grid of bordered
+  tiles fails; a short bordered box with unused space fails) and cannot be satisfied by
   padding tricks (re-adding per-row chrome re-fires RED — the mutation proof).
 - **JUDGMENT (review anchor + before/after headless screenshot receipt, never a fake RED):** the
   geometric ink-fill / "reads dense like Settings/Health, not a template." Rendered line-box
