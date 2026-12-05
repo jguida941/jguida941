@@ -5,10 +5,10 @@ panels pre-render EVERY view into the committed bytes; a frozen lookup script on
 visibility, so every reachable view is drift-guarded and conformant.
 
 ## §1 Doctrine sources
-1. IBM Carbon Data Visualization; https://carbondesignsystem.com/data-visualization/getting-started/; 
+1. IBM Carbon Data Visualization; https://carbondesignsystem.com/data-visualization/getting-started/;
    categorical palettes are ORDERED and finite; group beyond the cap into "Other"; legends label
    every encoded series.
-2. Apple HIG Charts; https://developer.apple.com/design/human-interface-guidelines/charts; 
+2. Apple HIG Charts; https://developer.apple.com/design/human-interface-guidelines/charts;
    charts carry axis context, avoid decoration that distorts data ("depth" styling must never
    change perceived values).
 3. Repo laws inherited: token-only colour (the no-hex guard, test_web_dashboard :111; the ONLY

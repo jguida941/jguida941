@@ -4,10 +4,10 @@ The landing page's panels form a user-arrangeable BOARD: drag to move, resize on
 persisted locally; while every reachable arrangement stays a valid instance of the layout law.
 
 ## §1 Doctrine sources
-1. WCAG 2.5.7 Dragging Movements; https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements; 
+1. WCAG 2.5.7 Dragging Movements; https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements;
    any drag interaction MUST have a single-pointer/keyboard alternative → the keyboard move/resize
    mode is a law, not a nicety.
-2. ARIA Authoring Practices (drag affordances, aria-grabbed lineage); 
+2. ARIA Authoring Practices (drag affordances, aria-grabbed lineage);
    https://www.w3.org/WAI/ARIA/apg/; handles are buttons with names; state changes announced.
 3. Touch targets ≥44px; repo law (test_web_dashboard :99) + HIG
    https://developer.apple.com/design/human-interface-guidelines/layout .

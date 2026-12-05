@@ -7,7 +7,7 @@
 ## §0: Why this exists (the anti-vibe-code law)
 
 The design system governs its **specimens** (button/chip/card/archetype). But the pages that *display*
-those specimens; studio, showcase, settings; were hand-written dark CSS with ~15 raw hex colours each,
+those specimens (studio, showcase, settings) were hand-written dark CSS with ~15 raw hex colours each,
 held in place by a byte-drift guard only. A design-system site whose own chrome is off-system is a
 **pattern failure**: it "highlights everything" and reads as vibe-coded, exactly the AI tell the specimens
 were built to avoid. The rule the owner set: **no part of the website is without the process.**

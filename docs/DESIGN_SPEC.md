@@ -34,7 +34,7 @@ subject to these three laws.
    implementation. Verify card IDs, metric tiers, order and token parity against the
    actual README SVG and HTML. A passing check establishes only the behavior it exercises.
 
-**README image-sizing policy:** every analytics card image uses ONE uniform policy; `width="100%"`; 
+**README image-sizing policy:** every analytics card image uses ONE uniform policy (`width="100%"`):
 so the assembled README is a single aligned column (same width, same left/right edges). The historical
 mixed policy (only hero + streak had `width="100%"`) was the visible offset; it is banned. Canonical
 intrinsic SVG width = `SVG_WIDTH` (840), `viewBox="0 0 840 H"`. Enforced by

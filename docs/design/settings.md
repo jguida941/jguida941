@@ -46,7 +46,7 @@ rather than rubber-stamped. Constants are structural, not numeric ranges, so not
   facts (radius, material/shadow presence, mechanic, focus geometry, anatomy with positive evidence,
   card composition). An invalid combination is a genuine constructive refusal.
 - **Judgment / candidate / visual-receipt (never fake-green):** whether the composed theme *renders/
-  looks* right; contrast over the composed material, content-fills, responsive-no-clip; stays
+  looks* right (contrast over the composed material, content-fills, responsive-no-clip) stays
   `candidate` with a visual-receipt obligation deferred to the receipt gate. The claim is "the
   composition satisfies the admissible space and conforms to profile vN," never "the theme is
   correct" and never a pixel claim from a string match.
