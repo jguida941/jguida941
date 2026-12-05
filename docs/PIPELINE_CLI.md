@@ -8,6 +8,10 @@ python scripts/profile_cli.py <command> [flags]
 
 ## Main Commands
 
+- `build` — generates the README, SVG assets and dashboard snapshot.
+
+- `publication-status --require-ready` — checks whether the stored artifact set is ready to publish. Exits non-zero if it is not ready.
+
 - `generate-profile --validate`
   - Builds SVG assets, dashboard JSON, and README.
   - Runs contract validation when `--validate` is set.
@@ -41,30 +45,19 @@ python scripts/profile_cli.py <command> [flags]
   - Audits required checks on a branch.
   - Can apply missing required checks with `gh api`.
 
-## CI/CD execution evidence (public profile repository only)
+## Workflow configuration and CI activity
 
-The dashboard's **Workflow configuration** family counts owned public/private non-fork
-repositories with workflow files observed at default-branch HEAD. It does **not**
-describe successful executions. The independent **CI/CD Execution** section samples
-up to 12 recent GitHub Actions runs in the public `jguida941/jguida941` repository
-across branches, captured during canonical profile generation with `gh run list`.
+Workflow configuration counts owned public and private non-fork repositories with
+workflow files observed at default-branch HEAD. It does not count successful runs.
+The dashboard and README project personal repository CI activity from the saved
+`ci_timeline` observation. They show fourteen UTC calendar dates ending at the
+saved cutoff, with coverage and outcome qualifications. Organization observations
+are not mixed into that personal view. See the [design specification](DESIGN_SPEC.md)
+for the metric scopes and display rules.
 
-`site/data/profile_snapshot.json.ci_execution` carries
-`profile-ci-execution/v1`: `repository`, `observed_at`, `sample_limit`,
-`status`, `observed_runs`, and `runs` (positive run ID, workflow name,
-conclusion-derived outcome, created UTC timestamp, event, and branch). Valid
-statuses are `available`, `partial`, `empty`, and `unavailable`. A failed
-query is unavailable, **never zero**; rejected provider rows make the sample
-partial. Unfinished runs are never counted as successes. No workflow job logs,
-credentials, private repository contents, or account-wide success percentages
-are included.
-
-The browser reads this evidence only from its already-qualified snapshot and
-constructs run links from numeric IDs under the known public repository.
-Provider text is rendered as text nodes. CI/CD status reuses the site's existing
-icon-and-label convention and grouped inset rows. The six newest observed runs
-are visible by default; a native disclosure reveals up to six more. Real Chrome
-screenshots and a true 390px DOM probe are the visible-surface acceptance evidence.
+The separate `ci_execution` field retains a bounded sample of public profile
+workflow runs. Do not use that sample as an account-wide success rate or treat
+unavailable observations as zero. Run logs and credentials are not public outputs.
 
 ## AI Ingestion Contract
 
@@ -98,9 +91,9 @@ Each entry includes:
 - cache mode
 - warnings and errors
 
-## Source of Truth
+## Data and outputs
 
-- Canonical data: `site/data/profile_snapshot.json`
-- Visual card only: `metrics.general.svg`
-
-CI should fail on snapshot contract errors, not third-party card drift.
+The collected GitHub observations and metric contracts determine reported values.
+`site/data/profile_snapshot.json` is the published snapshot, and
+`metrics.general.svg` is a generated presentation of those values. Neither output
+is an independent metric authority. Validate the artifact set before publication.

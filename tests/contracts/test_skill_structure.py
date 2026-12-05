@@ -18,15 +18,10 @@ class PublicAuthoringBoundaryTests(unittest.TestCase):
         self.assertFalse(folder.exists() or folder.is_symlink(),
                          "internal authoring skill must not ship in public source")
 
-    def test_public_plans_do_not_link_to_private_skill_files(self):
-        for relative in (
-            "docs/plans/ACTIVE.md",
-            "docs/plans/DESIGN-SYSTEM.md",
-            "docs/plans/handoff/HANDOFF.md",
-            "docs/plans/handoff/d-shell-0-design.md",
-        ):
-            with self.subTest(relative=relative):
-                content = (ROOT / relative).read_text(encoding="utf-8")
+    def test_public_docs_do_not_link_to_private_skill_files(self):
+        for path in sorted((ROOT / "docs").rglob("*.md")):
+            with self.subTest(relative=path.relative_to(ROOT)):
+                content = path.read_text(encoding="utf-8")
                 self.assertNotIn("skills/design-language-tdd/", content)
 
     def test_public_agent_documentation_requires_private_authorization(self):

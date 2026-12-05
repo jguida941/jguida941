@@ -89,7 +89,7 @@ class DesignCharacterContract(unittest.TestCase):
     # Apple grouped inset-LIST (.mgroup of bare .mrow Value-1 rows) — a single column of dense rows
     # that has no per-theme tile_min and cannot overflow, so these two invariants no longer have a
     # subject. They are SUPERSEDED by test_metric_readout_is_grouped_not_giant_boxes below (a stronger
-    # pattern invariant). Not silently dropped: recorded here + in docs/plans/ACTIVE.md.
+    # pattern invariant). Not silently dropped: recorded here; see the historical versions in Git.
 
     def test_metric_readout_is_grouped_not_giant_boxes(self):
         """PATTERN invariant (docs/design/liquid-glass.md, cited Apple HIG): a readout of >=3 sibling

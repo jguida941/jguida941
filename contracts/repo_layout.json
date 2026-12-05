@@ -4,35 +4,17 @@
   "authority_status": "candidate_only",
   "cannot_mark_done": true,
   "purpose": "P5-0 ORG-AS-INVARIANT: one canonical TARGET-SHAPE for every governed surface (scripts/, tests/, contracts/, docs/), enforced by tests/contracts/test_structural_layout.py as a CLOSED COVER so an undeclared/misplaced file reddens. Ported from repo-surface-scout/contracts/repo_layout.json (the proven MODULE_HOMES-as-data pattern). The guard LAW carries zero repo literals; THIS data file is the per-repo parameterization, so the same law governs any repo. Adding a file and declaring its home is ONE slice; never a silent drop. Verdict-free gather: this repo PROPOSES its shape; semantic-tdd's placement_law.rs / org-layout authority is the eventual decider.",
-  "active_plan": {
-    "directory": "docs/plans",
-    "allowed_files": ["ACTIVE.md"],
-    "allowed_dirs": ["history"],
-    "max_active_lines": 120
-  },
-  "required_docs": [
-    "docs/DESIGN_SPEC.md",
-    "docs/PIPELINE_CLI.md",
-    "docs/plans/ACTIVE.md",
-    "docs/plans/DESIGN-SYSTEM.md",
-    "docs/history/PLAN-LEDGER.md",
-    "docs/design/liquid-glass.md",
-    "docs/design/carbon.md",
-    "docs/design/apple-dark.md",
-    "docs/design/settings.md",
-    "docs/design/pageshell.md"
-  ],
   "live_docs": [
     "docs/DESIGN_SPEC.md",
     "docs/PIPELINE_CLI.md",
-    "docs/plans/ACTIVE.md",
-    "docs/plans/DESIGN-SYSTEM.md",
-    "docs/history/PLAN-LEDGER.md",
-    "docs/design/liquid-glass.md",
-    "docs/design/carbon.md",
     "docs/design/apple-dark.md",
-    "docs/design/settings.md",
-    "docs/design/pageshell.md"
+    "docs/design/board.md",
+    "docs/design/carbon.md",
+    "docs/design/charts.md",
+    "docs/design/liquid-glass.md",
+    "docs/design/motion.md",
+    "docs/design/pageshell.md",
+    "docs/design/settings.md"
   ],
   "stale_reference_tokens": [
     "docs/archive/",
@@ -41,7 +23,9 @@
     "scripts/diagnostics/"
   ],
   "forbidden_paths": [
-    "docs/archive"
+    "docs/archive",
+    "docs/plans",
+    "docs/history"
   ],
   "runtime_output_roots": ["site/data/"],
   "generated_clutter": {
