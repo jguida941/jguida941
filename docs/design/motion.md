@@ -5,15 +5,15 @@ Motion is DATA like colour: per-language duration/easing tokens with provenance,
 reddens (the same law as hex).
 
 ## §1 Doctrine sources
-1. IBM Carbon Motion — https://carbondesignsystem.com/elements/motion/overview/ — duration tokens
+1. IBM Carbon Motion; https://carbondesignsystem.com/elements/motion/overview/; duration tokens
    fast-01 70ms · fast-02 110ms · moderate-01 150ms · moderate-02 240ms · slow-01 400ms ·
    slow-02 700ms; easings: standard-productive cubic-bezier(0.2, 0, 0.38, 0.9),
    entrance-productive cubic-bezier(0, 0, 0.38, 0.9), exit-productive cubic-bezier(0.2, 0, 1, 0.9).
-2. Apple HIG Motion — https://developer.apple.com/design/human-interface-guidelines/motion —
+2. Apple HIG Motion; https://developer.apple.com/design/human-interface-guidelines/motion; 
    principles only (purposeful, brief, never blocking; honor Reduce Motion). Numeric values are
    NOT published; apple-dark durations below are **[derived]** from the platform-standard ~0.3s
    UIKit transition convention.
-3. WCAG 2.3.3 / prefers-reduced-motion — https://www.w3.org/WAI/WCAG21/Understanding/animation-from-interactions —
+3. WCAG 2.3.3 / prefers-reduced-motion; https://www.w3.org/WAI/WCAG21/Understanding/animation-from-interactions; 
    all motion must collapse under `prefers-reduced-motion: reduce` (the existing global kill in
    web_render stays the enforcement).
 
@@ -27,7 +27,7 @@ reddens (the same law as hex).
 | ease-enter | ease-out | cubic-bezier(0, 0, 0.38, 0.9) | ease-out |
 | ease-exit | ease-in | cubic-bezier(0.2, 0, 1, 0.9) | ease-in |
 
-Bounds law: every duration token sits in **[70ms, 700ms]** (the Carbon envelope — §1.1); page CSS
+Bounds law: every duration token sits in **[70ms, 700ms]** (the Carbon envelope, §1.1); page CSS
 may only reference tokens. The legacy pulse keyframe (2.4s ambient status dot) is a DECLARED
 exception pending its own clause or retirement (see §4).
 
