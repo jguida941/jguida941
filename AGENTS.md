@@ -1,49 +1,45 @@
-# AGENTS.md
+# Working on the profile
 
-## Private authoring materials
+This repository contains the public profile generator, its tests, and the generated
+README, SVG images and website. Current development assignments, private authoring
+instructions and original review evidence are maintained outside this public tree.
+Access to private development guidance requires authorization. Contributors with
+that authorization use the private development repository.
+Public runtime renderers, design profiles, contracts and tests remain usable
+without a private checkout. Do not publish private instructions, source, logs or
+credentials.
 
-This public product source intentionally excludes internal design-language authoring skills and their reference documents. An authorized agent uses the access-controlled private project handoff instead. Do not reconstruct private instructions from public history or reintroduce them into public commits. Public runtime renderers, design profiles, contracts, and tests remain usable without a private repository checkout.
+## Documentation and source ownership
 
-## Role protocol (operator-ratified, 2026-07-02)
+- [Design specification](docs/DESIGN_SPEC.md) defines product behavior and visual requirements.
+- [Design references](docs/design/) describe individual themes and components.
+- [Pipeline CLI](docs/PIPELINE_CLI.md) describes supported commands and data outputs.
+- [Layout registry](contracts/repo_layout.json) lists maintained document paths and code homes.
+- Source, tests and generated files describe the inspected revision, not future work.
 
-**Fable (Claude, main loop) owns the work**: reorientation, slice design (written to a scratch
-design doc with open forks BEFORE any code), all implementation, diff review, gates, commits,
-merges, pushes. Implementation follows the slice SOP below regardless of who types it.
+Keep each document focused on its reader's question. Replace obsolete guidance in
+its owner; use Git history for earlier versions. Do not add project plans, agent
+handoffs, review diaries or private development instructions to the public tree.
 
-**codex is the review authority only — never a builder**: three gate roles, each ending in a
-machine-checkable verdict line —
-- DESIGN gate before implementation (`DESIGN-VERDICT: APPROVE | REVISE` + numbered must-fixes),
-- CODE gate on the finished diff (`VERDICT: approve | revise`),
-- ADVERSARIAL gate attacking the proof surface (`ADVERSARIAL-VERDICT: ...`).
-Findings fold RED-first; merge to main only on approve. When codex is unavailable, slices may land
-on their branch with an independent Claude reviewer standing in, and every such diff is QUEUED
-(scratch review-queue) for a retroactive codex adversarial pass before the next push to main.
+## Changes and verification
 
-Claude subagents (Opus-tier) are limited to read-only fan-outs: audits, research extraction,
-independent review stand-ins. They never mutate the tree.
+Use an isolated branch. Name the relevant failing contract before a behavior or
+layout change with `python -m scripts.organization.bootstrap_red_ref "<task>" "<red_ref>"`.
+Keep the regression, valid controls, placement registry and relevant documentation
+with the change. Run the applicable tests and the required full suite; demonstrate
+that the regression detects the old behavior. Obtain independent design, code and
+adversarial review as required by the authorized development process before merging.
+A behavior-preserving documentation edit does not need an invented product defect.
+An author may publish a committed candidate for independent review in a fresh session.
+Record review against the exact revision; an authored branch is not approval or
+successful publication.
 
-## The slice SOP
+For visible changes, establish the requirement and test actual rendered behavior.
+Run Chrome-headless captures at 1280px and 390px DOM overflow checks for all affected
+pages, including shared-shell and token consumers. Retain real provenance sidecars
+with producer, command, Chrome version and viewport. Missing Chrome cannot qualify
+an affected visible layout. Use `scripts/quality/headless_receipts.py`.
 
-Admission (`python -m scripts.organization.bootstrap_red_ref "<task>" "<red_ref>"`) → RED observed
-failing for the right reason → new files homed in the 3 registries same slice → every literal
-doc-cited → implement → full suite green + mutation proof (a probe that flips nothing is vacuous)
-→ receipts (below) → review gates → commit; docs updated in the same commit.
-
-## The visible-surface law
-
-If it is visible on the site, it is governed by the full pipeline: observed surface → candidate
-law → doctrine grounding (or a DECLARED gap) → RED → DATA → RENDER → FACTS → fail-closed
-PREDICATE → RECEIPT → adversarial review. Token provenance alone is never design sufficiency.
-Screenshots are acceptance receipts inside the loop, not decoration after it.
-
-## Receipts (MF1 — binding on every visible-layout slice)
-
-Before review: Chrome-headless screenshots at 1280 width AND 390px DOM overflow probes for every
-affected page (any route a shared shell/token change reaches), with honest `.provenance.json`
-sidecars naming the real producer, command, Chrome version, viewport. Missing Chrome is a hard
-failure — never a placeholder artifact. Producer: `scripts/quality/headless_receipts.py`.
-
-## Layout registry
-
-`contracts/repo_layout.json` is the shape authority. Any new governed source, test, contract,
-site, or receipt subtree declares its home there in the same slice that creates it.
+Do not add or move governed files without updating their existing layout registry.
+Do not edit generated files to repair a metric or rendering defect; correct their
+producer and verify the resulting artifacts through the publication workflow.

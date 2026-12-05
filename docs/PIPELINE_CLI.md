@@ -1,106 +1,62 @@
-# Profile Pipeline CLI
+# Profile pipeline commands
 
-This project uses one CLI entry point for pipeline tasks:
+This reference describes the current public generator. It does not select development work or authorize publication.
 
-```bash
+Run commands from the repository using:
+
+```sh
 python scripts/profile_cli.py <command> [flags]
 ```
 
-## Main Commands
+Use the command's `--help` output for its current arguments.
 
-- `generate-profile --validate`
-  - Builds SVG assets, dashboard JSON, and README.
-  - Runs contract validation when `--validate` is set.
-  - Optional fixture mode: `--fixture tests/fixtures/sample_collected_data.json` (no live API calls).
+## Generation and publication
 
-- `check-metrics --path metrics.general.svg`
-  - Checks key values in the metrics SVG card.
-  - Treats repository count as required.
-  - Treats stargazer and release drift as warnings by default.
+| Command | Purpose |
+| --- | --- |
+| `build` | Attempt live generation of the README, SVG assets and snapshot. |
+| `generate-profile --validate` | Generate the profile and validate the resulting stored outputs. |
+| `generate-profile --fixture tests/fixtures/sample_collected_data.json --validate` | Generate from fixture data without live API collection. Use a disposable checkout; fixture outputs are not eligible for live publication. |
+| `validate` | Validate the stored profile artifacts. |
+| `publication-status --require-ready` | Evaluate readiness of the stored artifact set. Returns a nonzero exit code unless publication is permitted. |
 
-- `validate`
-  - Validates generated outputs and snapshot contract.
+A successful generation command does not necessarily mean the attempt wrote a publishable artifact set. Incomplete observations can hold publication while the previous valid outputs remain in place. Validation alone does not establish publication readiness. Use the stored publication decision for that purpose.
 
-- `doctor`
-  - Runs local environment checks.
-  - Writes `site/data/doctor_report.json`.
+`publication-status` does not collect new provider data. It evaluates the stored manifest, snapshot, artifact bytes and recorded quality. Its optional `--github-output` argument writes the publication decision fields for Actions.
 
-- `triage --workflow "Generate Metrics" --limit 20`
-  - Builds machine-friendly triage report with findings.
-  - Writes `site/data/triage_report.json`.
-  - Supports `--fail-on <severity>`.
+## Inspection and diagnostics
 
-- `triage-summary --input site/data/triage_report.json`
-  - Prints a deterministic, severity-ranked fix order.
-  - Supports `--min-severity` and `--limit`.
+| Command | Purpose and options |
+| --- | --- |
+| `check-metrics --path metrics.general.svg` | Inspect repository, stargazer and release values. Repository count is required unless `--allow-missing-repositories` is set. Optional minimum thresholds are `--stargazers-min` and `--releases-min`. The alias is `sanity-check-metrics`. |
+| `doctor` | Check the local environment. Options: `--output`, `--fail-on`. |
+| `audit-runs --workflow "Generate Metrics"` | Inspect recent GitHub Actions results. Options: `--limit`, `--branch`, `--failure-limit`. |
+| `triage --workflow "Generate Metrics" --limit 20` | Write structured findings. Options: `--branch`, `--output`, `--fail-on`. |
+| `triage-summary --input site/data/triage_report.json` | Print the prioritized findings. Options: `--min-severity`, `--limit`. |
+| `branch-protection --repo owner/repo --fail-on-missing` | Audit required status checks. Options: `--branch`, `--require`, `--no-strict`. |
 
-- `audit-runs --workflow "Generate Metrics"`
-  - Prints workflow run summary from GitHub Actions.
+The branch protection command is an audit unless `--apply` is specified. Applying changes modifies repository settings and requires authorization. Do not use that option as part of ordinary validation.
 
-- `branch-protection --repo owner/repo --apply --fail-on-missing`
-  - Audits required checks on a branch.
-  - Can apply missing required checks with `gh api`.
+## Workflow configuration and CI activity
 
-## CI/CD execution evidence (public profile repository only)
+Workflow configuration counts owned public and private repositories, excluding forks, with workflow files observed at their default branch HEAD. It does not count successful runs.
 
-The dashboard's **Workflow configuration** family counts owned public/private non-fork
-repositories with workflow files observed at default-branch HEAD. It does **not**
-describe successful executions. The independent **CI/CD Execution** section samples
-up to 12 recent GitHub Actions runs in the public `jguida941/jguida941` repository
-across branches, captured during canonical profile generation with `gh run list`.
+The dashboard and README display personal repository CI activity from the saved `ci_timeline` observation. The period is fourteen UTC calendar dates ending at the saved cutoff. Coverage and outcome qualifications are preserved, and organization observations are not mixed into this personal view. See the [design specification](DESIGN_SPEC.md) for metric meaning.
 
-`site/data/profile_snapshot.json.ci_execution` carries
-`profile-ci-execution/v1`: `repository`, `observed_at`, `sample_limit`,
-`status`, `observed_runs`, and `runs` (positive run ID, workflow name,
-conclusion-derived outcome, created UTC timestamp, event, and branch). Valid
-statuses are `available`, `partial`, `empty`, and `unavailable`. A failed
-query is unavailable, **never zero**; rejected provider rows make the sample
-partial. Unfinished runs are never counted as successes. No workflow job logs,
-credentials, private repository contents, or account-wide success percentages
-are included.
+The separate `ci_execution` observation retains a bounded sample of public profile workflow runs. It is not an account wide success rate. Unavailable observations are not zero. Run logs and credentials are not public outputs.
 
-The browser reads this evidence only from its already-qualified snapshot and
-constructs run links from numeric IDs under the known public repository.
-Provider text is rendered as text nodes. CI/CD status reuses the site's existing
-icon-and-label convention and grouped inset rows. The six newest observed runs
-are visible by default; a native disclosure reveals up to six more. Real Chrome
-screenshots and a true 390px DOM probe are the visible-surface acceptance evidence.
+## Triage report format
 
-## AI Ingestion Contract
+The default report is `site/data/triage_report.json`. Its schema name is `profile_triage_report` and its version is `1.0.0`.
 
-`site/data/triage_report.json` is the stable handoff for AI tools.
+Each finding carries `finding_id`, `severity`, `status`, `evidence`, `likely_cause`, `fix_hint` and `confidence`. Use these findings to prioritize investigation. Consult original observations before deciding what to repair.
 
-- `schema.name`: `profile_triage_report`
-- `schema.version`: `1.0.0`
-- `findings[]` fields:
-  - `finding_id`
-  - `severity`
-  - `status`
-  - `evidence`
-  - `likely_cause`
-  - `fix_hint`
-  - `confidence`
+## Diagnostics files
 
-Use this report as input for AI summaries and fix-priority recommendations instead of parsing raw workflow logs.
+Completed CLI commands write the latest diagnostics to `site/data/run_diagnostics.json` and append the same record to `site/data/run_diagnostics_history.jsonl`. Each record includes the command, exit code, token and cache modes, warnings, errors and additional command facts.
 
-## Diagnostics Files
+The default doctor report is `site/data/doctor_report.json`.
 
-Every CLI command writes diagnostics:
+## Data and outputs
 
-- latest: `site/data/run_diagnostics.json`
-- history: `site/data/run_diagnostics_history.jsonl`
-
-Each entry includes:
-
-- command
-- exit code
-- token mode
-- cache mode
-- warnings and errors
-
-## Source of Truth
-
-- Canonical data: `site/data/profile_snapshot.json`
-- Visual card only: `metrics.general.svg`
-
-CI should fail on snapshot contract errors, not third-party card drift.
+The collected GitHub observations and metric contracts determine reported values. The published `site/data/profile_snapshot.json` and `metrics.general.svg` are projections, not independent metric authorities. Correct the producer rather than editing generated outputs. Evaluate the complete stored artifact set before publication.

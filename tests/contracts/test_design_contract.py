@@ -1,6 +1,6 @@
 """Executable contracts for the repository's documented visual system.
 
-Each test maps a product-level invariant from ``docs/DESIGN_AUDIT.md`` and
+Each test maps a product-level invariant from the original design audit (retained in Git) and
 ``docs/DESIGN_SPEC.md`` to an observable renderer or profile-model result.
 The intended direction is Apple HIG restraint with Power BI information
 architecture, including the numeric thresholds documented in the specification.

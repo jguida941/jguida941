@@ -21,9 +21,9 @@ subject to these three laws.
    **SUPERSEDED** — it is retained ONLY for the genuine AI tells: rainbow per-metric hues, glowing/
    coloured big numbers, mixed/decorative icons, tiny text, dashboard soup. The glass material resolves
    from shared `MATERIAL_GLASS` / `ELEVATION` tokens whose NAMES are identical in both projections.
-   **Enforced today:** `tests/contracts/test_glass_preserved.py` (glass survives — 2 representative
-   cards, being extended to the full stack). **PLANNED / RED-pending (Phase-4 C, NOT yet enforced):** a
-   material-governance contract (glass token-driven — no ad-hoc blur/shadow/blob/hue-drift).
+   Check preservation and material behavior with the applicable design tests, including
+   `tests/contracts/test_glass_preserved.py`. These requirements do not establish test coverage
+   or visual acceptance by themselves.
 3. **Projection parity = README SVG ⟷ HTML are two renderings of ONE source-of-truth.** They MUST share
    card IDs, metric IDs + tiers, titles, the primary KPI, status semantics, card order, the layout grid,
    and the token NAMES (`CARD_WIDTH`, `GRID_COLUMNS`, `CARD_PADDING`, `SECTION_GAP`, `PANEL_RADIUS`,
@@ -31,8 +31,8 @@ subject to these three laws.
    platform requires it: the HTML projection may use CSS variables, `backdrop-filter`, a responsive grid,
    and hover/live interaction; the README projection must emulate the same material with static,
    GitHub-safe SVG primitives. Same semantic components + token-resolved visual outcome — NOT identical
-   implementation. **PLANNED / RED-pending (Phase-4 C, NOT yet enforced):** the cross-projection parity
-   contract (shared card IDs / metric tiers / order / token names across README SVG + HTML).
+   implementation. Verify card IDs, metric tiers, order and token parity against the
+   actual README SVG and HTML. A passing check establishes only the behavior it exercises.
 
 **README image-sizing policy:** every analytics card image uses ONE uniform policy — `width="100%"` —
 so the assembled README is a single aligned column (same width, same left/right edges). The historical
@@ -82,9 +82,8 @@ contracts in `tests/contracts/` (design/IA/A11y/SVG/projection/cross-projection)
 
 ## Activity overview card — operator reference, 2026-11-15
 
-The supplied activity-overview reference governs the website's header structure.
-Retain the existing analytics and theme owners; this is a layout correction, not a
-new theme or a new metric. The README and website headline both read the accepted
+The activity overview groups profile identity and the main metrics in one header.
+Its layout does not change the underlying analytics or theme definitions. The README and website headline both read the accepted
 `profile.contributions` fact and label it **Contributions** beside the calendar icon.
 The independently dated calendar and active-day facts keep their own meanings.
 
@@ -104,9 +103,8 @@ profile tokens; no new palette or theme-specific override is introduced.
 `contracts/page_manifest.json` declares the regions. `ActivityOverviewLayoutTests` and
 `GithubProfileHeadlineTests` inspect the emitted structure and labels. MF1 Chrome
 receipts and the all-theme desktop/mobile captures verify actual fit and appearance.
-Moving controls back into the card and removing the grouped footer are the retained
-negative mutations. This bounded change does not implement the queued presentation
-architecture or settings redesign.
+Moving controls back into the card or removing the grouped footer are negative
+controls for the layout requirement.
 
 **Single site navigation (operator correction, 2026-11-15):** Home, showcase,
 studio and settings each have one primary navigation band above their content.
@@ -364,7 +362,9 @@ repository count does. Keep the separate nonfork fact for metrics that require i
 Stargazers means received stars, not repositories the account has starred. Custom
 language, workflow and push aggregates retain their declared personal repository
 scope, including the profile repository; they do not claim a native GitHub total.
-The current CI panel remains a bounded sample of public-profile workflow runs.
+The separate `ci_execution` observation is a bounded sample of public-profile workflow runs.
+The displayed personal-repository CI timeline uses `ci_timeline` and follows the
+window, coverage and outcome rules in [CI-REPO-TIMELINE-02](#ci-repo-timeline-02-personal-two-week-ci-activity-2026-11-19).
 
 Only Currently Working On suppresses proven automatic profile artifact updates.
 Require the exact supported producer message, Actions bot committer, complete
@@ -411,11 +411,10 @@ summary picture opens the website's Project activity section.
 
 ### CI-REPO-TIMELINE-02: personal two-week CI activity (2026-11-19)
 
-The latest operator direction replaces the earlier dated weekly lanes with compact
-horizontal stacked bars. Website and README SVG share one personal-repository view
-of the saved `ci_timeline` carrier. The underlying collector retains its admitted
-personal and organization data; organization presentation is a separate future
-section. This change does not alter collection, privacy, other cards or themes.
+CI activity uses compact horizontal stacked bars. Website and README SVG share one
+personal-repository view of the saved `ci_timeline` observation. The collector retains
+its qualified personal and organization data; organization observations do not enter
+this personal view.
 
 The display covers fourteen UTC calendar dates, including the partial final date,
 ending at the saved carrier cutoff. Its start is the later of carrier start and

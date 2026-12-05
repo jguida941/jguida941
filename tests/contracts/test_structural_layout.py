@@ -266,5 +266,20 @@ class StructuralLayoutContract(unittest.TestCase):
         self.assertEqual({"x.py"}, _declared_homes({**enf, "placement_enforced": False}))
 
 
+class PublicDocumentationLayoutTests(unittest.TestCase):
+    def test_maintained_documents_match_registry(self):
+        declared = set(_LAYOUT["live_docs"])
+        actual = {path.relative_to(REPO_ROOT).as_posix()
+                  for path in (REPO_ROOT / "docs").rglob("*.md") if path.is_file()}
+        self.assertEqual(actual, declared,
+                         "Update the public documentation roster with its files")
+
+    def test_retired_public_document_paths_are_absent(self):
+        for relative in _LAYOUT["forbidden_paths"]:
+            with self.subTest(relative=relative):
+                path = REPO_ROOT / relative
+                self.assertFalse(path.exists() or path.is_symlink())
+
+
 if __name__ == "__main__":
     unittest.main()

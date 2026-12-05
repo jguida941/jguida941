@@ -1,8 +1,8 @@
 # Apple Dark — design doctrine (Apple HIG, cited)
 
 > Design-system profile `apple-dark` (`contracts/design_profiles/apple-dark.json`). apple-dark
-> ALREADY exists as `design_tokens.THEMES['apple-dark']` (the web theme), so the profile ALIASES
-> that theme (`derived_from: "theme:apple-dark"`) — no hand-typed duplicate (codex H1). Values below
+> uses `design_tokens.THEMES['apple-dark']` as its web theme. The profile references that
+> theme (`derived_from: "theme:apple-dark"`) rather than duplicating its values. Values below
 > carry their `developer.apple.com` URL; UIKit/empirical numbers are marked **[derived]**.
 
 ## Page chrome tokens
@@ -36,7 +36,7 @@ glass), FLAT (zero shadow), and it DIMS on press instead of illuminating.
 liquid-glass frosted), `state_mechanic` opacity-dim (vs glass-brightness), `elevation` none (vs a
 floating shadow), `focus_recipe` rounded-system-ring (vs capsule-halo) — **4 differing fingerprint
 axes** — it clears the ≥3 quorum by exactly 1 (the **TIGHTEST** pair in the set, since it shares
-`radius_px` + `anatomy` with liquid-glass; codex 1a-ii-B). vs carbon: radius, anatomy, mechanic,
+`radius_px` + `anatomy` with liquid-glass). Compared with Carbon: radius, anatomy, mechanic,
 focus, font all differ (5 axes).
 
 ## Chip / pill (component-chip)

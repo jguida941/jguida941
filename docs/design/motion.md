@@ -1,4 +1,4 @@
-# Motion — the governed animation system (P5-BOARD B-0)
+# Motion — the governed animation system
 
 Motion is DATA like colour: per-language duration/easing tokens with provenance, consumed as
 `var(--motion-*)`/`var(--ease-*)`; a hardcoded duration/easing in page CSS is off-token and
@@ -31,7 +31,7 @@ Bounds law: every duration token sits in **[70ms, 700ms]** (the Carbon envelope 
 may only reference tokens. The legacy pulse keyframe (2.4s ambient status dot) is a DECLARED
 exception pending its own clause or retirement (see §4).
 
-## §3 Emitted invariants (roster `motion` flips)
+## §3 Motion checks
 - `*-motion-tokens` (`motion_tokens_cited`): the emitted `--motion-*`/`--ease-*` values equal the
   language's declared THEME_IA motion block exactly (provenance), and durations sit in the §2 band.
 - `*-motion-tokenonly` (`motion_token_only`): zero hardcoded `\d+m?s` durations in governed page
@@ -39,5 +39,6 @@ exception pending its own clause or retirement (see §4).
 - Reduced-motion presence stays pinned by test_web_dashboard (existing).
 
 ## §4 Declared exceptions (each needs a clause or dies)
-- `.live .dot` pulse 2.4s (ambient liveness): exceeds the band; kept ONE release behind the
-  exception list, to be re-grounded or retired in B-1's gate.
+- The motion test retains a legacy 2.4s liveness-pulse exception. Apply it only to
+  that named animation; do not infer that the current page still renders it. Other
+  duration values must follow the token limits.
