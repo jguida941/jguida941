@@ -83,38 +83,43 @@ and (when frosted per tile) pushes material into the content layer. **The measur
 tell:** a per-metric element that *independently* carries chrome (border / border-radius /
 background). Apple grouped ⇒ only the container is chromed; anti-pattern ⇒ every metric is.
 
-## 6. Mapping to THIS repo (the real one)
+## 6. Grouped readouts in the dashboard
 
-The dashboard is **generated** by `scripts/pipeline/web_render.py::render_dashboard()` into the
-committed `site/index.html` (drift-guarded by `tests/contracts/test_web_dashboard.py`). The CSS is
-emitted by `_component_css`. The current readout clusters use `.tiles` (grid) of `.tile` cards;
-`.tile` independently carries `background` + `border` + `border-radius` (`web_render.py` ~lines
-101–104) — the chrome that makes each metric its own box.
+The [dashboard generator](../../scripts/pipeline/web_render.py) produces
+`site/index.html`. Grouped metric readouts use a single `.mgroup` container
+with `.mrow` children. The container owns the background, border and radius;
+adjacent rows are separated by a hairline. Each row places its label and value
+inline without independent chrome.
 
-| Doctrine concept | Real artifact |
-|---|---|
-| KPI readout (6 scalar metrics) | the scorecard `.tiles` → `.tile` × 6 |
-| Raw-Data Snapshot readout | the snapshot `.tiles` → `.tile` × N |
-| Per-metric chrome (the tell) | `.tile { background; border:1px; border-radius }` |
-| Target | one chromed `.mgroup` container of bare hairline-divided `.mrow` Value-1 rows |
+| Design responsibility | Implementation |
+| --- | --- |
+| Engineering metric readout | `.mgroup` with label/value `.mrow` children |
+| Snapshot readout | `#snap-tiles.mgroup`, populated with `.mrow` children |
+| Group chrome | `.mgroup` |
+| Row separation | `.mrow + .mrow` |
 
-The CI-coverage **ring** and the **hero** are single charts/headers (HIG charting-data) and are
-**out of scope** — the grouped-readout rule applies only to clusters of ≥3 sibling scalar metrics.
+The grouped-readout rule applies to clusters of three or more sibling scalar
+metrics, regardless of the number of columns. The CI-coverage ring and hero are
+individual charts or headers, not clusters of scalar metric cards. They remain
+outside this rule.
 
-## 7. The deterministic gate (browserless) vs the judgment (visual receipt)
+## 7. Structural checks and visual acceptance
 
-Structural tests and browser evidence answer different questions. The structural
-check is `test_design_character.test_metric_readout_is_grouped_not_giant_boxes`:
-- **DETERMINISTIC (red-now/green-after):** the STRUCTURAL composition —
-  per-metric rows carry **no** independent border/border-radius/background; the cluster is ONE
-  chromed `.mgroup` container; adjacent rows are divided by a 1px hairline; rows are inline
-  label+value (Value-1). This applies regardless of the number of columns (a two-column grid of bordered
-  tiles fails; a short bordered box with unused space fails) and cannot be satisfied by
-  padding tricks (re-adding per-row chrome re-fires RED — the mutation proof).
-- **JUDGMENT (review anchor + before/after headless screenshot receipt, never a fake RED):** the
-  geometric ink-fill / "reads dense like Settings/Health, not a template." Rendered line-box
-  heights need a real layout engine, so that residue is proven by the visual receipt, not asserted
-  as a deterministic number we cannot compute in the suite.
+The retained
+[`test_metric_readout_is_grouped_not_giant_boxes`](../../tests/contracts/test_design_character.py)
+checks the generated HTML and CSS: a rounded group container, inline grid or
+flex rows with no independent border, radius or background, and hairline
+separation. Reintroducing per-row chrome must fail the check. Neither a
+two-column grid of separately chromed cards nor a smaller chromed box satisfies
+the rule.
+
+Structural checks do not establish actual visual fit. For affected visible
+layouts, use the existing
+[Chrome-headless receipt producer](../../scripts/quality/headless_receipts.py)
+and the viewport and provenance requirements in the
+[design specification](../DESIGN_SPEC.md). Inspect actual rendered ink,
+content density, spacing and overflow. A passing structural check or a
+historical screenshot is not a substitute for current visual evidence.
 
 ## Chip / pill (component-chip)
 

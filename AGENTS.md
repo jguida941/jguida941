@@ -28,7 +28,10 @@ Keep the regression, valid controls, placement registry and relevant documentati
 with the change. Run the applicable tests and the required full suite; demonstrate
 that the regression detects the old behavior. Obtain independent design, code and
 adversarial review as required by the authorized development process before merging.
-An authored branch is a candidate, not evidence of approval or successful publication.
+A behavior-preserving documentation edit does not need an invented product defect.
+An author may publish a committed candidate for independent review in a fresh session.
+Record review against the exact revision; an authored branch is not approval or
+successful publication.
 
 For visible changes, establish the requirement and test actual rendered behavior.
 Run Chrome-headless captures at 1280px and 390px DOM overflow checks for all affected

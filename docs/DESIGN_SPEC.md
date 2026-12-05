@@ -362,8 +362,9 @@ repository count does. Keep the separate nonfork fact for metrics that require i
 Stargazers means received stars, not repositories the account has starred. Custom
 language, workflow and push aggregates retain their declared personal repository
 scope, including the profile repository; they do not claim a native GitHub total.
-The CI activity panel uses the qualified personal-repository timeline described below.
-The separate public-profile run sample is not the authority for that panel.
+The separate `ci_execution` observation is a bounded sample of public-profile workflow runs.
+The displayed personal-repository CI timeline uses `ci_timeline` and follows the
+window, coverage and outcome rules in [CI-REPO-TIMELINE-02](#ci-repo-timeline-02-personal-two-week-ci-activity-2026-11-19).
 
 Only Currently Working On suppresses proven automatic profile artifact updates.
 Require the exact supported producer message, Actions bot committer, complete
