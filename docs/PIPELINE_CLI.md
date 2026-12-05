@@ -1,100 +1,62 @@
-# Profile Pipeline CLI
+# Profile pipeline commands
 
-This project uses one CLI entry point for pipeline tasks:
+This reference describes the current public generator. It does not select development work or authorize publication.
 
-```bash
+Run commands from the repository using:
+
+```sh
 python scripts/profile_cli.py <command> [flags]
 ```
 
-## Main Commands
+Use the command's `--help` output for its current arguments.
 
-- `build` — generates the README, SVG assets and dashboard snapshot.
+## Generation and publication
 
-- `publication-status --require-ready` — checks whether the stored artifact set is ready to publish. Exits non-zero if it is not ready.
+| Command | Purpose |
+| --- | --- |
+| `build` | Attempt live generation of the README, SVG assets and snapshot. |
+| `generate-profile --validate` | Generate the profile and validate the resulting stored outputs. |
+| `generate-profile --fixture tests/fixtures/sample_collected_data.json --validate` | Generate from fixture data without live API collection. Use a disposable checkout; fixture outputs are not eligible for live publication. |
+| `validate` | Validate the stored profile artifacts. |
+| `publication-status --require-ready` | Evaluate readiness of the stored artifact set. Returns a nonzero exit code unless publication is permitted. |
 
-- `generate-profile --validate`
-  - Builds SVG assets, dashboard JSON, and README.
-  - Runs contract validation when `--validate` is set.
-  - Optional fixture mode: `--fixture tests/fixtures/sample_collected_data.json` (no live API calls).
+A successful generation command does not necessarily mean the attempt wrote a publishable artifact set. Incomplete observations can hold publication while the previous valid outputs remain in place. Validation alone does not establish publication readiness. Use the stored publication decision for that purpose.
 
-- `check-metrics --path metrics.general.svg`
-  - Checks key values in the metrics SVG card.
-  - Treats repository count as required.
-  - Treats stargazer and release drift as warnings by default.
+`publication-status` does not collect new provider data. It evaluates the stored manifest, snapshot, artifact bytes and recorded quality. Its optional `--github-output` argument writes the publication decision fields for Actions.
 
-- `validate`
-  - Validates generated outputs and snapshot contract.
+## Inspection and diagnostics
 
-- `doctor`
-  - Runs local environment checks.
-  - Writes `site/data/doctor_report.json`.
+| Command | Purpose and options |
+| --- | --- |
+| `check-metrics --path metrics.general.svg` | Inspect repository, stargazer and release values. Repository count is required unless `--allow-missing-repositories` is set. Optional minimum thresholds are `--stargazers-min` and `--releases-min`. The alias is `sanity-check-metrics`. |
+| `doctor` | Check the local environment. Options: `--output`, `--fail-on`. |
+| `audit-runs --workflow "Generate Metrics"` | Inspect recent GitHub Actions results. Options: `--limit`, `--branch`, `--failure-limit`. |
+| `triage --workflow "Generate Metrics" --limit 20` | Write structured findings. Options: `--branch`, `--output`, `--fail-on`. |
+| `triage-summary --input site/data/triage_report.json` | Print the prioritized findings. Options: `--min-severity`, `--limit`. |
+| `branch-protection --repo owner/repo --fail-on-missing` | Audit required status checks. Options: `--branch`, `--require`, `--no-strict`. |
 
-- `triage --workflow "Generate Metrics" --limit 20`
-  - Builds machine-friendly triage report with findings.
-  - Writes `site/data/triage_report.json`.
-  - Supports `--fail-on <severity>`.
-
-- `triage-summary --input site/data/triage_report.json`
-  - Prints a deterministic, severity-ranked fix order.
-  - Supports `--min-severity` and `--limit`.
-
-- `audit-runs --workflow "Generate Metrics"`
-  - Prints workflow run summary from GitHub Actions.
-
-- `branch-protection --repo owner/repo --apply --fail-on-missing`
-  - Audits required checks on a branch.
-  - Can apply missing required checks with `gh api`.
+The branch protection command is an audit unless `--apply` is specified. Applying changes modifies repository settings and requires authorization. Do not use that option as part of ordinary validation.
 
 ## Workflow configuration and CI activity
 
-Workflow configuration counts owned public and private non-fork repositories with
-workflow files observed at default-branch HEAD. It does not count successful runs.
-The dashboard and README project personal repository CI activity from the saved
-`ci_timeline` observation. They show fourteen UTC calendar dates ending at the
-saved cutoff, with coverage and outcome qualifications. Organization observations
-are not mixed into that personal view. See the [design specification](DESIGN_SPEC.md)
-for the metric scopes and display rules.
+Workflow configuration counts owned public and private repositories, excluding forks, with workflow files observed at their default branch HEAD. It does not count successful runs.
 
-The separate `ci_execution` field retains a bounded sample of public profile
-workflow runs. Do not use that sample as an account-wide success rate or treat
-unavailable observations as zero. Run logs and credentials are not public outputs.
+The dashboard and README display personal repository CI activity from the saved `ci_timeline` observation. The period is fourteen UTC calendar dates ending at the saved cutoff. Coverage and outcome qualifications are preserved, and organization observations are not mixed into this personal view. See the [design specification](DESIGN_SPEC.md) for metric meaning.
+
+The separate `ci_execution` observation retains a bounded sample of public profile workflow runs. It is not an account wide success rate. Unavailable observations are not zero. Run logs and credentials are not public outputs.
 
 ## Triage report format
 
-`site/data/triage_report.json` contains structured diagnostic findings.
+The default report is `site/data/triage_report.json`. Its schema name is `profile_triage_report` and its version is `1.0.0`.
 
-- `schema.name`: `profile_triage_report`
-- `schema.version`: `1.0.0`
-- `findings[]` fields:
-  - `finding_id`
-  - `severity`
-  - `status`
-  - `evidence`
-  - `likely_cause`
-  - `fix_hint`
-  - `confidence`
+Each finding carries `finding_id`, `severity`, `status`, `evidence`, `likely_cause`, `fix_hint` and `confidence`. Use these findings to prioritize investigation. Consult original observations before deciding what to repair.
 
-Use this report to summarize and prioritize findings. Consult the original source
-and execution evidence before deciding on a repair.
+## Diagnostics files
 
-## Diagnostics Files
+Completed CLI commands write the latest diagnostics to `site/data/run_diagnostics.json` and append the same record to `site/data/run_diagnostics_history.jsonl`. Each record includes the command, exit code, token and cache modes, warnings, errors and additional command facts.
 
-Every CLI command writes diagnostics:
-
-- latest: `site/data/run_diagnostics.json`
-- history: `site/data/run_diagnostics_history.jsonl`
-
-Each entry includes:
-
-- command
-- exit code
-- token mode
-- cache mode
-- warnings and errors
+The default doctor report is `site/data/doctor_report.json`.
 
 ## Data and outputs
 
-The collected GitHub observations and metric contracts determine reported values.
-`site/data/profile_snapshot.json` is the published snapshot, and
-`metrics.general.svg` is a generated presentation of those values. Neither output
-is an independent metric authority. Validate the artifact set before publication.
+The collected GitHub observations and metric contracts determine reported values. The published `site/data/profile_snapshot.json` and `metrics.general.svg` are projections, not independent metric authorities. Correct the producer rather than editing generated outputs. Evaluate the complete stored artifact set before publication.

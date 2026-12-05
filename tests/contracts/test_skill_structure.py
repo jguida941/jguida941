@@ -26,7 +26,8 @@ class PublicAuthoringBoundaryTests(unittest.TestCase):
 
     def test_public_agent_documentation_requires_private_authorization(self):
         content = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
-        self.assertIn("access-controlled private project handoff", content)
+        self.assertIn("Access to private development guidance requires authorization.", content)
+        self.assertIn("private development repository", content)
         self.assertIn("Public runtime renderers", content)
 
 

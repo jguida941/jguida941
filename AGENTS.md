@@ -3,7 +3,8 @@
 This repository contains the public profile generator, its tests, and the generated
 README, SVG images and website. Current development assignments, private authoring
 instructions and original review evidence are maintained outside this public tree.
-Authorized contributors use the access-controlled private project handoff.
+Access to private development guidance requires authorization. Contributors with
+that authorization use the private development repository.
 Public runtime renderers, design profiles, contracts and tests remain usable
 without a private checkout. Do not publish private instructions, source, logs or
 credentials.
