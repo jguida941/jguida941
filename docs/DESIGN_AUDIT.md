@@ -1,4 +1,6 @@
-# DESIGN_AUDIT.md
+# Historical design audit
+
+> This audit records observations made before the design-system refactor. Its findings, missing components, test status and line numbers describe that earlier state, not today's code. Use [DESIGN_SPEC.md](DESIGN_SPEC.md) and the current executable contracts for product requirements. The [original audit](https://github.com/jguida941/jguida941/blob/27f6840c6a8e6d0a3fdfdb325a7336c082bb732e/docs/DESIGN_AUDIT.md) is preserved in Git.
 
 Audit ahead of the design-system refactor: from ad-hoc per-card styling to a shared
 **design-token + reusable-component** system (Apple HIG restraint × Power BI information

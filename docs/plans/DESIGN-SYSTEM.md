@@ -1,9 +1,10 @@
-# Design-language system — the self-demonstrating architecture (plan)
+# Historical design-system proposal
+
+> Historical design proposal, not a current implementation plan or evidence of what has shipped. For current product requirements, use [DESIGN_SPEC.md](../DESIGN_SPEC.md), the design profiles and executable contracts. For development routing, see [Development status](ACTIVE.md). The [previous text](https://github.com/jguida941/jguida941/blob/27f6840c6a8e6d0a3fdfdb325a7336c082bb732e/docs/plans/DESIGN-SYSTEM.md) is retained in Git.
 
 > Durable plan for the design-language system (separate from the frozen GitHub-data scorecard).
 > Grounded in how **repo-surface-scout** + **semantic-tdd** organize a full codebase and build
-> RED-contract-first (study + design + codex workflow `w17p9c4rv`). `docs/plans/ACTIVE.md` carries
-> live STATUS + points here; finished slices fold into `docs/history/PLAN-LEDGER.md`.
+> RED-contract-first (study + design + codex workflow `w17p9c4rv`). The phase and status descriptions below refer to the original proposal, not current work.
 >
 > **The proof IS the product.** The showcase a visitor opens *is* the conformance run rendered; the
 > settings page is the governance working in their hands. Honest claims only — "satisfies the

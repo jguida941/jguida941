@@ -1,7 +1,6 @@
-# PLAN LEDGER — finished work (folded out of the active plan)
+# Historical development milestones
 
-The live plan is `docs/plans/ACTIVE.md`. This ledger keeps finished phases/slices durable
-without cluttering the active routing. Newest last.
+These dated milestone notes describe earlier work, not current status or test results. Current development routing is described in [Development status](../plans/ACTIVE.md).
 
 ## Phase 1–3 — pipeline + honest metrics + canonical packages (DONE / LIVE)
 - Fixed the frozen automation; honest GitHub-API metrics; private-repo handling (name + metadata,
@@ -27,8 +26,8 @@ without cluttering the active routing. Newest last.
 - **C4** web status chips by shape + label, not hue alone (`DESIGN_SPEC 3.6`); fixed a `safeUrl` regex
   regression. ~142 contracts green.
 
-## Phase 5 — Organization-as-invariant + governed multi-theme design system (IN PROGRESS)
+## Phase 5 — Organization-as-invariant + governed multi-theme design system (historical checkpoint)
 - **P5-0 slice 1 (commit `b51fbf8`, LIVE)** — the org meta-gate keystone: `contracts/repo_layout.json`
   (canonical target-shape as portable zero-literal DATA) + `tests/contracts/test_structural_layout.py`
   (closed-cover RED, mutation-proven — an undeclared/misplaced file reddens). 150 tests green.
-- (remaining P5-0 + P5-1…P5-6 tracked in `docs/plans/ACTIVE.md`.)
+- Remaining work was recorded in the original plan; its historical assignments are not current selections.
