@@ -34,6 +34,7 @@ PROFILE_PRODUCT_TEST_MODULES = (
     "tests.github.test_token_fallback",
     "tests.pipeline.test_compute_metrics_accuracy",
     "tests.pipeline.test_profile_pipeline_fixture",
+    "tests.pipeline.test_streak_open_day",
     "tests.contracts.test_data_semantics",
     "tests.contracts.test_public_data_privacy",
     "tests.contracts.test_design_contract",
