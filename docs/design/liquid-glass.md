@@ -1,4 +1,4 @@
-# Liquid Glass — design doctrine (Apple HIG, cited)
+# Liquid Glass: design doctrine (Apple HIG, cited)
 
 > Default design language for the Builder Scorecard dashboard: **Apple frosted glass
 > (Liquid Glass) + Tokyo Night palette**. IA is `scripts/core/config.py` /
@@ -6,18 +6,18 @@
 > govern how a *multi-metric readout* (the Builder Scorecard KPI cluster and the Raw-Data
 > Snapshot cluster) is composed. Quotes/typography carry the `developer.apple.com` URL they
 > came from. Numeric geometry that is a **UIKit/empirical convention** (not published as a
-> literal at the cited URL) is marked **[derived]** — those drive thresholds, not HIG literals.
+> literal at the cited URL) is marked **[derived]**: those drive thresholds, not HIG literals.
 
 ## 0. The gap this closes
 
 Our design invariants measured **tokens** (`panel_pad >= 24` ⇒ "airy"). A single number floating
-in a tall rounded card *passes* the padding token while being ~70% dead space — the AI tell the
+in a tall rounded card *passes* the padding token while being ~70% dead space; the AI tell the
 owner flagged ("huge blocks around stuff … Apple designers and pros don't do this"). Tokens can't
 catch it: the failure is a **pattern** failure (content-to-chrome + grouped composition), not
 padding magnitude. This doc grounds a **pattern invariant** (`test_design_character.
 test_metric_readout_is_grouped_not_giant_boxes`).
 
-## 1. Grouped-list anatomy — the canonical Apple many-metrics readout
+## 1. Grouped-list anatomy: the canonical Apple many-metrics readout
 
 Apple presents N small metrics as **ONE rounded inset-grouped container of N compact rows**, not
 one card per number (Settings, Battery, Health "Show All Data"). The row is the UIKit **"Value 1"**
@@ -28,14 +28,14 @@ cell: a leading label + a right-aligned trailing value on one line.
 | Group related items into one area via separator lines / background shapes | "Group related items… use negative space, background shapes, colors, materials, or separator lines to show when elements are related and to separate information into distinct areas." | https://developer.apple.com/design/human-interface-guidelines/layout |
 | Grouped style separates groups with headers/footers/space | "the grouped style uses headers, footers, and additional space to separate groups of data" | https://developer.apple.com/design/human-interface-guidelines/lists-and-tables |
 | Row = "Value 1" cell (label + trailing value, lighter font, one line) | UIKit "Value 1": left-aligned title + right-aligned subtitle in a lighter font on the same line | https://developer.apple.com/design/human-interface-guidelines/lists-and-tables |
-| Inset-grouped = single rounded container around the rows | `.insetGrouped` — "inset with rounded corners", continuous background around the rows | https://developer.apple.com/documentation/uikit/uitableviewstyle/uitableviewstyleinsetgrouped |
+| Inset-grouped = single rounded container around the rows | `.insetGrouped`, "inset with rounded corners", continuous background around the rows | https://developer.apple.com/documentation/uikit/uitableviewstyle/uitableviewstyleinsetgrouped |
 | Standard single-line row height | **44pt** **[derived: this URL publishes 44pt as the comfortable touch target, used here as the row height]** | https://developer.apple.com/design/human-interface-guidelines/layout |
 | Two-line (label + caption) row | **~60pt [derived]** | https://developer.apple.com/design/human-interface-guidelines/lists-and-tables |
 | Row content inset (leading/trailing) | **16pt** iPhone / 20pt iPad (8pt grid) | https://developer.apple.com/design/human-interface-guidelines/layout |
 | Separator | **1pt hairline**, leading inset **16pt** | https://developer.apple.com/documentation/uikit/uitableview/separatorinset |
 | Container corner radius | **~10pt [derived: Settings.app/`.insetGrouped`]** | https://developer.apple.com/documentation/uikit/uitableviewstyle/uitableviewstyleinsetgrouped |
 
-**Rule:** the whole block shares **ONE** background/border/radius — the *container*. The rows inside
+**Rule:** the whole block shares **ONE** background/border/radius; the *container*. The rows inside
 carry none; they are divided by **hairlines, not gaps between cards**. Ten metrics = one surface of
 ten rows, not ten cards.
 
@@ -49,7 +49,7 @@ Density is the **ratio of inked content to surface area**, not padding magnitude
 | Content fills the screen/window | "Extend content to fill the screen or window…" | https://developer.apple.com/design/human-interface-guidelines/layout |
 | Make the data the focus | summary → detail; make the data the focus | https://developer.apple.com/design/human-interface-guidelines/charting-data |
 
-The 16–20pt margins and ~32pt **[derived]** section gaps frame a **dense** block — breathing room
+The 16–20pt margins and ~32pt **[derived]** section gaps frame a **dense** block; breathing room
 lives AROUND/BETWEEN groups, never as padding wrapped around a single floating number. Target ink
 ratio **≥ ~0.30 [derived proxy]**.
 
@@ -67,7 +67,7 @@ ratio **≥ ~0.30 [derived proxy]**.
 A Semibold value next to a secondary-color label + a 1pt hairline does ALL the separating work the
 AI layout wrongly delegates to a bordered box.
 
-## 4. Materials — Liquid Glass is the floating layer, used sparingly
+## 4. Materials: Liquid Glass is the floating layer, used sparingly
 
 | Rule | Quote | Source |
 |---|---|---|
@@ -129,35 +129,35 @@ small **frosted capsule pill**. Chip px are **[derived]** (Apple publishes no ch
 
 | Property | Value | Source |
 |---|---|---|
-| Radius | **capsule** (radius = ½ height) — rendered 999px | https://developer.apple.com/videos/play/wwdc2025/219/ |
+| Radius | **capsule** (radius = ½ height), rendered 999px | https://developer.apple.com/videos/play/wwdc2025/219/ |
 | Material | **Liquid Glass** frosted; blur/saturate single-sourced from `design_tokens.material('liquid-glass')`, adapts luminosity | https://developer.apple.com/design/human-interface-guidelines/materials |
 | Anatomy | **centered label**, optional leading SF Symbol; **no trailing dismiss ×** (that belongs to search tokens only) | https://developer.apple.com/design/human-interface-guidelines/components/layout-and-organization/labels/ |
 | Type | **SF, sentence case** (Footnote 13pt / Caption 12pt), never ALL-CAPS | https://developer.apple.com/design/human-interface-guidelines/typography |
-| State mechanic | **glass-brightness** (illuminate-from-within) press — brightness UP, NOT opacity-dim | https://developer.apple.com/videos/play/wwdc2025/219/ |
+| State mechanic | **glass-brightness** (illuminate-from-within) press, brightness UP, NOT opacity-dim | https://developer.apple.com/videos/play/wwdc2025/219/ |
 | Focus | **capsule halo** (accent ring hugging the pill) **[derived]** | https://developer.apple.com/design/human-interface-guidelines/accessibility |
 
-**Distinctness:** vs carbon — radius (capsule vs 16px token), material (glass vs flat), anatomy
+**Distinctness:** vs carbon; radius (capsule vs 16px token), material (glass vs flat), anatomy
 (centered vs dismissible ×), state (brightness vs token-swap), focus (halo vs outline). vs
-apple-dark (near-sibling) — the SAME honest wall as the button: **material** (frosted-glass vs
+apple-dark (near-sibling); the SAME honest wall as the button: **material** (frosted-glass vs
 opaque-fill, the load-bearing doc axis) + state (glass-brightness vs opacity-dim) + focus
 (capsule-halo vs rounded ring) + elevation (floating vs none) = 4 fingerprint axes.
 
 ## Card / grouped metrics (component-card)
 
-The Apple **inset grouped list** (UIKit `insetGrouped`; Settings/Health) — related metrics share
+The Apple **inset grouped list** (UIKit `insetGrouped`; Settings/Health); related metrics share
 ONE rounded frosted container as hairline-divided rows, NOT one box per number.
 
 | Property | Value | Source |
 |---|---|---|
-| Composition | **ONE container, chrome-less rows** — LITERAL: `insetGrouped` = *"grouped sections are inset with rounded corners"*; rows are the section's *content* (`UIListContentConfiguration`) | https://developer.apple.com/documentation/uikit/uitableview/style-swift.enum/insetgrouped · https://developer.apple.com/design/human-interface-guidelines/lists-and-tables |
+| Composition | **ONE container, chrome-less rows**: LITERAL: `insetGrouped` = *"grouped sections are inset with rounded corners"*; rows are the section's *content* (`UIListContentConfiguration`) | https://developer.apple.com/documentation/uikit/uitableview/style-swift.enum/insetgrouped · https://developer.apple.com/design/human-interface-guidelines/lists-and-tables |
 | Row anatomy | LITERAL: leading label *"followed by"* a trailing accessory/detail on one line | https://developer.apple.com/design/human-interface-guidelines/lists-and-tables |
 | Container | rounded + inset (literal); radius ~10–14px **[derived]** | https://developer.apple.com/documentation/uikit/uitableview/style-swift.enum/insetgrouped |
 | Divider | *"separator lines"* between rows (literal); ~1px, inset **[derived]** | https://developer.apple.com/design/human-interface-guidelines/layout |
 | Material | Liquid Glass frosted (single-sourced blur/saturate) | https://developer.apple.com/design/human-interface-guidelines/materials |
-| Hierarchy | from TYPE — `label` / `secondaryLabel` vibrancy levels carry emphasis, not per-stat boxes (literal) | https://developer.apple.com/design/human-interface-guidelines/materials |
+| Hierarchy | from TYPE, `label` / `secondaryLabel` vibrancy levels carry emphasis, not per-stat boxes (literal) | https://developer.apple.com/design/human-interface-guidelines/materials |
 
 **Deterministic invariants:** single container (chrome-less rows), ≥2 rows, 1px divider, horizontal
 row axis, `material_glass`, radius 14. **Anti-pattern (the AI tell):** one full-width card per stat,
-or a grid of chromed tiles — both fail `card_single_container` / `card_multi_row`. **"Content fills
+or a grid of chromed tiles; both fail `card_single_container` / `card_multi_row`. **"Content fills
 the card"** is JUDGMENT (ink-to-chrome is an emergent layout property) → `candidate` + visual
 receipt, never a static fake-green (the exact string-green trap to avoid).

@@ -1,13 +1,13 @@
-# DESIGN_SPEC.md — Developer-Analytics Product
+# DESIGN_SPEC.md: Developer-Analytics Product
 
 **Thesis:** "Power BI information architecture + Apple restraint, on a deliberate frosted-glass
 surface." One analytics *contract* (metrics, tiers, status semantics), two *projections*: (1) static
 GitHub README SVG cards, (2) a GitHub Pages web dashboard.
 
-## DOCTRINE (binding — three separated laws; supersedes contradictory guidance below)
+## DOCTRINE (binding: three separated laws; supersedes contradictory guidance below)
 
 **The doctrine is `PowerBI_IA + Apple_LiquidGlass + shared projection contract`.** Glass is NOT an
-anti-pattern in this system — *uncontrolled* glass is. The per-element guidance further down is read
+anti-pattern in this system; *uncontrolled* glass is. The per-element guidance further down is read
 subject to these three laws.
 
 1. **Information architecture = Power BI.** One focal metric (largest, top-left), secondary metrics
@@ -15,10 +15,10 @@ subject to these three laws.
    goal; tables/rows when exact comparison matters), section order, and status = icon + label (never
    colour alone). Enforced by the hierarchy / tile / IA contracts.
 2. **Material = Apple Liquid Glass, GOVERNED (required, not banned).** Glass panels with depth,
-   translucency, rim highlight, and refraction-like backdrop are REQUIRED — but **token-driven**: no
+   translucency, rim highlight, and refraction-like backdrop are REQUIRED; but **token-driven**: no
    ad-hoc blur values, no ad-hoc shadows, no random per-card blobs, no per-card hue drift, and never a
    glass layer that drops text below the contrast floor. The Part 4 "glass/neon → flat surface" line is
-   **SUPERSEDED** — it is retained ONLY for the genuine AI tells: rainbow per-metric hues, glowing/
+   **SUPERSEDED**: it is retained ONLY for the genuine AI tells: rainbow per-metric hues, glowing/
    coloured big numbers, mixed/decorative icons, tiny text, dashboard soup. The glass material resolves
    from shared `MATERIAL_GLASS` / `ELEVATION` tokens whose NAMES are identical in both projections.
    Check preservation and material behavior with the applicable design tests, including
@@ -30,11 +30,11 @@ subject to these three laws.
    `TILE_RADIUS`, `TYPE_SCALE`, `MATERIAL_GLASS`, `ELEVATION`, `STATUS`). They differ ONLY where the
    platform requires it: the HTML projection may use CSS variables, `backdrop-filter`, a responsive grid,
    and hover/live interaction; the README projection must emulate the same material with static,
-   GitHub-safe SVG primitives. Same semantic components + token-resolved visual outcome — NOT identical
+   GitHub-safe SVG primitives. Same semantic components + token-resolved visual outcome; NOT identical
    implementation. Verify card IDs, metric tiers, order and token parity against the
    actual README SVG and HTML. A passing check establishes only the behavior it exercises.
 
-**README image-sizing policy:** every analytics card image uses ONE uniform policy — `width="100%"` —
+**README image-sizing policy:** every analytics card image uses ONE uniform policy; `width="100%"`; 
 so the assembled README is a single aligned column (same width, same left/right edges). The historical
 mixed policy (only hero + streak had `width="100%"`) was the visible offset; it is banned. Canonical
 intrinsic SVG width = `SVG_WIDTH` (840), `viewBox="0 0 840 H"`. Enforced by
@@ -70,7 +70,7 @@ the overflow), `WRONG-FOOTER-DEAD-BAND` (grid bottom 227 to footer ink near 296)
 
 **Authority boundary:** DESIGN_SPEC = intended law; `config.py`/`design_tokens`/components =
 implementation; `templates/README.md.tpl` + generated `README.md` + the web generator = projection code;
-the **live GitHub README / HTML render is the rendered receipt** — the truth. Tests are an admissibility
+the **live GitHub README / HTML render is the rendered receipt**: the truth. Tests are an admissibility
 gate: they prove the projection is *admissible*, not that it *looks right*. The live render is the final
 arbiter, and no card may be dropped from a contract to make the suite green (un-converted cards stay an
 explicit, plan-tagged expected-fail with a receipt).
@@ -80,7 +80,7 @@ contracts in `tests/contracts/` (design/IA/A11y/SVG/projection/cross-projection)
 
 ---
 
-## Activity overview card — operator reference, 2026-11-15
+## Activity overview card: operator reference, 2026-11-15
 
 The activity overview groups profile identity and the main metrics in one header.
 Its layout does not change the underlying analytics or theme definitions. The README and website headline both read the accepted
@@ -117,7 +117,7 @@ caller supplies them, and emits no empty breadcrumb container otherwise.
 peer-link row, and retains the genuine-breadcrumb control. All four routes keep
 MF1 desktop/mobile browser receipts. This does not redesign settings behavior.
 
-## Part 0 — Design tokens (single source of truth)
+## Part 0: Design tokens (single source of truth)
 
 Both projections MUST draw every value from these tokens (operationalizes Power BI "report theme =
 centralized style" + Apple "hierarchy via size/weight/whitespace"). No ad-hoc hex, no off-scale sizes.
@@ -137,7 +137,7 @@ centralized style" + Apple "hierarchy via size/weight/whitespace"). No ad-hoc he
 Floors derive from GitHub's 16px Markdown base + the ~880px no-downscale column (Part 2): 12px is the
 legibility floor, 14px for primary text.
 
-**Color tiers** (neutral-forward, single accent; every *text* tier ≥4.5:1 on its surface — WCAG 1.4.3,
+**Color tiers** (neutral-forward, single accent; every *text* tier ≥4.5:1 on its surface, WCAG 1.4.3,
 the ratio Power BI cites). Light-projection values track GitHub Primer (WCAG-tuned):
 
 | Token | Hex (light) | On `#FFFFFF` | Role |
@@ -145,16 +145,16 @@ the ratio Power BI cites). Light-projection values track GitHub Primer (WCAG-tun
 | `ink-1` | `#1F2328` | ~16:1 | Primary text / big numbers |
 | `ink-2` | `#57606A` | ~5.6:1 | Secondary text |
 | `ink-3` | `#6E7781` | ~4.6:1 | Tertiary text (floor for text) |
-| `ink-disabled` | `#8B949E` | ~3.0:1 | Decorative/borders only — never text |
-| `surface` | `#FFFFFF` | — | Card surface |
-| `surface-subtle` | `#F6F8FA` | — | Section/inset fill |
-| `hairline` | `#D0D7DE` | — | 1px borders/dividers |
+| `ink-disabled` | `#8B949E` | ~3.0:1 | Decorative/borders only, never text |
+| `surface` | `#FFFFFF` | N/A | Card surface |
+| `surface-subtle` | `#F6F8FA` | N/A | Section/inset fill |
+| `hairline` | `#D0D7DE` | N/A | 1px borders/dividers |
 | `accent` | `#0969DA` | ~4.6:1 | The single accent |
 
-(Dark projection swaps the same *roles* to a dark ramp — see Part 5 + the open palette decision; the
+(Dark projection swaps the same *roles* to a dark ramp, see Part 5 + the open palette decision; the
 token NAMES and contrast rules are projection-invariant.)
 
-**Status palette** (each ships a text tone + tint; status is NEVER color alone — Power BI
+**Status palette** (each ships a text tone + tint; status is NEVER color alone, Power BI
 color-independence):
 
 | Status | Text tone | Tint bg | Redundant cue |
@@ -172,69 +172,69 @@ radius **6**, hairline **1px**. Section gap **24**. 12-col conceptual grid; READ
 
 ---
 
-## Part 1 — Power BI IA invariants (cited)
-1. **One-screen storytelling** — summary fits one viewport, no scroll; remove all but essential.
-2. **Top-left reading path** — highest-level metric top-left; detail increases down/right.
-3. **Size = emphasis** — exactly one dominant metric; its value is the largest text on the surface.
-4. **Right visual for the purpose** — Card=one number; KPI=base+target+trend; Gauge=single value in
+## Part 1: Power BI IA invariants (cited)
+1. **One-screen storytelling**: summary fits one viewport, no scroll; remove all but essential.
+2. **Top-left reading path**: highest-level metric top-left; detail increases down/right.
+3. **Size = emphasis**: exactly one dominant metric; its value is the largest text on the surface.
+4. **Right visual for the purpose**: Card=one number; KPI=base+target+trend; Gauge=single value in
    min–max; Line/Area=trends over continuous time; Table=exact values; Pie/Donut/stacked=part-to-whole
    only; Slicer=on-canvas filtering.
-5. **Circular charts = proportion, not comparison** — donut/gauge only for part-to-whole/single goal;
+5. **Circular charts = proportion, not comparison**: donut/gauge only for part-to-whole/single goal;
    ≤6 segments; comparisons use bars.
 6. **Group into sections; align to the 4px grid; use whitespace.**
-7. **Remove non-essential tiles** — no duplicate metric; cap tiles per section.
-8. **Number formatting** — ≤4 numerals, scaled (k/M).
-9. **Centralized theme** — all styling resolves from Part 0 tokens.
-10. **Accessibility** — 4.5:1 text contrast; color-independence (text/icon, not hue alone); focus
+7. **Remove non-essential tiles**: no duplicate metric; cap tiles per section.
+8. **Number formatting**: ≤4 numerals, scaled (k/M).
+9. **Centralized theme**: all styling resolves from Part 0 tokens.
+10. **Accessibility**: 4.5:1 text contrast; color-independence (text/icon, not hue alone); focus
     order matches reading order; alt text; never tooltip-only critical info.
 
-## Part 2 — GitHub README SVG hard constraints (cited)
-1. **Static — no scripts ever** (`<img>` SVG secure mode + Camo CSP `default-src 'none'`).
-2. **No external resources**; forbid animation entirely (restraint + reliability) — frozen frame.
+## Part 2: GitHub README SVG hard constraints (cited)
+1. **Static; no scripts ever** (`<img>` SVG secure mode + Camo CSP `default-src 'none'`).
+2. **No external resources**; forbid animation entirely (restraint + reliability); frozen frame.
 3. **Fonts: system stack or outline to `<path>`** (no external/`@font-face` fonts load).
-4. **White canvas + theme bleed** — bake an explicit background rect; dual-theme via
+4. **White canvas + theme bleed**: bake an explicit background rect; dual-theme via
    `<picture>`+`prefers-color-scheme` if needed.
-5. **Downscaled into a ~880px column** — intrinsic width 400–880px; if rendered 2×, keep
+5. **Downscaled into a ~880px column**: intrinsic width 400–880px; if rendered 2×, keep
    `font_size × min(1, 880/W) ≥ 12`.
 6. **Valid XML + `viewBox`** (xmlns set; viewBox defines coordinate space).
-7. **Sanitizer strips scripts/handlers/external refs/foreignObject** — primitive shapes + text/paths.
+7. **Sanitizer strips scripts/handlers/external refs/foreignObject**: primitive shapes + text/paths.
 Practical floors: primary text ≥14, secondary ≥12, strokes ≥1.5px, explicit bg rect, viewBox present.
 
-## Part 3 — Per-element spec (each has a red-first invariant `(e)`)
+## Part 3: Per-element spec (each has a red-first invariant `(e)`)
 
-- **3.1 Hero band** — (e) top-most (y==0), exactly one band, ≤1 title, summary ≤ one viewport.
-- **3.2 PrimaryKpiCard** — (e) `count==1`; value font == max of all value fonts; grid pos top-left;
+- **3.1 Hero band**: (e) top-most (y==0), exactly one band, ≤1 title, summary ≤ one viewport.
+- **3.2 PrimaryKpiCard**: (e) `count==1`; value font == max of all value fonts; grid pos top-left;
   if KPI carries {base,target,trend}; ≥4.5:1; ≤4 numerals. **(The central missing piece today.)**
-- **3.3 SecondaryMetricTile** — (e) `secondary.valueFont < primary.valueFont`; uniform label size.
-- **3.4 MetricTile** — (e) one numeric value + non-empty label; ≤4 numerals; siblings share size.
-- **3.5 SectionPanel** — (e) exactly one title; header ≤3 slots (eyebrow/title/right-label); uniform
+- **3.3 SecondaryMetricTile**: (e) `secondary.valueFont < primary.valueFont`; uniform label size.
+- **3.4 MetricTile**: (e) one numeric value + non-empty label; ≤4 numerals; siblings share size.
+- **3.5 SectionPanel**: (e) exactly one title; header ≤3 slots (eyebrow/title/right-label); uniform
   padding across sections.
-- **3.6 StatusChip** — (e) text ≥4.5:1 on tint; status by icon-shape AND label (never hue alone);
+- **3.6 StatusChip**: (e) text ≥4.5:1 on tint; status by icon-shape AND label (never hue alone);
   hue ∈ {success,warning,danger,neutral}; success≠danger icon shape.
-- **3.7 DataQualityChip** — (e) includes a freshness/coverage word AND a quantity; never a bare dot.
-- **3.8 TrendPanel** — (e) x is continuous time; ≤3 series; distinct marker shapes if >1; stroke
+- **3.7 DataQualityChip**: (e) includes a freshness/coverage word AND a quantity; never a bare dot.
+- **3.8 TrendPanel**: (e) x is continuous time; ≤3 series; distinct marker shapes if >1; stroke
   ≥1.5px; axis labels ≥12; data labels off if they out-shout the line.
-- **3.9 DonutGauge** — (e) ≤6 segments; sum==100% OR single value in [min,max]; not for comparing
+- **3.9 DonutGauge**: (e) ≤6 segments; sum==100% OR single value in [min,max]; not for comparing
   independent categories; every segment text-labeled.
-- **3.10 LanguageBar** — (e) sum==100%; ≤6 visible (+Other); each segment name+value text; height ≥8.
-- **3.11 ActivityRow** — (e) {actor, action, timestamp}; uniform row height/padding; aligned left
+- **3.10 LanguageBar**: (e) sum==100%; ≤6 visible (+Other); each segment name+value text; height ≥8.
+- **3.11 ActivityRow**: (e) {actor, action, timestamp}; uniform row height/padding; aligned left
   edge; visible rows ≤ cap.
-- **3.12 RepositoryRow** — (e) language by dot AND label; numeric columns share right edge; uniform
+- **3.12 RepositoryRow**: (e) language by dot AND label; numeric columns share right edge; uniform
   row height; ≤4 numerals/cell.
-- **3.13 EmptyState** — (e) rendered iff count==0; explanatory text line; **zero numeric values** (no
+- **3.13 EmptyState**: (e) rendered iff count==0; explanatory text line; **zero numeric values** (no
   fabricated metrics); no status color.
-- **3.14 Icons** — (e) monochrome one family; stroke ≥1.5px; zero external font refs; meaning icons
+- **3.14 Icons**: (e) monochrome one family; stroke ≥1.5px; zero external font refs; meaning icons
   paired with label/`<title>`.
-- **3.15 Typography** — (e) every text node maps to a scale token; no off-scale sizes; primary ≥14 /
+- **3.15 Typography**: (e) every text node maps to a scale token; no off-scale sizes; primary ≥14 /
   secondary ≥12; like-elements share size; ≤4 numerals.
-- **3.16 Color** — (e) every text/bg ≥4.5:1; status never color-only; all colors ∈ token set; exactly
+- **3.16 Color**: (e) every text/bg ≥4.5:1; status never color-only; all colors ∈ token set; exactly
   one accent.
-- **3.17 Spacing/grid** — (e) every x/y/padding/gap multiple of 4; one card padding; siblings one
+- **3.17 Spacing/grid**: (e) every x/y/padding/gap multiple of 4; one card padding; siblings one
   size; radii ∈ {6,12}.
 
-## Part 4 — AI-look anti-patterns → professional fix
+## Part 4: AI-look anti-patterns → professional fix
 Uncontrolled/neon glow backgrounds → governed Liquid-Glass material (tokenized, ≤1 subtle shadow; see
-DOCTRINE — glass itself is REQUIRED, not flattened) · glowing big numbers → solid
+DOCTRINE; glass itself is REQUIRED, not flattened) · glowing big numbers → solid
 `ink-1`, size+weight emphasis · rainbow per-metric hues → neutral ramp + one accent (color only for
 status) · neon pills / color-only dots → 6px tinted chip, icon+label, ≥4.5:1 · emoji/mixed icons → one
 monochrome `<path>` family · donut-for-everything → part-to-whole/goal only, bars for comparison ·
@@ -243,9 +243,9 @@ empty → real EmptyState, zero fake numbers · animated README SVG → frozen f
 floors · dashboard soup → one-screen, cap per section · bubbly corners → cards 12 / chips 6 · external
 font in SVG → system stack/outline.
 
-## Part 5 — README-SVG projection vs Web projection (same contract, two surfaces)
+## Part 5: README-SVG projection vs Web projection (same contract, two surfaces)
 Same metrics, same primary/secondary tiers, same status semantics, same tokens. Differ only in
-density, interactivity, responsiveness — never in *what* is primary or *what* a status means.
+density, interactivity, responsiveness; never in *what* is primary or *what* a status means.
 
 | Dimension | README-SVG | Web |
 |---|---|---|
@@ -261,7 +261,7 @@ density, interactivity, responsiveness — never in *what* is primary or *what* 
 (3) token parity; (4) same focal metric, top-left, largest; (5) color-independence + 4.5:1; (6) README
 is a *subset* of web, never a different story.
 
-## Part 6 — Sources (verified)
+## Part 6: Sources (verified)
 Power BI: dashboards-design-tips, visualizations-overview, visualization-kpi/-card/-radial-gauge/
 -pie-donut-chart, line-chart, visualization-tables, visualization-slicers, desktop-accessibility-
 creating-reports, desktop-report-themes, desktop-gridlines-snap-to-grid (learn.microsoft.com). GitHub
@@ -269,9 +269,9 @@ SVG: W3C SVG2 conform.html + SVG_Security wiki, Mozilla bug 628747, GitHub about
 atmos/camo + github/markup#289 + #1160, sindresorhus/github-markdown-css, github.blog dark/light
 `<picture>`, MDN viewBox/preserveAspectRatio. **Flagged (derived, not officially published):** exact
 sanitizer allowlist; inline-CSS-animation reliability; a published min font-size (12/14 derived from
-16px base + ~880px column); the 980px column (de-facto replica — treat ~880–890px as safe).
+16px base + ~880px column); the 980px column (de-facto replica, treat ~880–890px as safe).
 
-## Notes — turning invariants into test suites
+## Notes: turning invariants into test suites
 - **IA suite**: focal-metric uniqueness/position, `secondary<primary` font size, one-screen/no-scroll,
   section-header arity, tile caps, numeral ≤4.
 - **A11y suite**: 4.5:1 on every text/bg, color-independence, focus/tab order (web), alt text, floors.
@@ -298,7 +298,7 @@ Rounded outer corners stay transparent; no shadow or filter paints outside the s
 Main's three website themes are unchanged. The weekly destination and section anchors
 are generated separately; SVG images provide native README links and text equivalents.
 
-### Overview snapshot and generated authorship — 2026-11-19
+### Overview snapshot and generated authorship: 2026-11-19
 
 The SVG overview groups avatar and identity together, keeps Contributions on the
 left and public repositories, private repositories and stargazers alongside it on
@@ -381,7 +381,7 @@ It cannot redefine or be added to the main account facts. Private visibility and
 incomplete evidence remain explicit in data qualifications. Scope details belong in
 existing disclosures and definitions, not new paragraphs around the visualization.
 
-### Current activity layout — 2026-10-12
+### Current activity layout: 2026-10-12
 
 The activity sections appear in this order: **Code changes → Project activity → Recent
 repository pushes**. Code changes retains the latest observed branch chart and its
