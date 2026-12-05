@@ -44,6 +44,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Temporary source acquisition for this documentation candidate. Remove before receiving.
+      - name: Export exact candidate source for local checks
+        run: |
+          git archive --format=tar.gz --output="$RUNNER_TEMP/profile-source.tar.gz" HEAD
+          git rev-parse HEAD HEAD^{tree} > "$RUNNER_TEMP/profile-source-identity.txt"
+      - name: Retain exact source acquisition artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: profile-source-acquisition
+          retention-days: 1
+          if-no-files-found: error
+          path: |
+            ${{ runner.temp }}/profile-source.tar.gz
+            ${{ runner.temp }}/profile-source-identity.txt
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
