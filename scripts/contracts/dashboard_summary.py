@@ -4,6 +4,7 @@ from __future__ import annotations
 from datetime import date, datetime, timedelta
 from urllib.parse import urlsplit
 
+from scripts.contracts.calendar_runs import STREAK_CLOSURE_UNKNOWN, calendar_runs, last_row_open
 from scripts.contracts.profile_contract import (
     automation_display, contribution_rhythm_display, contribution_rhythm_errors,
     contribution_trend_display,
@@ -86,7 +87,7 @@ def _inventory_fact(identity, key, value, label, population, observation, *, col
                  window="Observed " + observation["observed_at"] if verified else "current inventory")
 
 
-def build_dashboard_summary(model, *, profile_date):
+def build_dashboard_summary(model, *, profile_date, generated_at=None):
     """Select already-computed facts; only calendar runs and byte shares are derived.
 
     The same exclusion owner runs before any new public consumer. Raw model rows
@@ -131,7 +132,7 @@ def build_dashboard_summary(model, *, profile_date):
                         or rhythm["timezone"] != "GitHub"
                         or rhythm["last_day_in_progress"] != (
                             datetime.fromisoformat(observation["observed_at"].replace("Z", "+00:00"))
-                            < datetime.fromisoformat(observation["window_end"].replace("Z", "+00:00")))):
+                            <= datetime.fromisoformat(observation["window_end"].replace("Z", "+00:00")))):
                     raise ValueError("native calendar evidence disagrees")
             elif any(key in raw_calendar for key in ("calendar_start", "calendar_end")) or rhythm["timezone"] != "UTC":
                 raise ValueError("native calendar evidence missing")
@@ -206,30 +207,42 @@ def build_dashboard_summary(model, *, profile_date):
     add("language.count", len(ordered) if valid_bytes and language_status != "unavailable" else None, "languages",
         "owned-public-private-nonfork-profile-included", status=language_status, reason="language_byte_observation", window="observed repository HEADs")
 
-    cutoff = profile_date.isoformat() if isinstance(profile_date, date) else str(profile_date)
-    eligible = [row for row in days if row["date"] <= cutoff]
-    longest, run, current = [], [], []
-    for row in eligible:
-        run = run + [row] if row["count"] > 0 else []
-        if len(run) > len(longest):
-            longest = run[:]
-    current = run
+    cutoff_date = profile_date if isinstance(profile_date, date) else date.fromisoformat(str(profile_date))
+    cutoff = cutoff_date.isoformat()
+    open_last_row = None
+    if days and rhythm.get("completeness") == "known":
+        try:
+            instant = lambda key: datetime.fromisoformat(str(calendar_provenance[key]).replace("Z", "+00:00"))
+            open_last_row = last_row_open(
+                native=native_calendar, last_row=date.fromisoformat(days[-1]["date"]),
+                generated_at=generated_at,
+                observed_at=instant("observed_at") if calendar_provenance.get("observed_at") else None,
+                window_end=instant("window_end") if native_calendar else None)
+        except (KeyError, TypeError, ValueError):
+            open_last_row = None
+    runs = calendar_runs([(date.fromisoformat(row["date"]), row["count"]) for row in days], open_last_row)
+    current, longest = runs["current"], runs["longest"]
+    closure_unknown = current["reason"] == STREAK_CLOSURE_UNKNOWN
+    current_value = (current["length"] if days and current["status"] == "available"
+                     and current["length"] == snapshot.get("streak_days") else None)
     for identity, value, label, selected in (
-        ("calendar.active_days", sum(row["count"] > 0 for row in days) if days else None, "active days", []),
-        ("calendar.current_streak", len(current) if days and len(current) == snapshot.get("streak_days") else None, "current observed streak", current),
-        ("calendar.longest_streak", len(longest) if days else None, "longest observed streak", longest),
+        ("calendar.active_days", sum(row["count"] > 0 for row in days) if days else None, "active days", None),
+        ("calendar.current_streak", current_value, "current observed streak", current),
+        ("calendar.longest_streak", longest["length"] if days else None, "longest observed streak", longest),
     ):
+        reason = ("calendar_run" if value is not None else "calendar_unavailable" if not days
+                  else STREAK_CLOSURE_UNKNOWN if closure_unknown else "streak_reconciliation_required")
         fact = add(identity, value, label, "github-contribution-calendar-visible-to-provider", status=calendar_status,
-                   reason="calendar_run" if value is not None else "streak_reconciliation_required" if days else "calendar_unavailable",
-                   window=calendar_window, qualification=rhythm_display.get("qualification", ""))
+                   reason=reason, window=calendar_window, qualification=rhythm_display.get("qualification", ""))
         fact["profile_date_cutoff"] = cutoff
         fact["completeness"] = rhythm.get("completeness", "unknown") if calendar_ok else "unknown"
         fact["last_day_in_progress"] = rhythm.get("last_day_in_progress") if calendar_ok else None
-        fact["range_start"] = selected[0]["date"] if selected and value is not None else None
-        fact["range_end"] = selected[-1]["date"] if selected and value is not None else None
+        fact["range_start"] = selected["start"] if selected and value is not None else None
+        fact["range_end"] = selected["end"] if selected and value is not None else None
         if value is None and days:
-            fact["quality"]["reason"] = "streak_reconciliation_required"
-            fact["quality"]["qualification"] = "Streak unavailable · source counts differ"
+            fact["quality"]["reason"] = reason
+            fact["quality"]["qualification"] = ("Streak unavailable · day closure unknown" if closure_unknown
+                                                else "Streak unavailable · source counts differ")
 
     working = _rows(model.get("working_repos", model.get("recent_repos")), ("name", "html_url", "language", "pushed_at", "last_commit_msg", "is_private", "activity_type"))
     generated_at = str(data.get("generated_at", ""))

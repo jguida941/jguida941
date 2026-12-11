@@ -541,7 +541,8 @@ class StreakSummaryContract(unittest.TestCase):
 
         generate(
             calendar=self._calendar() if calendar is None else calendar,
-            current_streak_days=current,
+            streaks={"current": {"value": current, "range_start": None, "range_end": None},
+                     "longest": {"value": current, "range_start": None, "range_end": None}},
             total_contributions=total,
             output_path=out,
         )
