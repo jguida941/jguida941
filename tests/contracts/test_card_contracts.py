@@ -65,7 +65,8 @@ def _render(card, out):
         return generate(m["recent_repos"], output_path=out)
     if card == "streak":
         from scripts.rendering.generate_streak_summary import generate
-        return generate(calendar=c.calendar, current_streak_days=m["snapshot"]["streak_days"],
+        from scripts.contracts.calendar_runs import streak_facts
+        return generate(calendar=c.calendar, streaks=streak_facts(m["dashboard_summary"]),
                         total_contributions=c.total_contributions, output_path=out)
     if card == "snapshot":
         from scripts.rendering.generate_snapshot_panel import generate
@@ -78,7 +79,8 @@ def _render(card, out):
         return generate(m["contribution_rhythm"], output_path=out)
     if card == "contribution":
         from scripts.rendering.generate_contribution_panel import generate
-        return generate(c.calendar, output_path=out)
+        from scripts.contracts.calendar_runs import streak_facts
+        return generate(c.calendar, output_path=out, streaks=streak_facts(m["dashboard_summary"]))
     if card == "spotlight":
         from scripts.rendering.generate_repo_spotlight import generate
         return generate(m["spotlight_data"], output_path=out)

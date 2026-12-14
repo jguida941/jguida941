@@ -42,7 +42,8 @@ class StreakSummarySvgTests(unittest.TestCase):
             output_path = Path(tmp_dir) / "streak_summary.svg"
             generate(
                 calendar=calendar,
-                current_streak_days=25,
+                streaks={"current": {"value": 25, "range_start": "2000-02-01", "range_end": "2000-02-25"},
+                         "longest": {"value": 29, "range_start": "2000-01-02", "range_end": "2000-01-30"}},
                 total_contributions=321,
                 output_path=str(output_path),
             )

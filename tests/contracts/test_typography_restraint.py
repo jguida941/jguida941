@@ -85,7 +85,7 @@ class TypographyLadderRestraintContract(unittest.TestCase):
         out = lambda name: str(Path(d) / name)
         cards: dict[str, str] = {}
 
-        gen_streak(calendar=_calendar(), current_streak_days=12, total_contributions=1843, output_path=out("streak.svg"))
+        gen_streak(calendar=_calendar(), streaks={"current": {"value": 12, "range_start": None, "range_end": None}, "longest": {"value": 12, "range_start": None, "range_end": None}}, total_contributions=1843, output_path=out("streak.svg"))
         cards["streak_summary"] = Path(out("streak.svg")).read_text(encoding="utf-8")
 
         gen_scorecard({"last_year_contributions": 8104, "active_days_last_year": 287, "active_repos_7d": 5,

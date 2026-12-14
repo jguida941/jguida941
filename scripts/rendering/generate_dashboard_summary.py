@@ -1358,7 +1358,7 @@ def render_svg(summary, *, mobile=False, generation=None):
     height=math.ceil(y+22)
     description=" ".join(filter(None,["One generated analytics summary.",(summary.get("rhythm") or {}).get("display",{}).get("scope"),
         (summary.get("rhythm") or {}).get("display",{}).get("explanation"),(summary.get("rhythm") or {}).get("display",{}).get("coverage_summary"),
-        "Repository push dates and reported headlines are independent observations. Current streak is the observed positive suffix, with the profile-date cutoff. Exact links and data are in the README text."]))
+        "Repository push dates and reported headlines are independent observations. Current streak counts consecutive contribution days through the provider's latest day; an unfinished day without contributions does not end it. Exact links and data are in the README text."]))
     key=str((generation or {}).get("render_key", ""))
     return ('<svg xmlns="http://www.w3.org/2000/svg" '+_attrs(dict(width=width,height=height,viewBox=f"0 0 {width} {height}",role="img",aria_labelledby="summary-title summary-description",data_render_key=key))+'>'
             '<title id="summary-title">GitHub profile analytics</title><desc id="summary-description">'+escape(description)+'</desc>'

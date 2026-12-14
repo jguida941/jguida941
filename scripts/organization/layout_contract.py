@@ -54,6 +54,7 @@ MODULE_HOMES: tuple[ModuleHome, ...] = (
     ModuleHome("scripts/contracts/design_predicates.py", "scripts/contracts/design_predicates.py", "contracts", "pure design-conformance predicates (button radius/anatomy/material/mechanic/focus)"),
     ModuleHome("scripts/contracts/page_manifest.py", "scripts/contracts/page_manifest.py", "contracts", "page manifest render_source parser and committed-route producer check"),
     ModuleHome("scripts/contracts/dashboard_summary.py", "scripts/contracts/dashboard_summary.py", "contracts", "shared public dashboard presentation facts"),
+    ModuleHome("scripts/contracts/calendar_runs.py", "scripts/contracts/calendar_runs.py", "contracts", "one owner of contribution-calendar current and longest runs"),
     # --- github: API facade, transports and repo auditing ----------------------
     ModuleHome("scripts/github/activity_observations.py", "scripts/github/activity_observations.py", "github", "bounded branch and commit observations"),
     ModuleHome("scripts/github/client.py", "scripts/github/github_client.py", "github", "GitHub API facade"),

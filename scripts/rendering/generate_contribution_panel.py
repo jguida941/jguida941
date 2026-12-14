@@ -7,8 +7,6 @@ tiles. All labels on the locked type ladder (>=11). Glass kept.
 
 from __future__ import annotations
 
-from datetime import datetime, timezone
-
 from scripts.core.config import (
     CONTRIB_EMPTY,
     CONTRIB_RAMP,
@@ -32,32 +30,8 @@ def _month_label(date_str: str) -> str:
     return _MONTHS.get(date_str[5:7], "") if date_str and len(date_str) >= 7 else ""
 
 
-def _compute_streaks(days: list[dict]) -> tuple[int, int]:
-    if not days:
-        return 0, 0
-    today = datetime.now(timezone.utc).date()
-    counts = []
-    for day in days:
-        try:
-            parsed = datetime.fromisoformat(str(day.get("date", ""))).date()
-        except ValueError:
-            parsed = None
-        if parsed is None or parsed <= today:
-            try:
-                counts.append(int(day.get("contributionCount", 0)))
-            except (TypeError, ValueError):
-                counts.append(0)
-    longest = run = 0
-    for c in counts:
-        run = run + 1 if c > 0 else 0
-        longest = max(longest, run)
-    current = 0
-    for c in reversed(counts):
-        if c > 0:
-            current += 1
-        else:
-            break
-    return current, longest
+def _streak_value(value) -> str:
+    return fmt_int(value) if type(value) is int else "n/a"
 
 
 def _level(count: int, max_count: int) -> int:
@@ -79,7 +53,9 @@ def _cell(x: float, y: float, size: float, level: int) -> str:
     )
 
 
-def generate(calendar: dict | None, output_path: str = "assets/contribution_calendar.svg") -> str:
+def generate(calendar: dict | None, output_path: str = "assets/contribution_calendar.svg", *,
+             streaks: dict | None = None) -> str:
+    """``streaks`` are the published facts (calendar_runs.streak_facts); this card never recomputes runs."""
     width = SVG_WIDTH
     pad = 28
     weeks = calendar.get("weeks") if isinstance(calendar, dict) and isinstance(calendar.get("weeks"), list) else []
@@ -104,7 +80,9 @@ def generate(calendar: dict | None, output_path: str = "assets/contribution_cale
 
     all_days = [d for wk in weeks if isinstance(wk, dict) for d in (wk.get("contributionDays") or []) if isinstance(d, dict)]
     max_count = max((int(d.get("contributionCount", 0)) for d in all_days if str(d.get("contributionCount", 0)).lstrip("-").isdigit()), default=0)
-    current_streak, longest_streak = _compute_streaks(all_days)
+    streaks = streaks or {}
+    current_streak = (streaks.get("current") or {}).get("value")
+    longest_streak = (streaks.get("longest") or {}).get("value")
 
     cell, gap = 11, 3
     cols = len(weeks)
@@ -122,7 +100,7 @@ def generate(calendar: dict | None, output_path: str = "assets/contribution_cale
     grid_tx = pad + 244 + SPACE["xl"]
     col_w = (width - pad - grid_tx - SPACE["md"]) / 2
     for i, (val, label, icon_name) in enumerate(
-        [(fmt_int(current_streak), "current streak", "fire"), (fmt_int(longest_streak), "longest streak", "trend_up")]
+        [(_streak_value(current_streak), "current streak", "fire"), (_streak_value(longest_streak), "longest streak", "trend_up")]
     ):
         parts.append(metric_tile(grid_tx + i * (col_w + SPACE["md"]), content_top + 24, col_w, 66,
                                  value=val, label=label, icon_name=icon_name))

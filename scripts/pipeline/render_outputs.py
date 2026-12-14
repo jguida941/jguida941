@@ -21,6 +21,7 @@ from scripts.pipeline.profile_helpers import (
 from scripts.rendering.generate_activity_heatmap import generate as gen_heatmap
 from scripts.rendering.generate_badges import generate as gen_badges
 from scripts.rendering.generate_builder_scorecard import generate as gen_scorecard
+from scripts.contracts.calendar_runs import streak_facts
 from scripts.rendering.generate_contribution_panel import generate as gen_contribution_panel
 from scripts.rendering.generate_currently_working import generate as gen_working
 from scripts.rendering.generate_engineering_cadence import generate as gen_cadence
@@ -196,7 +197,8 @@ def generate_assets(
     gen_heatmap(model.get("contribution_rhythm"))
     logger("  -> assets/activity_heatmap.svg")
 
-    gen_contribution_panel(collected.calendar)
+    streaks = streak_facts(model.get("dashboard_summary"))
+    gen_contribution_panel(collected.calendar, streaks=streaks)
     logger("  -> assets/contribution_calendar.svg")
 
     gen_spotlight(public_rows["spotlight_data"])
@@ -227,7 +229,7 @@ def generate_assets(
 
     gen_streak_summary(
         calendar=collected.calendar,
-        current_streak_days=model["snapshot"]["streak_days"],
+        streaks=streaks,
         total_contributions=collected.total_contributions,
     )
     logger("  -> assets/streak_summary.svg")
