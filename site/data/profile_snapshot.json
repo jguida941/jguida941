@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:46:14.700537Z",
+  "generated_at": "2026-12-21T19:33:07.575316Z",
   "username": "jguida941",
   "dashboard_url": "https://jguida941.github.io/jguida941/",
   "theme": {
@@ -18,7 +18,7 @@
     "accent_blue": "#7aa2f7"
   },
   "snapshot": {
-    "last_year_contributions": 14881,
+    "last_year_contributions": 14883,
     "public_scope_commits": 8895,
     "total_repos": 58,
     "public_repos_total": 59,
@@ -29,16 +29,16 @@
     "prs_merged": 402,
     "releases": 1,
     "ci_repos": 59,
-    "streak_days": 0,
-    "github_profile_contributions": 14881
+    "streak_days": 81,
+    "github_profile_contributions": 14883
   },
   "snapshot_rows": [
     {
       "key": "last_year_contributions",
       "label": "Last 12 Months Contributions",
       "dashboard_label": "12mo Contributions",
-      "value": 14881,
-      "display_value": "14,881"
+      "value": 14883,
+      "display_value": "14,883"
     },
     {
       "key": "public_scope_commits",
@@ -114,16 +114,16 @@
       "key": "streak_days",
       "label": "Current Streak Days",
       "dashboard_label": "Current Streak Days",
-      "value": 0,
-      "display_value": "0"
+      "value": 81,
+      "display_value": "81"
     }
   ],
   "snapshot_cards": [
     {
       "key": "last_year_contributions",
       "label": "12mo Contributions",
-      "value": 14881,
-      "display_value": "14,881"
+      "value": 14883,
+      "display_value": "14,883"
     },
     {
       "key": "public_scope_commits",
@@ -188,8 +188,8 @@
     {
       "key": "streak_days",
       "label": "Current Streak Days",
-      "value": 0,
-      "display_value": "0"
+      "value": 81,
+      "display_value": "81"
     }
   ],
   "data_quality": {
@@ -229,7 +229,7 @@
         "population_signature": "bcbd72ef8b6b15a9fe2e",
         "window_start": null,
         "window_end": null,
-        "observed_at": "2026-12-21T09:42:36Z",
+        "observed_at": "2026-12-21T19:29:37Z",
         "source_id": "github_rest_repo_commits",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -240,12 +240,12 @@
         "source_metric_id": "github_default_profile_contribution_total_and_days",
         "status": "ok",
         "complete": true,
-        "source_content_digest": "sha256:c9b255c9dd1f0833591e1213b132963bd255604e5f1f0ffbbd64e4cbb5266290",
+        "source_content_digest": "sha256:660b11d212662c0a303629e84adf0b0ebefd595dbc3431ab5965dbc90a5082c8",
         "population_id": "github-contribution-calendar-visible-to-provider",
         "population_signature": null,
         "window_start": "2025-12-21T05:00:00Z",
         "window_end": "2026-12-22T04:59:59Z",
-        "observed_at": "2026-12-21T09:42:46Z",
+        "observed_at": "2026-12-21T19:29:44Z",
         "source_id": "github_graphql_default_contributions_collection",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -254,14 +254,14 @@
         "schema": "profile-provider-observation/v1",
         "metric_id": "github_profile_contributions",
         "source_metric_id": "github_default_profile_contribution_total",
-        "source_content_digest": "sha256:c9b255c9dd1f0833591e1213b132963bd255604e5f1f0ffbbd64e4cbb5266290",
+        "source_content_digest": "sha256:660b11d212662c0a303629e84adf0b0ebefd595dbc3431ab5965dbc90a5082c8",
         "status": "ok",
         "complete": true,
         "population_id": "github-user-contributions-visible-to-provider",
         "population_signature": null,
         "window_start": "2025-12-21T05:00:00Z",
         "window_end": "2026-12-22T04:59:59Z",
-        "observed_at": "2026-12-21T09:42:46Z",
+        "observed_at": "2026-12-21T19:29:44Z",
         "source_id": "github_graphql_default_contributions_collection",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -275,8 +275,8 @@
         "population_id": "owned-public-nonfork-repositories",
         "population_signature": "bcbd72ef8b6b15a9fe2e",
         "window_start": "2026-11-22T05:00:00Z",
-        "window_end": "2026-12-21T09:42:41Z",
-        "observed_at": "2026-12-21T09:42:44Z",
+        "window_end": "2026-12-21T19:29:41Z",
+        "observed_at": "2026-12-21T19:29:43Z",
         "source_id": "github_rest_repo_releases",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -290,8 +290,8 @@
         "population_id": "authored-pull-requests-visible-to-primary-pr-search",
         "population_signature": null,
         "window_start": "2025-12-22T05:00:00Z",
-        "window_end": "2026-12-21T09:42:44Z",
-        "observed_at": "2026-12-21T09:42:45Z",
+        "window_end": "2026-12-21T19:29:43Z",
+        "observed_at": "2026-12-21T19:29:43Z",
         "source_id": "github_rest_merged_pr_search_primary",
         "source_mode": "live",
         "completion_reason": "all_components_observed"
@@ -306,7 +306,7 @@
         "population_signature": "jguida941:100:3:300",
         "window_start": null,
         "window_end": null,
-        "observed_at": "2026-12-21T09:42:32Z",
+        "observed_at": "2026-12-21T19:29:34Z",
         "source_id": "github_rest_public_events",
         "source_mode": "live",
         "completion_reason": "terminal_page"
@@ -321,8 +321,8 @@
     "avg_release_gap_days": 0.0,
     "stars_per_public_repo": 1.0172413793103448,
     "ci_coverage_pct": 22.264150943396228,
-    "last_year_contributions": 14881,
-    "active_days_last_year": 342,
+    "last_year_contributions": 14883,
+    "active_days_last_year": 343,
     "automation_workflows": 193,
     "primary_lang_share_pct": 74.8,
     "median_days_since_push": 413.0,
@@ -333,16 +333,16 @@
       "key": "last_year_contributions",
       "label": "12mo Contributions",
       "detail": "contribution calendar",
-      "value": 14881,
-      "display_value": "14,881",
+      "value": 14883,
+      "display_value": "14,883",
       "accent": "#7dcfff"
     },
     {
       "key": "active_days_last_year",
       "label": "Active Days",
       "detail": "days shipped in last 12mo",
-      "value": 342,
-      "display_value": "342",
+      "value": 343,
+      "display_value": "343",
       "accent": "#9ece6a"
     },
     {
@@ -442,7 +442,7 @@
       "ci": "yes",
       "pushed_at": "2026-11-30",
       "pushed_at_raw": "2026-11-30T19:12:32Z",
-      "pushed_ago": "2 weeks ago",
+      "pushed_ago": "3 weeks ago",
       "created_at": "2025-11-06",
       "last_commit_msg": "Keep the README demo to the looping GIF",
       "is_private": false,
@@ -554,7 +554,7 @@
       "ci": "yes",
       "pushed_at": "2026-11-30",
       "pushed_at_raw": "2026-11-30T19:12:32Z",
-      "pushed_ago": "2 weeks ago",
+      "pushed_ago": "3 weeks ago",
       "created_at": "2025-11-06",
       "last_commit_msg": "Keep the README demo to the looping GIF",
       "is_private": false,
@@ -585,8 +585,8 @@
       "forks": 0,
       "ci": "yes",
       "pushed_at": "2026-12-21",
-      "pushed_at_raw": "2026-12-21T03:06:24Z",
-      "pushed_ago": "7 hours ago",
+      "pushed_at_raw": "2026-12-21T10:13:47Z",
+      "pushed_ago": "9 hours ago",
       "created_at": "2026-02-20",
       "last_commit_msg": "recent push detected",
       "is_private": false,
@@ -602,7 +602,7 @@
       "ci": "no",
       "pushed_at": "2026-12-21",
       "pushed_at_raw": "2026-12-21T02:44:36Z",
-      "pushed_ago": "7 hours ago",
+      "pushed_ago": "17 hours ago",
       "created_at": "2026-12-14",
       "last_commit_msg": "Record independent checkpoint 11 recovery and the fixed-release compa\u2026",
       "is_private": true,
@@ -618,7 +618,7 @@
       "ci": "no",
       "pushed_at": "2026-12-21",
       "pushed_at_raw": "2026-12-21T02:44:29Z",
-      "pushed_ago": "7 hours ago",
+      "pushed_ago": "17 hours ago",
       "created_at": "2026-12-03",
       "last_commit_msg": "Checkpoint 124Z: archive the remaining C257 root captures and the C25\u2026",
       "is_private": true,
@@ -634,7 +634,7 @@
       "ci": "yes",
       "pushed_at": "2026-12-21",
       "pushed_at_raw": "2026-12-21T02:40:37Z",
-      "pushed_ago": "7 hours ago",
+      "pushed_ago": "17 hours ago",
       "created_at": "2026-12-07",
       "last_commit_msg": "Reduce the work state to current status and shorten the upstream sync\u2026",
       "is_private": true,
@@ -650,7 +650,7 @@
       "ci": "yes",
       "pushed_at": "2026-12-20",
       "pushed_at_raw": "2026-12-20T19:55:16Z",
-      "pushed_ago": "14 hours ago",
+      "pushed_ago": "23 hours ago",
       "created_at": "2026-10-11",
       "last_commit_msg": "Stop automatic private Mac CI on integration pushes",
       "is_private": true,
@@ -666,7 +666,7 @@
       "ci": "yes",
       "pushed_at": "2026-12-20",
       "pushed_at_raw": "2026-12-20T18:45:14Z",
-      "pushed_ago": "15 hours ago",
+      "pushed_ago": "1 day ago",
       "created_at": "2025-05-17",
       "last_commit_msg": "Merge pull request #21 from jguida941/fix/canvas-weight-and-node-overlap",
       "is_private": false,
@@ -1074,19 +1074,19 @@
     "now": [
       {
         "title": "jguida941",
-        "detail": "Python \u00b7 pushed 7 hours ago",
+        "detail": "Python \u00b7 pushed 9 hours ago",
         "url": "https://github.com/jguida941/jguida941",
         "is_private": false
       },
       {
         "title": "dijkstra-private-source",
-        "detail": "Python \u00b7 pushed 7 hours ago",
+        "detail": "Python \u00b7 pushed 17 hours ago",
         "url": "https://github.com/jguida941/dijkstra-private-source",
         "is_private": true
       },
       {
         "title": "SemReview",
-        "detail": "Python \u00b7 pushed 7 hours ago",
+        "detail": "Python \u00b7 pushed 17 hours ago",
         "url": "https://github.com/jguida941/SemReview",
         "is_private": true
       }
@@ -1108,8 +1108,8 @@
       "repo": "jguida941/jguida941",
       "repo_url": "https://github.com/jguida941/jguida941",
       "state": "PUSH",
-      "time_ago": "7 hours ago",
-      "created_at": "2026-12-21T03:06:24Z",
+      "time_ago": "9 hours ago",
+      "created_at": "2026-12-21T10:13:47Z",
       "is_private": false,
       "observation_source": "repository push metadata"
     },
@@ -1120,7 +1120,7 @@
       "repo": "jguida941/dijkstra-private-source",
       "repo_url": "https://github.com/jguida941/dijkstra-private-source",
       "state": "PUSH",
-      "time_ago": "7 hours ago",
+      "time_ago": "17 hours ago",
       "created_at": "2026-12-21T02:44:36Z",
       "is_private": true,
       "observation_source": "repository push metadata"
@@ -1132,7 +1132,7 @@
       "repo": "jguida941/SemReview",
       "repo_url": "https://github.com/jguida941/SemReview",
       "state": "PUSH",
-      "time_ago": "7 hours ago",
+      "time_ago": "17 hours ago",
       "created_at": "2026-12-21T02:44:29Z",
       "is_private": true,
       "observation_source": "repository push metadata"
@@ -1144,7 +1144,7 @@
       "repo": "jguida941/hypothesis-dev",
       "repo_url": "https://github.com/jguida941/hypothesis-dev",
       "state": "PUSH",
-      "time_ago": "7 hours ago",
+      "time_ago": "17 hours ago",
       "created_at": "2026-12-21T02:40:37Z",
       "is_private": true,
       "observation_source": "repository push metadata"
@@ -1156,7 +1156,7 @@
       "repo": "jguida941/dijkstra-dashboard",
       "repo_url": "https://github.com/jguida941/dijkstra-dashboard",
       "state": "ISSUE COMMENT",
-      "time_ago": "11 hours ago",
+      "time_ago": "21 hours ago",
       "created_at": "2026-12-20T22:32:04Z",
       "is_private": false,
       "observation_source": "event"
@@ -1168,7 +1168,7 @@
       "repo": "jguida941/profile-private-continuation",
       "repo_url": "https://github.com/jguida941/profile-private-continuation",
       "state": "PUSH",
-      "time_ago": "14 hours ago",
+      "time_ago": "23 hours ago",
       "created_at": "2026-12-20T19:55:16Z",
       "is_private": true,
       "observation_source": "repository push metadata"
@@ -1180,7 +1180,7 @@
       "repo": "jguida941/dijkstra-dashboard",
       "repo_url": "https://github.com/jguida941/dijkstra-dashboard",
       "state": "PUSH",
-      "time_ago": "15 hours ago",
+      "time_ago": "1 day ago",
       "created_at": "2026-12-20T18:45:14Z",
       "is_private": false,
       "observation_source": "repository push metadata"
@@ -1229,18 +1229,6 @@
       "repo_url": "https://github.com/jguida941/portfolio",
       "state": "PUSH",
       "time_ago": "1 week ago",
-      "created_at": "2026-12-14T04:12:47Z",
-      "is_private": false,
-      "observation_source": "event"
-    },
-    {
-      "kind": "activity",
-      "title": "push",
-      "url": "https://github.com/jguida941/portfolio",
-      "repo": "jguida941/portfolio",
-      "repo_url": "https://github.com/jguida941/portfolio",
-      "state": "PUSH",
-      "time_ago": "1 week ago",
       "created_at": "2026-12-14T03:38:57Z",
       "is_private": false,
       "observation_source": "event"
@@ -1254,42 +1242,6 @@
       "state": "PUSH",
       "time_ago": "1 week ago",
       "created_at": "2026-12-14T03:14:51Z",
-      "is_private": false,
-      "observation_source": "event"
-    },
-    {
-      "kind": "activity",
-      "title": "push",
-      "url": "https://github.com/jguida941/portfolio",
-      "repo": "jguida941/portfolio",
-      "repo_url": "https://github.com/jguida941/portfolio",
-      "state": "PUSH",
-      "time_ago": "1 week ago",
-      "created_at": "2026-12-14T00:50:38Z",
-      "is_private": false,
-      "observation_source": "event"
-    },
-    {
-      "kind": "activity",
-      "title": "push",
-      "url": "https://github.com/jguida941/portfolio",
-      "repo": "jguida941/portfolio",
-      "repo_url": "https://github.com/jguida941/portfolio",
-      "state": "PUSH",
-      "time_ago": "1 week ago",
-      "created_at": "2026-12-14T00:46:08Z",
-      "is_private": false,
-      "observation_source": "event"
-    },
-    {
-      "kind": "activity",
-      "title": "push",
-      "url": "https://github.com/jguida941/portfolio",
-      "repo": "jguida941/portfolio",
-      "repo_url": "https://github.com/jguida941/portfolio",
-      "state": "PUSH",
-      "time_ago": "1 week ago",
-      "created_at": "2026-12-14T00:07:49Z",
       "is_private": false,
       "observation_source": "event"
     },
@@ -1316,6 +1268,40 @@
       "created_at": "2026-12-07T03:53:02Z",
       "is_private": true,
       "observation_source": "repository creation metadata"
+    },
+    {
+      "kind": "activity",
+      "title": "issue",
+      "url": "https://github.com/jguida941/hypothesis",
+      "repo": "jguida941/hypothesis",
+      "repo_url": "https://github.com/jguida941/hypothesis",
+      "state": "ISSUE",
+      "time_ago": "2 weeks ago",
+      "created_at": "2026-12-06T23:16:08Z",
+      "is_private": false,
+      "observation_source": "event"
+    },
+    {
+      "kind": "activity",
+      "title": "release",
+      "url": "https://github.com/jguida941/NodePad",
+      "repo": "jguida941/NodePad",
+      "repo_url": "https://github.com/jguida941/NodePad",
+      "state": "RELEASE",
+      "time_ago": "2 weeks ago",
+      "created_at": "2026-12-03T20:24:44Z",
+      "is_private": false,
+      "observation_source": "event"
+    },
+    {
+      "kind": "release",
+      "title": "v2.0.0",
+      "url": "https://github.com/jguida941/NodePad/releases/tag/v2.0.0",
+      "repo": "jguida941/NodePad",
+      "repo_url": "https://github.com/jguida941/NodePad",
+      "state": "RELEASED",
+      "time_ago": "2 weeks ago",
+      "created_at": "2026-12-03T20:24:44Z"
     }
   ],
   "recent_releases": [
@@ -1330,7 +1316,7 @@
   ],
   "recent_pull_requests": [],
   "engineering": {
-    "active_days_last_year": 342,
+    "active_days_last_year": 343,
     "weekly_cadence": [
       333,
       627,
@@ -1343,7 +1329,7 @@
       534,
       238,
       337,
-      0
+      2
     ],
     "contribution_trend": {
       "status": "available",
@@ -1460,7 +1446,7 @@
           "observed_start": "2026-12-21",
           "observed_end": "2026-12-21",
           "days_observed": 1,
-          "contributions": 0,
+          "contributions": 2,
           "partial": true
         }
       ],
@@ -1483,15 +1469,15 @@
     "schema": "profile-provider-observation/v1",
     "metric_id": "github_profile_contributions",
     "source_metric_id": "github_default_profile_contribution_total",
-    "source_content_digest": "sha256:c9b255c9dd1f0833591e1213b132963bd255604e5f1f0ffbbd64e4cbb5266290",
-    "value": 14881,
+    "source_content_digest": "sha256:660b11d212662c0a303629e84adf0b0ebefd595dbc3431ab5965dbc90a5082c8",
+    "value": 14883,
     "status": "ok",
     "complete": true,
     "population_id": "github-user-contributions-visible-to-provider",
     "population_signature": null,
     "window_start": "2025-12-21T05:00:00Z",
     "window_end": "2026-12-22T04:59:59Z",
-    "observed_at": "2026-12-21T09:42:46Z",
+    "observed_at": "2026-12-21T19:29:44Z",
     "source_id": "github_graphql_default_contributions_collection",
     "source_mode": "live",
     "completion_reason": "all_components_observed"
@@ -1501,7 +1487,7 @@
     "source_id": "github_personal_owned_repository_census",
     "population_id": "personal-owned-repositories",
     "source_mode": "live",
-    "observed_at": "2026-12-21T09:43:38.201378Z",
+    "observed_at": "2026-12-21T19:30:46.583353Z",
     "metrics": {
       "public_repos_total": {
         "value": 59,
@@ -1524,9 +1510,9 @@
         "complete": true
       }
     },
-    "snapshot_generated_at": "2026-12-21T09:46:14.700537Z"
+    "snapshot_generated_at": "2026-12-21T19:33:07.575316Z"
   },
-  "collection_started_at": "2026-12-21T09:42:21.668774+00:00",
+  "collection_started_at": "2026-12-21T19:29:22.890640+00:00",
   "automation": {
     "public": {
       "observed_eligible_repos": 58,
@@ -1602,16 +1588,32 @@
   "ci_execution": {
     "schema": "profile-ci-execution/v1",
     "repository": "jguida941/jguida941",
-    "observed_at": "2026-12-21T09:44:16Z",
+    "observed_at": "2026-12-21T19:31:20Z",
     "sample_limit": 12,
     "scope": "Latest observed GitHub Actions runs in the public profile repository, across branches; not account-wide.",
     "status": "available",
     "observed_runs": 12,
     "runs": [
       {
-        "run_id": 50772490228,
+        "run_id": 50880778830,
         "workflow": "Generate Metrics",
         "outcome": "in_progress",
+        "created_at": "2026-12-21T19:28:44Z",
+        "event": "schedule",
+        "head_branch": "main"
+      },
+      {
+        "run_id": 50777988087,
+        "workflow": "Deploy Profile Site",
+        "outcome": "success",
+        "created_at": "2026-12-21T10:13:52Z",
+        "event": "workflow_run",
+        "head_branch": "main"
+      },
+      {
+        "run_id": 50772490228,
+        "workflow": "Generate Metrics",
+        "outcome": "success",
         "created_at": "2026-12-21T09:41:57Z",
         "event": "schedule",
         "head_branch": "main"
@@ -1687,31 +1689,15 @@
         "created_at": "2026-12-20T07:29:26Z",
         "event": "workflow_run",
         "head_branch": "main"
-      },
-      {
-        "run_id": 50594574873,
-        "workflow": "Generate Metrics",
-        "outcome": "success",
-        "created_at": "2026-12-20T07:06:09Z",
-        "event": "schedule",
-        "head_branch": "main"
-      },
-      {
-        "run_id": 50567790701,
-        "workflow": "Deploy Profile Site",
-        "outcome": "success",
-        "created_at": "2026-12-20T01:59:02Z",
-        "event": "workflow_run",
-        "head_branch": "main"
       }
     ]
   },
   "ci_timeline": {
     "schema": "profile-ci-timeline/v1",
     "owner": "jguida941",
-    "observed_at": "2026-12-21T09:46:10Z",
-    "window_start": "2026-09-28T09:46:10Z",
-    "window_end": "2026-12-21T09:46:10Z",
+    "observed_at": "2026-12-21T19:33:04Z",
+    "window_start": "2026-09-28T19:33:04Z",
+    "window_end": "2026-12-21T19:33:04Z",
     "window_days": 84,
     "sample_limit_per_repo": 20,
     "scope": "Profile plus up to five most recently pushed nonfork repositories from the admitted personal and semverity-labs inventory, public and private; up to 20 most recent runs per repository within 84 days. Repository executions across actors, not personal contributions or complete history. Private repository workflow names, run identifiers, dates and outcomes are included.",
@@ -1732,9 +1718,21 @@
         "observed_runs": 20,
         "runs": [
           {
-            "run_id": 50772490228,
+            "run_id": 50880778830,
             "workflow": "Generate Metrics",
             "outcome": "in_progress",
+            "created_at": "2026-12-21T19:28:44Z"
+          },
+          {
+            "run_id": 50777988087,
+            "workflow": "Deploy Profile Site",
+            "outcome": "success",
+            "created_at": "2026-12-21T10:13:52Z"
+          },
+          {
+            "run_id": 50772490228,
+            "workflow": "Generate Metrics",
+            "outcome": "success",
             "created_at": "2026-12-21T09:41:57Z"
           },
           {
@@ -1838,18 +1836,6 @@
             "workflow": "Deploy Profile Site",
             "outcome": "success",
             "created_at": "2026-12-19T14:59:56Z"
-          },
-          {
-            "run_id": 50500109046,
-            "workflow": "Generate Metrics",
-            "outcome": "success",
-            "created_at": "2026-12-19T14:39:55Z"
-          },
-          {
-            "run_id": 50468046136,
-            "workflow": "Deploy Profile Site",
-            "outcome": "success",
-            "created_at": "2026-12-19T08:58:33Z"
           }
         ]
       },
@@ -2108,7 +2094,7 @@
     "status": "partial"
   },
   "contribution_calendar": {
-    "total": 14881,
+    "total": 14883,
     "weeks": [
       [
         {
@@ -3679,7 +3665,7 @@
       [
         {
           "date": "2026-12-21",
-          "count": 0
+          "count": 2
         }
       ]
     ],
@@ -3696,11 +3682,11 @@
     "window_start": "2025-12-21",
     "window_end": "2026-12-21",
     "days_observed": 366,
-    "total": 14881,
+    "total": 14883,
     "weekdays": [
       {
         "weekday": "Mon",
-        "contributions": 1637,
+        "contributions": 1639,
         "days_observed": 53
       },
       {
@@ -3750,9 +3736,9 @@
     "rows": [
       {
         "weekday": "Mon",
-        "contributions": 1637,
+        "contributions": 1639,
         "days_observed": 53,
-        "count_text": "1,637"
+        "count_text": "1,639"
       },
       {
         "weekday": "Tue",
@@ -3795,7 +3781,7 @@
   "activity_analytics": {
     "schema": "profile-activity-analytics/v1",
     "window_start": "2026-11-22T00:00:00Z",
-    "window_end": "2026-12-21T09:43:11.449534Z",
+    "window_end": "2026-12-21T19:30:11.440718Z",
     "current_day_partial": true,
     "cohort": {
       "inventory": 265,
@@ -3823,7 +3809,7 @@
         "status": "partial",
         "complete": false,
         "reason": "candidate_limit, activity_incomplete",
-        "occurred_at": "2026-12-21T03:06:24Z"
+        "occurred_at": "2026-12-21T10:13:47Z"
       },
       "history": {
         "status": "ok",
@@ -3832,13 +3818,13 @@
       },
       "repository": "jguida941/jguida941",
       "ref": "refs/heads/main",
-      "head_sha": "08de3e95008b583676cf38d888160370afffba41",
-      "commit_url": "https://github.com/jguida941/jguida941/commit/08de3e95008b583676cf38d888160370afffba41",
-      "additions": 416819,
-      "deletions": 409053,
-      "commit_count": 365,
-      "observed_commits": 380,
-      "stats_observed": 365,
+      "head_sha": "d5a9c4893ac977a70997ed27235391c0c45edf20",
+      "commit_url": "https://github.com/jguida941/jguida941/commit/d5a9c4893ac977a70997ed27235391c0c45edf20",
+      "additions": 418773,
+      "deletions": 411000,
+      "commit_count": 366,
+      "observed_commits": 381,
+      "stats_observed": 366,
       "excluded_merges": 15,
       "daily": [
         {
@@ -4017,8 +4003,8 @@
         },
         {
           "date": "2026-12-21",
-          "additions": 1597,
-          "deletions": 1576,
+          "additions": 3551,
+          "deletions": 3523,
           "complete": false
         }
       ],
@@ -4030,20 +4016,20 @@
       "complete": false,
       "rows": [
         {
-          "id": "55700436051",
+          "id": "55746534033",
           "repository": "jguida941/jguida941",
-          "timestamp": "2026-12-21T03:06:24Z",
+          "timestamp": "2026-12-21T10:13:47Z",
           "activity_type": "push",
           "ref": "refs/heads/main",
-          "after": "08de3e95008b583676cf38d888160370afffba41",
+          "after": "d5a9c4893ac977a70997ed27235391c0c45edf20",
           "diff_status": "ok",
-          "additions": 1597,
-          "deletions": 1576,
+          "additions": 1954,
+          "deletions": 1947,
           "commits": [
-            "08de3e95008b583676cf38d888160370afffba41"
+            "d5a9c4893ac977a70997ed27235391c0c45edf20"
           ],
-          "compare_url": "https://github.com/jguida941/jguida941/compare/b84e37fb85708c9a3f04d2400e6d6e14d93a14f0...08de3e95008b583676cf38d888160370afffba41",
-          "head_url": "https://github.com/jguida941/jguida941/commit/08de3e95008b583676cf38d888160370afffba41",
+          "compare_url": "https://github.com/jguida941/jguida941/compare/08de3e95008b583676cf38d888160370afffba41...d5a9c4893ac977a70997ed27235391c0c45edf20",
+          "head_url": "https://github.com/jguida941/jguida941/commit/d5a9c4893ac977a70997ed27235391c0c45edf20",
           "is_private": false
         },
         {
@@ -4088,8 +4074,8 @@
       "status": "partial",
       "complete": false,
       "window_start": "2026-11-22T00:00:00Z",
-      "window_end": "2026-12-21T09:43:11.449534Z",
-      "observed_at": "2026-12-21T09:43:11.449534Z",
+      "window_end": "2026-12-21T19:30:11.440718Z",
+      "observed_at": "2026-12-21T19:30:11.440718Z",
       "timezone": "UTC",
       "current_day_partial": true,
       "default_days": 14,
@@ -4140,7 +4126,7 @@
           "reasons": [
             "incomplete_activity_coverage"
           ],
-          "latest_push": "2026-12-21T03:06:24Z",
+          "latest_push": "2026-12-21T10:13:47Z",
           "observed_pushes": 93,
           "daily": [
             {
@@ -4217,7 +4203,7 @@
             },
             {
               "date": "2026-12-04",
-              "count": 21,
+              "count": 20,
               "complete": false,
               "level": 4
             },
@@ -4319,7 +4305,7 @@
             },
             {
               "date": "2026-12-21",
-              "count": 1,
+              "count": 2,
               "complete": false,
               "level": 1
             }
@@ -4548,7 +4534,7 @@
               "daily": [
                 {
                   "date": "2026-12-04",
-                  "count": 21,
+                  "count": 20,
                   "complete": false,
                   "level": 4
                 },
@@ -4638,7 +4624,7 @@
                 },
                 {
                   "date": "2026-12-21",
-                  "count": 1,
+                  "count": 2,
                   "complete": false,
                   "level": 1
                 }
@@ -12708,12 +12694,12 @@
   "dashboard_summary": {
     "schema": "profile-dashboard-summary/v1",
     "username": "jguida941",
-    "generated_at": "2026-12-21T09:46:14.700537Z",
+    "generated_at": "2026-12-21T19:33:07.575316Z",
     "facts": [
       {
         "metric_id": "profile.contributions",
-        "value": 14881,
-        "display_value": "14,881",
+        "value": 14883,
+        "display_value": "14,883",
         "label": "Contributions",
         "unit": "count",
         "population_id": "github-user-contributions-visible-to-provider",
@@ -12725,14 +12711,14 @@
         },
         "window_start": "2025-12-21T05:00:00Z",
         "window_end": "2026-12-22T04:59:59Z",
-        "observed_at": "2026-12-21T09:42:46Z",
+        "observed_at": "2026-12-21T19:29:44Z",
         "source_id": "github_graphql_default_contributions_collection",
-        "source_content_digest": "sha256:c9b255c9dd1f0833591e1213b132963bd255604e5f1f0ffbbd64e4cbb5266290"
+        "source_content_digest": "sha256:660b11d212662c0a303629e84adf0b0ebefd595dbc3431ab5965dbc90a5082c8"
       },
       {
         "metric_id": "calendar.total",
-        "value": 14881,
-        "display_value": "14,881",
+        "value": 14883,
+        "display_value": "14,883",
         "label": "contributions",
         "unit": "count",
         "population_id": "github-contribution-calendar-visible-to-provider",
@@ -12750,7 +12736,7 @@
         "label": "public repos",
         "unit": "count",
         "population_id": "public-owned-including-forks",
-        "window": "Observed 2026-12-21T09:43:38.201378Z",
+        "window": "Observed 2026-12-21T19:30:46.583353Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -12764,7 +12750,7 @@
         "label": "public non-fork repos",
         "unit": "count",
         "population_id": "public-owned-nonfork-profile-included",
-        "window": "Observed 2026-12-21T09:43:38.201378Z",
+        "window": "Observed 2026-12-21T19:30:46.583353Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -12778,7 +12764,7 @@
         "label": "private owned repos",
         "unit": "count",
         "population_id": "private-owned-including-forks",
-        "window": "Observed 2026-12-21T09:43:38.201378Z",
+        "window": "Observed 2026-12-21T19:30:46.583353Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -12792,7 +12778,7 @@
         "label": "stargazers",
         "unit": "count",
         "population_id": "public-owned-nonfork",
-        "window": "Observed 2026-12-21T09:43:38.201378Z",
+        "window": "Observed 2026-12-21T19:30:46.583353Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -12806,7 +12792,7 @@
         "label": "public forks",
         "unit": "count",
         "population_id": "public-owned-forks",
-        "window": "Observed 2026-12-21T09:43:38.201378Z",
+        "window": "Observed 2026-12-21T19:30:46.583353Z",
         "quality": {
           "status": "exact",
           "reason": "fresh_personal_census",
@@ -12834,7 +12820,7 @@
         "label": "Merged PRs",
         "unit": "count",
         "population_id": "authored-pull-requests-visible-to-primary-pr-search",
-        "window": "2025-12-22T05:00:00Z \u2013 2026-12-21T09:42:44Z",
+        "window": "2025-12-22T05:00:00Z \u2013 2026-12-21T19:29:43Z",
         "quality": {
           "status": "exact",
           "reason": "provider_observation",
@@ -12848,7 +12834,7 @@
         "label": "Releases \u00b7 30 days",
         "unit": "count",
         "population_id": "owned-public-nonfork-repositories",
-        "window": "2026-11-22T05:00:00Z \u2013 2026-12-21T09:42:41Z",
+        "window": "2026-11-22T05:00:00Z \u2013 2026-12-21T19:29:41Z",
         "quality": {
           "status": "exact",
           "reason": "provider_observation",
@@ -12899,8 +12885,8 @@
       },
       {
         "metric_id": "calendar.active_days",
-        "value": 342,
-        "display_value": "342",
+        "value": 343,
+        "display_value": "343",
         "label": "active days",
         "unit": "count",
         "population_id": "github-contribution-calendar-visible-to-provider",
@@ -12918,8 +12904,8 @@
       },
       {
         "metric_id": "calendar.current_streak",
-        "value": 0,
-        "display_value": "0",
+        "value": 81,
+        "display_value": "81",
         "label": "current observed streak",
         "unit": "count",
         "population_id": "github-contribution-calendar-visible-to-provider",
@@ -12932,8 +12918,8 @@
         "profile_date_cutoff": "2026-12-21",
         "completeness": "known",
         "last_day_in_progress": true,
-        "range_start": null,
-        "range_end": null
+        "range_start": "2026-10-02",
+        "range_end": "2026-12-21"
       },
       {
         "metric_id": "calendar.longest_streak",
@@ -13071,7 +13057,7 @@
             "observed_start": "2026-12-21",
             "observed_end": "2026-12-21",
             "days_observed": 1,
-            "contributions": 0,
+            "contributions": 2,
             "partial": true
           }
         ],
@@ -13092,12 +13078,12 @@
           534,
           238,
           337,
-          0
+          2
         ],
         "peak": "Peak 709 contributions/week",
         "window": "Oct 5 \u2013 Dec 21, 2026 \u00b7 12 weeks",
         "qualification": "Mon\u2013Sun \u00b7 GitHub \u00b7 partial weeks included",
-        "description": "GitHub contribution calendar. 2026-10-05 to 2026-10-11: 333 contributions (complete); 2026-10-12 to 2026-10-18: 627 contributions (complete); 2026-10-19 to 2026-10-25: 237 contributions (complete); 2026-10-26 to 2026-11-01: 229 contributions (complete); 2026-11-02 to 2026-11-08: 351 contributions (complete); 2026-11-09 to 2026-11-15: 520 contributions (complete); 2026-11-16 to 2026-11-22: 539 contributions (complete); 2026-11-23 to 2026-11-29: 709 contributions (complete); 2026-11-30 to 2026-12-06: 534 contributions (complete); 2026-12-07 to 2026-12-13: 238 contributions (complete); 2026-12-14 to 2026-12-20: 337 contributions (complete); 2026-12-21 to 2026-12-21: 0 contributions (partial)"
+        "description": "GitHub contribution calendar. 2026-10-05 to 2026-10-11: 333 contributions (complete); 2026-10-12 to 2026-10-18: 627 contributions (complete); 2026-10-19 to 2026-10-25: 237 contributions (complete); 2026-10-26 to 2026-11-01: 229 contributions (complete); 2026-11-02 to 2026-11-08: 351 contributions (complete); 2026-11-09 to 2026-11-15: 520 contributions (complete); 2026-11-16 to 2026-11-22: 539 contributions (complete); 2026-11-23 to 2026-11-29: 709 contributions (complete); 2026-11-30 to 2026-12-06: 534 contributions (complete); 2026-12-07 to 2026-12-13: 238 contributions (complete); 2026-12-14 to 2026-12-20: 337 contributions (complete); 2026-12-21 to 2026-12-21: 2 contributions (partial)"
       }
     },
     "rhythm": {
@@ -13111,11 +13097,11 @@
         "window_start": "2025-12-21",
         "window_end": "2026-12-21",
         "days_observed": 366,
-        "total": 14881,
+        "total": 14883,
         "weekdays": [
           {
             "weekday": "Mon",
-            "contributions": 1637,
+            "contributions": 1639,
             "days_observed": 53
           },
           {
@@ -13164,9 +13150,9 @@
         "rows": [
           {
             "weekday": "Mon",
-            "contributions": 1637,
+            "contributions": 1639,
             "days_observed": 53,
-            "count_text": "1,637"
+            "count_text": "1,639"
           },
           {
             "weekday": "Tue",
@@ -15012,7 +14998,7 @@
         },
         {
           "date": "2026-12-21",
-          "count": 0
+          "count": 2
         }
       ],
       "window": "2025-12-21 \u2013 2026-12-21 \u00b7 GitHub",
@@ -15026,7 +15012,7 @@
         "last_commit_msg": "Record independent checkpoint 11 recovery and the fixed-release compa\u2026",
         "is_private": true,
         "url": "https://github.com/jguida941/dijkstra-private-source",
-        "push_age": "pushed 7h ago"
+        "push_age": "pushed 16h ago"
       },
       {
         "name": "SemReview",
@@ -15035,7 +15021,7 @@
         "last_commit_msg": "Checkpoint 124Z: archive the remaining C257 root captures and the C25\u2026",
         "is_private": true,
         "url": "https://github.com/jguida941/SemReview",
-        "push_age": "pushed 7h ago"
+        "push_age": "pushed 16h ago"
       },
       {
         "name": "hypothesis-dev",
@@ -15044,7 +15030,7 @@
         "last_commit_msg": "Reduce the work state to current status and shorten the upstream sync\u2026",
         "is_private": true,
         "url": "https://github.com/jguida941/hypothesis-dev",
-        "push_age": "pushed 7h ago"
+        "push_age": "pushed 16h ago"
       },
       {
         "name": "profile-private-continuation",
@@ -15053,7 +15039,7 @@
         "last_commit_msg": "Stop automatic private Mac CI on integration pushes",
         "is_private": true,
         "url": "https://github.com/jguida941/profile-private-continuation",
-        "push_age": "pushed 13h ago"
+        "push_age": "pushed 23h ago"
       },
       {
         "name": "dijkstra-dashboard",
@@ -15062,26 +15048,26 @@
         "last_commit_msg": "Merge pull request #21 from jguida941/fix/canvas-weight-and-node-overlap",
         "is_private": false,
         "url": "https://github.com/jguida941/dijkstra-dashboard",
-        "push_age": "pushed 15h ago"
+        "push_age": "pushed 1d ago"
       }
     ],
     "focus": {
       "now": [
         {
           "title": "jguida941",
-          "detail": "Python \u00b7 pushed 7 hours ago",
+          "detail": "Python \u00b7 pushed 9 hours ago",
           "url": "https://github.com/jguida941/jguida941",
           "is_private": false
         },
         {
           "title": "dijkstra-private-source",
-          "detail": "Python \u00b7 pushed 7 hours ago",
+          "detail": "Python \u00b7 pushed 17 hours ago",
           "url": "https://github.com/jguida941/dijkstra-private-source",
           "is_private": true
         },
         {
           "title": "SemReview",
-          "detail": "Python \u00b7 pushed 7 hours ago",
+          "detail": "Python \u00b7 pushed 17 hours ago",
           "url": "https://github.com/jguida941/SemReview",
           "is_private": true
         }
@@ -15222,9 +15208,9 @@
     "ci_timeline": {
       "schema": "profile-ci-timeline/v1",
       "owner": "jguida941",
-      "observed_at": "2026-12-21T09:46:10Z",
-      "window_start": "2026-09-28T09:46:10Z",
-      "window_end": "2026-12-21T09:46:10Z",
+      "observed_at": "2026-12-21T19:33:04Z",
+      "window_start": "2026-09-28T19:33:04Z",
+      "window_end": "2026-12-21T19:33:04Z",
       "window_days": 84,
       "sample_limit_per_repo": 20,
       "scope": "Profile plus up to five most recently pushed nonfork repositories from the admitted personal and semverity-labs inventory, public and private; up to 20 most recent runs per repository within 84 days. Repository executions across actors, not personal contributions or complete history. Private repository workflow names, run identifiers, dates and outcomes are included.",
@@ -15245,9 +15231,21 @@
           "observed_runs": 20,
           "runs": [
             {
-              "run_id": 50772490228,
+              "run_id": 50880778830,
               "workflow": "Generate Metrics",
               "outcome": "in_progress",
+              "created_at": "2026-12-21T19:28:44Z"
+            },
+            {
+              "run_id": 50777988087,
+              "workflow": "Deploy Profile Site",
+              "outcome": "success",
+              "created_at": "2026-12-21T10:13:52Z"
+            },
+            {
+              "run_id": 50772490228,
+              "workflow": "Generate Metrics",
+              "outcome": "success",
               "created_at": "2026-12-21T09:41:57Z"
             },
             {
@@ -15351,18 +15349,6 @@
               "workflow": "Deploy Profile Site",
               "outcome": "success",
               "created_at": "2026-12-19T14:59:56Z"
-            },
-            {
-              "run_id": 50500109046,
-              "workflow": "Generate Metrics",
-              "outcome": "success",
-              "created_at": "2026-12-19T14:39:55Z"
-            },
-            {
-              "run_id": 50468046136,
-              "workflow": "Deploy Profile Site",
-              "outcome": "success",
-              "created_at": "2026-12-19T08:58:33Z"
             }
           ]
         },
@@ -15623,7 +15609,7 @@
     "activity_analytics": {
       "schema": "profile-activity-analytics/v1",
       "window_start": "2026-11-22T00:00:00Z",
-      "window_end": "2026-12-21T09:43:11.449534Z",
+      "window_end": "2026-12-21T19:30:11.440718Z",
       "current_day_partial": true,
       "cohort": {
         "inventory": 265,
@@ -15651,7 +15637,7 @@
           "status": "partial",
           "complete": false,
           "reason": "candidate_limit, activity_incomplete",
-          "occurred_at": "2026-12-21T03:06:24Z"
+          "occurred_at": "2026-12-21T10:13:47Z"
         },
         "history": {
           "status": "ok",
@@ -15660,13 +15646,13 @@
         },
         "repository": "jguida941/jguida941",
         "ref": "refs/heads/main",
-        "head_sha": "08de3e95008b583676cf38d888160370afffba41",
-        "commit_url": "https://github.com/jguida941/jguida941/commit/08de3e95008b583676cf38d888160370afffba41",
-        "additions": 416819,
-        "deletions": 409053,
-        "commit_count": 365,
-        "observed_commits": 380,
-        "stats_observed": 365,
+        "head_sha": "d5a9c4893ac977a70997ed27235391c0c45edf20",
+        "commit_url": "https://github.com/jguida941/jguida941/commit/d5a9c4893ac977a70997ed27235391c0c45edf20",
+        "additions": 418773,
+        "deletions": 411000,
+        "commit_count": 366,
+        "observed_commits": 381,
+        "stats_observed": 366,
         "excluded_merges": 15,
         "daily": [
           {
@@ -15845,8 +15831,8 @@
           },
           {
             "date": "2026-12-21",
-            "additions": 1597,
-            "deletions": 1576,
+            "additions": 3551,
+            "deletions": 3523,
             "complete": false
           }
         ],
@@ -15858,20 +15844,20 @@
         "complete": false,
         "rows": [
           {
-            "id": "55700436051",
+            "id": "55746534033",
             "repository": "jguida941/jguida941",
-            "timestamp": "2026-12-21T03:06:24Z",
+            "timestamp": "2026-12-21T10:13:47Z",
             "activity_type": "push",
             "ref": "refs/heads/main",
-            "after": "08de3e95008b583676cf38d888160370afffba41",
+            "after": "d5a9c4893ac977a70997ed27235391c0c45edf20",
             "diff_status": "ok",
-            "additions": 1597,
-            "deletions": 1576,
+            "additions": 1954,
+            "deletions": 1947,
             "commits": [
-              "08de3e95008b583676cf38d888160370afffba41"
+              "d5a9c4893ac977a70997ed27235391c0c45edf20"
             ],
-            "compare_url": "https://github.com/jguida941/jguida941/compare/b84e37fb85708c9a3f04d2400e6d6e14d93a14f0...08de3e95008b583676cf38d888160370afffba41",
-            "head_url": "https://github.com/jguida941/jguida941/commit/08de3e95008b583676cf38d888160370afffba41",
+            "compare_url": "https://github.com/jguida941/jguida941/compare/08de3e95008b583676cf38d888160370afffba41...d5a9c4893ac977a70997ed27235391c0c45edf20",
+            "head_url": "https://github.com/jguida941/jguida941/commit/d5a9c4893ac977a70997ed27235391c0c45edf20",
             "is_private": false
           },
           {
@@ -15916,8 +15902,8 @@
         "status": "partial",
         "complete": false,
         "window_start": "2026-11-22T00:00:00Z",
-        "window_end": "2026-12-21T09:43:11.449534Z",
-        "observed_at": "2026-12-21T09:43:11.449534Z",
+        "window_end": "2026-12-21T19:30:11.440718Z",
+        "observed_at": "2026-12-21T19:30:11.440718Z",
         "timezone": "UTC",
         "current_day_partial": true,
         "default_days": 14,
@@ -15968,7 +15954,7 @@
             "reasons": [
               "incomplete_activity_coverage"
             ],
-            "latest_push": "2026-12-21T03:06:24Z",
+            "latest_push": "2026-12-21T10:13:47Z",
             "observed_pushes": 93,
             "daily": [
               {
@@ -16045,7 +16031,7 @@
               },
               {
                 "date": "2026-12-04",
-                "count": 21,
+                "count": 20,
                 "complete": false,
                 "level": 4
               },
@@ -16147,7 +16133,7 @@
               },
               {
                 "date": "2026-12-21",
-                "count": 1,
+                "count": 2,
                 "complete": false,
                 "level": 1
               }
@@ -16376,7 +16362,7 @@
                 "daily": [
                   {
                     "date": "2026-12-04",
-                    "count": 21,
+                    "count": 20,
                     "complete": false,
                     "level": 4
                   },
@@ -16466,7 +16452,7 @@
                   },
                   {
                     "date": "2026-12-21",
-                    "count": 1,
+                    "count": 2,
                     "complete": false,
                     "level": 1
                   }
@@ -24536,11 +24522,11 @@
   },
   "generation": {
     "source_kind": "github-api",
-    "generated_at": "2026-12-21T09:46:14.700537Z",
-    "generator_revision": "08de3e95008b583676cf38d888160370afffba41",
+    "generated_at": "2026-12-21T19:33:07.575316Z",
+    "generator_revision": "d5a9c4893ac977a70997ed27235391c0c45edf20",
     "generator_source_digest": "4dce3c2616b6268faeb0605260fedea486656e54c15e07813c8060d40bb94328",
-    "claim_input_digest": "e20bd67ab746770e85605f35338f7407167c4979b23fdc63a9f8c0867dec9eeb",
-    "render_key": "e1c2d176f9e71d3c626ec31269dfe6b4a939025a5550dc345509deac680741c1",
+    "claim_input_digest": "3dff0f9b5c8d40e7d08d9e31f2e5120eb69a70193a785fdb5efa76c7f8ae731d",
+    "render_key": "d0bb5fdd839ac770cb863c0553f00f3845385069d3f44ff78f1b88656d18b64f",
     "schema": "profile-artifact-generation/v1"
   }
 }
