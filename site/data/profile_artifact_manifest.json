@@ -1,6 +1,6 @@
 {
-  "artifact_set_digest": "be941392dcd4ef94aa9e328b26e8df117ad21612d7ba25868e66163eb91d1613",
-  "claim_input_digest": "3dff0f9b5c8d40e7d08d9e31f2e5120eb69a70193a785fdb5efa76c7f8ae731d",
+  "artifact_set_digest": "b7f61c8eeca95ec2dcc19ebbe2c88caab972e4e69a2b6dc805c7895b21c2e314",
+  "claim_input_digest": "967db4421b878805bd06ab1e72db1c3e03b956a12c8d3e6027668f409233ff27",
   "execution_identity": {
     "packages": {
       "jinja2": "3.1.6",
@@ -12,14 +12,14 @@
   },
   "files": [
     {
-      "byte_length": 22410,
+      "byte_length": 22428,
       "path": "README.md",
-      "sha256": "4297b2498ae051de44a7595c730500df7e99a00455abebc4b31f290435e92926"
+      "sha256": "5d5488d25ae68cc44146a9cf6206a113513b2156e7d6478f38fe43355d0ed2fe"
     },
     {
       "byte_length": 7616,
       "path": "assets/activity_heatmap.svg",
-      "sha256": "e00b19c461f4dd62c92c05ac91d63bc65ddd1a1898f9d5c6df1a27690a234f08"
+      "sha256": "84535e52963fa0071b3ba15a1a22feee9994db78f591e2ba322d769d18c4aeec"
     },
     {
       "byte_length": 7755,
@@ -29,7 +29,7 @@
     {
       "byte_length": 10725,
       "path": "assets/builder_scorecard.svg",
-      "sha256": "9947a772b41127728ca8ce185fec56c5d46de3b01369f2debfcc662302e40d9c"
+      "sha256": "ab7b65aae35eab310e5bd9e241fb322449ea128423fe458563092ee97a34183b"
     },
     {
       "byte_length": 78563,
@@ -39,22 +39,22 @@
     {
       "byte_length": 11042,
       "path": "assets/currently_working.svg",
-      "sha256": "dc3194d2c78ee68b4b7731f22cc8f3019f866154a732dbef5eab1efb011353a1"
+      "sha256": "cf4e25c71f4061936d25c54eea99975818ff89ae18275f3ce9392af62052beba"
     },
     {
-      "byte_length": 259797,
+      "byte_length": 250894,
       "path": "assets/dashboard_summary.svg",
-      "sha256": "f4edda5d71826b8909aa590f33b5fb87d1b168852b8934950b3f15444af074d8"
+      "sha256": "7e56c045526b45581c06fd6f1a27d5698e0a59e13b9478e9ef2f2468aa011946"
     },
     {
-      "byte_length": 256016,
+      "byte_length": 248870,
       "path": "assets/dashboard_summary_mobile.svg",
-      "sha256": "464e6d30ef0ff0bd70caa4d7092148688a9a87c9b74c949b16a7e3c70e51faf1"
+      "sha256": "e7dc97d54dc934fea8adeaee59d3348c14a944e814cc8f51ddae0300f4826398"
     },
     {
       "byte_length": 14440,
       "path": "assets/engineering_cadence.svg",
-      "sha256": "20325469a6c0ef03ff440a26690b0e2e4611ff649e8320b1b025e37af3f77039"
+      "sha256": "49016db9777637a858e665a7519ca999f7fafc725310c583f203b7c1edc81936"
     },
     {
       "byte_length": 7575,
@@ -62,14 +62,14 @@
       "sha256": "e7db09f7df437894cac31d7df98de411469df5be1d534887558ce4a04dc75bae"
     },
     {
-      "byte_length": 8042,
+      "byte_length": 8035,
       "path": "assets/now_next_shipped.svg",
-      "sha256": "0222f4f559d5cc148718e129c33249a9515cac0a0e4331257cee19af317aea27"
+      "sha256": "f3dadc3fa0cad1311c0aadd4c02fd3f43f54fd265b971a8737c534be22fcf9be"
     },
     {
       "byte_length": 13294,
       "path": "assets/raw_snapshot.svg",
-      "sha256": "c42b7b9c41bdf00ee2e5c31c68fe17a49b44684216bf69aea629382ea9857a27"
+      "sha256": "986cdcfd737cfa540e5988a82a3e719372fd1ea7eafc7af2dbe842c0f88b5266"
     },
     {
       "byte_length": 10199,
@@ -84,16 +84,16 @@
     {
       "byte_length": 10990,
       "path": "metrics.general.svg",
-      "sha256": "7e8185187564fe7264c1c120570025f2c59f9f3bf2bab49d7afd99f6cf684ef9"
+      "sha256": "0ad0c5561a4760728bcb8d993b276693f8c263341da1db1f74635799648a4d76"
     },
     {
-      "byte_length": 649041,
+      "byte_length": 652379,
       "path": "site/data/profile_snapshot.json",
-      "sha256": "0432e977cfb1b8cf9fe52bcb5a3c434fb77257266fe68abfe1b81626f23c85d6"
+      "sha256": "e4b8514c4aa4f0a56e93bec799783a0ba6586268e47e2c35cbbf4a9855cee54f"
     }
   ],
-  "generated_at": "2026-12-21T19:33:07.575316Z",
-  "generator_revision": "d5a9c4893ac977a70997ed27235391c0c45edf20",
+  "generated_at": "2026-12-22T01:56:39.223864Z",
+  "generator_revision": "7a3ca60344e000c83547467c822f56755ae04abe",
   "generator_source_digest": "4dce3c2616b6268faeb0605260fedea486656e54c15e07813c8060d40bb94328",
   "render_config": {
     "activity_timezone": "America/New_York",
@@ -101,7 +101,7 @@
     "source_kind": "github-api",
     "username": "jguida941"
   },
-  "render_key": "d0bb5fdd839ac770cb863c0553f00f3845385069d3f44ff78f1b88656d18b64f",
+  "render_key": "10c87368d7dd79694f85afe6335b84e7785f3f7c7d02adab103b0f6d9734806e",
   "schema": "profile-artifact-manifest/v1",
   "source_kind": "github-api"
 }
