@@ -34,6 +34,7 @@ from scripts.contracts import (
     activity_timezone_name,
     profile_timezone_name,
 )
+from scripts.contracts.calendar_runs import calendar_runs, last_row_open
 from scripts.contracts.profile_contract import (
     SCORECARD_METRICS, SNAPSHOT_METRICS, automation_display, format_metric_value,
     CONTRIBUTION_WEEKDAYS, contribution_rhythm_unavailable, contribution_rhythm_display,
@@ -211,40 +212,59 @@ def _parse_calendar_day_date(value: str) -> datetime | None:
         return None
 
 
-def _compute_current_streak_days(
-    calendar: dict | None, now_utc: datetime, today_local: date | None = None
-) -> int:
+def _calendar_day_rows(calendar: dict | None) -> list[tuple[date, int]]:
+    """Dated, non-negative provider counts; undated or malformed cells are skipped."""
+    rows: list[tuple[date, int]] = []
     if not isinstance(calendar, dict):
-        return 0
-
-    all_days: list[dict] = []
+        return rows
     for week in calendar.get("weeks", []):
         days = week.get("contributionDays", []) if isinstance(week, dict) else []
         if not isinstance(days, list):
             continue
         for day in days:
-            if isinstance(day, dict):
-                all_days.append(day)
+            if not isinstance(day, dict):
+                continue
+            day_dt = _parse_calendar_day_date(str(day.get("date", "")))
+            if day_dt is None:
+                continue
+            try:
+                count = int(day.get("contributionCount", 0))
+            except (TypeError, ValueError):
+                count = 0
+            rows.append((day_dt.date(), max(0, count)))
+    return rows
 
-    if not all_days:
-        return 0
 
-    today_ref = today_local if today_local is not None else now_utc.date()
-    streak = 0
-    for day in reversed(all_days):
-        day_dt = _parse_calendar_day_date(str(day.get("date", "")))
-        if day_dt is not None and day_dt.date() > today_ref:
-            continue
-        try:
-            count = int(day.get("contributionCount", 0))
-        except (TypeError, ValueError):
-            count = 0
-        if count > 0:
-            streak += 1
-            continue
-        break
+def _compute_current_streak_days(
+    calendar: dict | None, now_utc: datetime, today_local: date | None = None,
+    open_last_row: bool | None = None, through: date | None = None,
+) -> int:
+    """Current run length from the calendar-run owner (0 when unavailable).
 
-    return streak
+    ``through`` defaults to the profile date for callers without a validated
+    provider window; the model passes the validated window end instead.
+    """
+    if through is None:
+        through = today_local if today_local is not None else now_utc.date()
+    current = calendar_runs(_calendar_day_rows(calendar), open_last_row, through)["current"]
+    return current["length"] if current["status"] == "available" else 0
+
+
+def _calendar_closure(collected: CollectedProfileData, rhythm: dict[str, Any],
+                      now_utc: datetime) -> tuple[bool | None, date | None]:
+    """Provider-day closure at observation and the validated last row, from the rhythm owner."""
+    if rhythm.get("status") != "available" or rhythm.get("completeness") != "known":
+        return None, None
+    try:
+        last_row = date.fromisoformat(rhythm["window_end"])
+        observation = _validated_metric_observations(collected).get("last_year_contributions") or {}
+        native = observation.get("source_metric_id") == gh._NATIVE_CALENDAR_SOURCE
+        instant = lambda key: datetime.fromisoformat(str(observation[key]).replace("Z", "+00:00"))
+        return last_row_open(native=native, last_row=last_row, generated_at=now_utc,
+                             observed_at=instant("observed_at") if observation.get("observed_at") else None,
+                             window_end=instant("window_end") if native else None), last_row
+    except (KeyError, TypeError, ValueError):
+        return None, None
 
 
 def _owner_login(repository: dict[str, Any]) -> str:
@@ -1336,7 +1356,7 @@ def _build_contribution_rhythm(collected: CollectedProfileData) -> dict[str, Any
         "window_start": ordered[0].isoformat(), "window_end": ordered[-1].isoformat(),
         "days_observed": len(days), "total": sum(days.values()), "weekdays": buckets,
         "timezone": "GitHub" if native_calendar else "UTC",
-        "last_day_in_progress": (observed < end if native_calendar else bounds[1].date() <= ordered[-1]) if bounds else None,
+        "last_day_in_progress": (observed <= end if native_calendar else bounds[1].date() <= ordered[-1]) if bounds else None,
     }
 
 
@@ -1894,7 +1914,10 @@ def compute_profile_model(
     )
 
     stars_per_public_repo = (total_stars / len(repos)) if repos else 0.0
-    streak_days = _compute_current_streak_days(calendar, now_utc, profile_date)
+    rhythm = _build_contribution_rhythm(collected)
+    open_last_row, validated_end = _calendar_closure(collected, rhythm, now_utc)
+    streak_days = _compute_current_streak_days(
+        calendar, now_utc, profile_date, open_last_row, validated_end)
 
     # --- recent repos ---
     recent_repos, recent_commit_message_by_repo = _build_recent_repos(
@@ -2294,7 +2317,6 @@ def compute_profile_model(
     calendar_public = _public_contribution_calendar(calendar)
     if calendar_public:
         dashboard_data["contribution_calendar"] = calendar_public
-    rhythm = _build_contribution_rhythm(collected)
     dashboard_data["contribution_rhythm"] = rhythm
     dashboard_data["contribution_rhythm_display"] = contribution_rhythm_display(rhythm)
 
@@ -2341,7 +2363,7 @@ def compute_profile_model(
     model["activity_analytics"] = activity_analytics
     model["dashboard_data"]["activity_analytics"] = activity_analytics
     from scripts.contracts.dashboard_summary import build_dashboard_summary
-    summary = build_dashboard_summary(model, profile_date=profile_date)
+    summary = build_dashboard_summary(model, profile_date=profile_date, generated_at=now_utc)
     model["dashboard_summary"] = summary
     model["dashboard_data"]["dashboard_summary"] = summary
     return model

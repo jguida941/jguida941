@@ -406,7 +406,7 @@ def _current_contribution_calendar(data: object) -> bool:
             "data_quality": quality,
             "dashboard_data": {"contribution_calendar": calendar,
                                "profile_contributions_observation": data.get("profile_contributions_observation")},
-        }, profile_date=profile_date)
+        }, profile_date=profile_date, generated_at=generated)
         expected_facts = {row["metric_id"]: row for row in expected["facts"]
                           if row["metric_id"] in required}
         return summary["calendar"] == expected["calendar"] and facts == expected_facts
